@@ -11,6 +11,7 @@ __Pro Tip:__ Use `Ctrl + F` (windows) or `Cmd + F` (mac) to quickly find a term.
 ### D
 
 * __Diploid__ - An individual with two sets of homologous chromosomes.
+* __Dominant__ - The phenotypic trait observed in an individual heterozygous a particular locus.
 
 ### E
 ### F 
@@ -29,7 +30,10 @@ __Pro Tip:__ Use `Ctrl + F` (windows) or `Cmd + F` (mac) to quickly find a term.
 ### I 
 ### J 
 ### K 
-### L 
+### L
+
+* __Locus__ - Site on a chromosome where a gene is located.
+
 ### M 
 ### N 
 ### O 
@@ -38,10 +42,14 @@ __Pro Tip:__ Use `Ctrl + F` (windows) or `Cmd + F` (mac) to quickly find a term.
 * __Phenotype__ - All of the traits or characteristics of an individual. 
 
 ### Q 
-### R 
+### R
+
+* __Recessive__ - The phenotypic trait not observed in an individual heterozygous a particular locus.
+
 ### T
 
-* __True-breeding strain__ - 
+* __Test Cross__ - Cross of an individual with an individual that is homozygous for alleles that confer the recessive phenotype.
+* __True-breeding strain__ - line of individuals that when crossed with itself will always produce offspring with the same phenotype. 
 
 ### U 
 ### V 
