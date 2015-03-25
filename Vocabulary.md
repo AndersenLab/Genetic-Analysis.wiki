@@ -8,11 +8,24 @@ __Pro Tip:__ Use `Ctrl + F` (windows) or `Cmd + F` (mac) to quickly find a term.
 ### A 
 ### B 
 ### C 
-### D 
+### D
+
+* __Diploid__ - An individual with two sets of homologous chromosomes.
+
 ### E
 ### F 
-### G 
-### H 
+### G
+
+* __Gene__ - the unit of heredity.
+* __Genotype__ - All of the alleles of an individual.
+
+### H
+
+* __Haploid__ - An individual with one set of chromosomes.
+* __Heterozygous__ - A diploid individual with two different alleles of a gene.
+* __Homozygous__ - A diploid individual with two of the same alleles of a gene.
+
+
 ### I 
 ### J 
 ### K 
@@ -20,10 +33,16 @@ __Pro Tip:__ Use `Ctrl + F` (windows) or `Cmd + F` (mac) to quickly find a term.
 ### M 
 ### N 
 ### O 
-### P 
+### P
+
+* __Phenotype__ - All of the traits or characteristics of an individual. 
+
 ### Q 
 ### R 
-### T 
+### T
+
+* __True-breeding strain__ - 
+
 ### U 
 ### V 
 ### W 
