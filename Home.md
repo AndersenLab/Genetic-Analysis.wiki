@@ -7,6 +7,8 @@
 
 #### Course Outline
 
+* __Mon. March 30__ - Mendelian Inheritance, Basic probability, PS#1 out 
+
 | Date              | Lecture topic                                           | Reading |
 |-------------------|---------------------------------------------------------|---------|
 | Mon. March 30     | Mendelian Inheritance, Basic probability, PS#1 out      |         |
