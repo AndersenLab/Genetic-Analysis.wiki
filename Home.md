@@ -7,7 +7,7 @@
 
 #### Course Outline
 
-__[Syllabus](https://github.com/AndersenLab/Genetic-Analysis/blob/master/2015Syllabus.pdf)__
+#### [Syllabus](https://github.com/AndersenLab/Genetic-Analysis/blob/master/2015Syllabus.pdf)
 
 <img src="http://imgs.xkcd.com/comics/date.png" style="width:250px; float:right; margin-right:50px" />
 
