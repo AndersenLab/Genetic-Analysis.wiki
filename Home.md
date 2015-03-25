@@ -9,8 +9,9 @@
 
 #### Course Outline
 
-* [ ] `Mon. Mar 30` - Mendelian Inheritance, Basic probability
-    * [Lecture 1 Guide](Mendelian Inheritance, Basic probability)
+Click on a lecture to be taken to its [lecture guide](Lecture Guides)
+
+* [ ] `Mon. Mar 30` - [Mendelian Inheritance, Basic probability](Mendelian Inheritance, Basic probability)
     * PS#1 out
     * Reading: 1-47
 * [ ] `Wed. Apr 01` - Chromosome theory, mitosis, and meiosis    
