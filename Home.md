@@ -39,11 +39,12 @@
 * [ ] `Fri. May 22` - PROBLEM SET #4 Due
 * [ ] `Mon. May 25` - Linkage disequilibrium and population structure
 * [ ] `Wed. May 27` - Complex traits and GWAS
-* [ ] `Fri. May 29` - QUIZ #5
+* [ ] `Fri. May 29` - __QUIZ #5__
+    * Fill out the [Post Quiz Survey](http://goo.gl/forms/AM8NWbZXrF)
 * [ ] `Mon. June 01` - Epigenetics and transgenerational effects
 * [ ] `Wed. June 03` - Genome sequencing, exome sequencing, and what do we do
-* [ ] `Fri. June 05` - PROBLEM SET #5 Due
-* [ ] `???. June XX - FINAL EXAM
+* [ ] `Fri. June 05` - __PROBLEM SET #5 Due__
+* [ ] `???. June XX - __FINAL EXAM__
 
 #### [Syllabus](https://github.com/AndersenLab/Genetic-Analysis/blob/master/2015Syllabus.pdf)
 
