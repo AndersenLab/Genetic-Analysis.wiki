@@ -7,6 +7,14 @@
 * [Introductory Survey](http://goo.gl/forms/4GlyKLy515)
 * [Post Quiz Survey](http://goo.gl/forms/AM8NWbZXrF)
 
+#### Problem Sets
+
+* __Problem Set #1__
+* __Problem Set #2__
+* __Problem Set #3__
+* __Problem Set #4__
+* __Problem Set #5__
+
 #### Course Outline
 
 Click on a lecture to be taken to its [lecture guide](Lecture Guides)
