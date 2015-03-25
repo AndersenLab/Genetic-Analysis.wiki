@@ -20,7 +20,7 @@
 Click on a lecture to be taken to its [lecture guide](Lecture Guides)
 
 * [ ] `Mon. Mar 30` - [Mendelian Inheritance, Basic probability](Mendelian Inheritance, Basic probability)
-    * PS#1 out
+    * Problem Set #1 Available
     * Reading: 1-47
 * [ ] `Wed. Apr 01` - Chromosome theory, mitosis, and meiosis    
     * Reading:
