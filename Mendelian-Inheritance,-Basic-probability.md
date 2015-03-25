@@ -1,0 +1,1 @@
+![Gregor Mendel](/AndersenLab/Genetic-Analysis/blob/master/img/Gregor_Mendel.png)
