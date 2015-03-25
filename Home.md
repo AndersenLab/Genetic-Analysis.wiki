@@ -16,11 +16,11 @@
     * Reading:
 * [ ] `Fri. Apr 03` - __QUIZ #1__
     * Fill out the [Post Quiz Survey](http://goo.gl/forms/AM8NWbZXrF)
-
+---
 * [ ] `Mon. Apr 06` - Recombination and mapping 
 * [ ] `Wed. Apr 08` - Screens, selections, mutants, and dosage 
 * [ ] `Fri. Apr 10` - PROBLEM SET #1 Due
-
+---
 * [ ] `Mon. Apr 13` - Complementation, PS#2 out
 * [ ] `Wed. Apr 15` - Genetic interactions: epistasis
 * [ ] `Fri. Apr 17` - __QUIZ #2__
