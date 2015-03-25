@@ -6,8 +6,8 @@
 * [Post Quiz Survey](http://goo.gl/forms/AM8NWbZXrF)
 
 #### Course Outline
-| Date          | Lecture topic                                           | Reading |
-|---------------|---------------------------------------------------------|---------|
+| Date              | Lecture topic                                           | Reading |
+|-------------------|---------------------------------------------------------|---------|
 | Mon. March 30 | Mendelian Inheritance, Basic probability, PS#1 out      |         |
 | Wed. April 1  | Chromosome theory, mitosis, and meiosis                 |         |
 | Fri. April 3  | QUIZ #1                                                 |         |
