@@ -46,7 +46,7 @@
 * [ ] `Mon. June 01` - Epigenetics and transgenerational effects
 * [ ] `Wed. June 03` - Genome sequencing, exome sequencing, and what do we do
 * [ ] `Fri. June 05` - __PROBLEM SET #5 Due__
-* [ ] `???. June XX - __FINAL EXAM__
+* [ ] `???. June XX` - __FINAL EXAM__
 
 #### Resources
 
