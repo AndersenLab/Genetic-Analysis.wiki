@@ -1,1 +1,1 @@
-Welcome to the Genetic-Analysis wiki!
+Bio393: Genetic Analysis
