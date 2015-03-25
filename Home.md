@@ -1,5 +1,7 @@
 # Bio393: Genetic Analysis
 
+#### [Syllabus](https://github.com/AndersenLab/Genetic-Analysis/blob/master/2015Syllabus.pdf)
+
 #### Course Surveys
 
 * [Introductory Survey](http://goo.gl/forms/4GlyKLy515)
@@ -45,8 +47,6 @@
 * [ ] `Wed. June 03` - Genome sequencing, exome sequencing, and what do we do
 * [ ] `Fri. June 05` - __PROBLEM SET #5 Due__
 * [ ] `???. June XX - __FINAL EXAM__
-
-#### [Syllabus](https://github.com/AndersenLab/Genetic-Analysis/blob/master/2015Syllabus.pdf)
 
 <img src="http://imgs.xkcd.com/comics/date.png" style="width:250px; float:right; margin-right:50px" />
 
