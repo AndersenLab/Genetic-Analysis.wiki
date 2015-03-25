@@ -11,7 +11,7 @@
 
 * [ ] `Mon. Mar 30` - Mendelian Inheritance, Basic probability 
     * PS#1 out
-    * Reading:
+    * Reading: 1-47
 * [ ] `Wed. Apr 01` - Chromosome theory, mitosis, and meiosis    
     * Reading:
 * [ ] `Fri. Apr 03` - __QUIZ #1__
