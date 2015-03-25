@@ -14,34 +14,34 @@
     * Reading:
 * [ ] `Fri. Apr 03` - QUIZ #1
     * Fill out Post Quiz Survey
-* [ ] __Mon. April 6__ - Recombination and mapping 
-* [ ] __Wed. April 8__ - Screens, selections, mutants, and dosage 
-* [ ] __Fri. April 10__ - PROBLEM SET #1 Due
-* [ ] __Mon. April 13__ - Complementation, PS#2 out
-* [ ] __Wed. April 15__ - Genetic interactions: epistasis
-* [ ] __Fri. April 17__ - QUIZ #2
-* [ ] __Mon. April 20__ - Genetic interactions: enhancement and suppression
-* [ ] __Wed. April 22__ - Principles and methods of genetic analysis I
-* [ ] __Fri. April 24__ - PROBLEM SET #2 Due
-* [ ] __Mon. April 27__ - Principles and methods of genetic analysis II, PS#3 out
-* [ ] __Wed. April 29__ - Principles and methods of genetic analysis III
-* [ ] __Fri. May 1__ - MIDTERM EXAMINATION
-* [ ] __Mon. May 4__ - Developmental genetics I 
-* [ ] __Wed. May 6__ - Developmental genetics II
-* [ ] __Fri. May 8__ - PROBLEM SET #3 Due 
-* [ ] __Mon. May 11__ - Behavioral genetics
-* [ ] __Wed. May 13__ - Model organisms in genetics (from cells to humans) 
-* [ ] __Fri. May 15__ - QUIZ #3 
-* [ ] __Mon. May 18__ - Human variation and allele frequency spectrum
-* [ ] __Wed. May 20__ - Pedigrees and linkage mapping
-* [ ] __Fri. May 22__ - PROBLEM SET #4 Due
-* [ ] __Mon. May 25__ - Linkage disequilibrium and population structure
-* [ ] __Wed. May 27__ - Complex traits and GWAS
-* [ ] __Fri. May 29__ - QUIZ #5
-* [ ] __Mon. June 1__ - Epigenetics and transgenerational effects
-* [ ] __Wed. June 3__ - Genome sequencing, exome sequencing, and what do we do
-* [ ] __Fri. June 5__ - PROBLEM SET #5 Due
-* [ ] __June XXX - FINAL EXAM
+* [ ] `Mon. April 06` - Recombination and mapping 
+* [ ] `Wed. April 08` - Screens, selections, mutants, and dosage 
+* [ ] `Fri. April 10` - PROBLEM SET #1 Due
+* [ ] `Mon. April 13` - Complementation, PS#2 out
+* [ ] `Wed. April 15` - Genetic interactions: epistasis
+* [ ] `Fri. April 17` - QUIZ #2
+* [ ] `Mon. April 20` - Genetic interactions: enhancement and suppression
+* [ ] `Wed. April 22` - Principles and methods of genetic analysis I
+* [ ] `Fri. April 24` - PROBLEM SET #2 Due
+* [ ] `Mon. April 27` - Principles and methods of genetic analysis II, PS#3 out
+* [ ] `Wed. April 29` - Principles and methods of genetic analysis III
+* [ ] `Fri. May 01` - MIDTERM EXAMINATION
+* [ ] `Mon. May 04` - Developmental genetics I 
+* [ ] `Wed. May 06` - Developmental genetics II
+* [ ] `Fri. May 08` - PROBLEM SET #3 Due 
+* [ ] `Mon. May 11` - Behavioral genetics
+* [ ] `Wed. May 13` - Model organisms in genetics (from cells to humans) 
+* [ ] `Fri. May 15` - QUIZ #3 
+* [ ] `Mon. May 18` - Human variation and allele frequency spectrum
+* [ ] `Wed. May 20` - Pedigrees and linkage mapping
+* [ ] `Fri. May 22` - PROBLEM SET #4 Due
+* [ ] `Mon. May 25` - Linkage disequilibrium and population structure
+* [ ] `Wed. May 27` - Complex traits and GWAS
+* [ ] `Fri. May 29` - QUIZ #5
+* [ ] `Mon. June 01` - Epigenetics and transgenerational effects
+* [ ] `Wed. June 03` - Genome sequencing, exome sequencing, and what do we do
+* [ ] `Fri. June 05` - PROBLEM SET #5 Due
+* [ ] `???. June XX - FINAL EXAM
 
 #### [Syllabus](https://github.com/AndersenLab/Genetic-Analysis/blob/master/2015Syllabus.pdf)
 
