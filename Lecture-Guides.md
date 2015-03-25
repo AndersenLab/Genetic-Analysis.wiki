@@ -1,1 +1,1 @@
-* __Lecture 1__ - 
+* __Lecture 1__ - [Mendelian Inheritance, Basic probability](Mendelian Inheritance, Basic probability)
