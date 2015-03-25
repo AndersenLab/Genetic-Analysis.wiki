@@ -1,1 +1,1 @@
-[Home]() ★ [Lecture Guides](Lecture Guides) ★ [Vocabulary](Vocabulary) ★ [Andersen Lab](http://www.andersenlab.org)
+[Home](/AndersenLab/Genetic-Analysis/wiki) ★ [Lecture Guides](Lecture Guides) ★ [Vocabulary](Vocabulary) ★ [Andersen Lab](http://www.andersenlab.org)
