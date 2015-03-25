@@ -1,4 +1,4 @@
-* [Home](https://github.com/AndersenLab/Genetic-Analysis/wiki/)
+* [Home]()
 * [Lecture Guides](Lecture Guides)
 * [Vocabulary](Vocabulary)
 * [Andersen Lab](http://www.andersenlab.org) 
