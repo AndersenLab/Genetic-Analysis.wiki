@@ -7,31 +7,33 @@
 
 #### Course Outline
 
-* [ ] `Mon. Mar 30` - Mendelian Inheritance, Basic probability, 
+* [ ] `Mon. Mar 30` - Mendelian Inheritance, Basic probability 
     * PS#1 out
-    * Reading: 
+    * Reading:
 * [ ] `Wed. Apr 01` - Chromosome theory, mitosis, and meiosis    
     * Reading:
-* [ ] `Fri. Apr 03` - QUIZ #1
-    * Fill out Post Quiz Survey
+* [ ] `Fri. Apr 03` - __QUIZ #1__
+    * Fill out [Post Quiz Survey](http://goo.gl/forms/AM8NWbZXrF)
 * [ ] `Mon. Apr 06` - Recombination and mapping 
 * [ ] `Wed. Apr 08` - Screens, selections, mutants, and dosage 
 * [ ] `Fri. Apr 10` - PROBLEM SET #1 Due
 * [ ] `Mon. Apr 13` - Complementation, PS#2 out
 * [ ] `Wed. Apr 15` - Genetic interactions: epistasis
-* [ ] `Fri. Apr 17` - QUIZ #2
+* [ ] `Fri. Apr 17` - __QUIZ #2__
+    * Fill out [Post Quiz Survey](http://goo.gl/forms/AM8NWbZXrF)
 * [ ] `Mon. Apr 20` - Genetic interactions: enhancement and suppression
 * [ ] `Wed. Apr 22` - Principles and methods of genetic analysis I
-* [ ] `Fri. Apr 24` - PROBLEM SET #2 Due
+* [ ] `Fri. Apr 24` - __PROBLEM SET #2 Due__
 * [ ] `Mon. Apr 27` - Principles and methods of genetic analysis II, PS#3 out
 * [ ] `Wed. Apr 29` - Principles and methods of genetic analysis III
-* [ ] `Fri. May 01` - MIDTERM EXAMINATION
+* [ ] `Fri. May 01` - __MIDTERM EXAMINATION__
 * [ ] `Mon. May 04` - Developmental genetics I 
 * [ ] `Wed. May 06` - Developmental genetics II
-* [ ] `Fri. May 08` - PROBLEM SET #3 Due 
+* [ ] `Fri. May 08` - __PROBLEM SET #3 Due__
 * [ ] `Mon. May 11` - Behavioral genetics
 * [ ] `Wed. May 13` - Model organisms in genetics (from cells to humans) 
-* [ ] `Fri. May 15` - QUIZ #3 
+* [ ] `Fri. May 15` - __QUIZ #3__
+    * Fill out [Post Quiz Survey](http://goo.gl/forms/AM8NWbZXrF)
 * [ ] `Mon. May 18` - Human variation and allele frequency spectrum
 * [ ] `Wed. May 20` - Pedigrees and linkage mapping
 * [ ] `Fri. May 22` - PROBLEM SET #4 Due
