@@ -22,12 +22,13 @@ Click on a lecture to be taken to its [lecture guide](Lecture Guides)
 * [ ] `Mon. Mar 30` - [Mendelian Inheritance, Basic probability](Mendelian Inheritance, Basic probability)
     * Problem Set #1 Available
     * Reading: 
-        * Ch. 1 (01-26)
-        * Ch. 2 (27-34)
-        * Ch. 3 (81-89)
+        * Ch. 1 (01-26) - Review
+        * Ch. 2 (27-34) - Mendel's Experiments
+        * Ch. 3 (81-89) - Independent Assortment
 * [ ] `Wed. Apr 01` - [[Chromosome theory, mitosis, and meiosis]]    
-    * Reading: Ch. 2 (34-54; pg. 65, 77, 78-79), Ch. 17 (599-622)
-    * 
+    * Reading: 
+        * Ch. 2 (34-54; pg. 65, 77, 78-79) - Chromosomal basis of inheritance; Mitosis; Meiosis
+        * Ch. 17 (599-622) - Aneuploidy; Chromosome abnormalities
 * [ ] `Fri. Apr 03` - __QUIZ #1__
     * Fill out the [Post Quiz Survey](http://goo.gl/forms/AM8NWbZXrF)
 * [ ] `Mon. Apr 06` - Recombination and mapping
