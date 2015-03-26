@@ -21,12 +21,12 @@ Click on a lecture to be taken to its [lecture guide](Lecture Guides)
 
 * [ ] `Mon. Mar 30` - [Mendelian Inheritance, Basic probability](Mendelian Inheritance, Basic probability)
     * Problem Set #1 Available
-    * Reading: 
+    * _Reading:_
         * Ch. 1 (01-26) - Review
         * Ch. 2 (27-34) - Mendel's Experiments
         * Ch. 3 (81-89) - Independent Assortment
 * [ ] `Wed. Apr 01` - [[Chromosome theory, mitosis, and meiosis]]    
-    * Reading: 
+    * _Reading:_
         * Ch. 02 (034-054; 65; 77; 78-79) - Chromosomal basis of inheritance; Mitosis; Meiosis
         * Ch. 03 (094-096) - Chromosomal basis of independent assortment
         * Ch. 17 (606-616) - Chromosome abnormalities
@@ -35,13 +35,17 @@ Click on a lecture to be taken to its [lecture guide](Lecture Guides)
 * [ ] `Mon. Apr 06` - Recombination and mapping
     * _Reading:_
         * Ch. 3 (099-101) - Recombination
-        * Ch. 4 (121-137) - Mapping by recombination
+        * Ch. 4 (121-137; 148-150) - Mapping by recombination
         * Ch. 5 (188-192) - Bacteriophage genetics
 * [ ] `Wed. Apr 08` - Screens, selections, mutants, and dosage 
-    * _Reading_
+    * _Reading:_
+        * Ch. 16 (553-558; 564-568) - Mutation types, Causes
+        * Ch. 17 (599-606) - Gene Dosage
 * [ ] `Fri. Apr 10` - PROBLEM SET #1 Due
 * [ ] `Mon. Apr 13` - Complementation, PS#2 out
 * [ ] `Wed. Apr 15` - Genetic interactions: epistasis
+    * _Reading:_
+        * Ch. 6 (211-235) - Complementation
 * [ ] `Fri. Apr 17` - __QUIZ #2__
     * Fill out the [Post Quiz Survey](http://goo.gl/forms/AM8NWbZXrF)
 * [ ] `Mon. Apr 20` - Genetic interactions: enhancement and suppression
