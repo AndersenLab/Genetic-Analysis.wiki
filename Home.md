@@ -21,12 +21,14 @@ Click on a lecture to be taken to its [lecture guide](Lecture Guides)
 
 * [ ] `Mon. Mar 30` - [Mendelian Inheritance, Basic probability](Mendelian Inheritance, Basic probability)
     * Problem Set #1 Available
-    * Reading: Ch. 1 (1-26), Ch. 2 (27-49)
+    * Reading: Ch. 1 (1-26), Ch. 2 (27-34), Ch. 3 (81-89)
 * [ ] `Wed. Apr 01` - [[Chromosome theory, mitosis, and meiosis]]    
-    * Reading:
+    * Reading: Ch. 2 (34-54; pg. 65, 77, 78-79), Ch. 17 (599-622)
+    * 
 * [ ] `Fri. Apr 03` - __QUIZ #1__
     * Fill out the [Post Quiz Survey](http://goo.gl/forms/AM8NWbZXrF)
-* [ ] `Mon. Apr 06` - Recombination and mapping 
+* [ ] `Mon. Apr 06` - Recombination and mapping
+    * Reading: Ch. 3 (99-100), Ch. 4 (121-137
 * [ ] `Wed. Apr 08` - Screens, selections, mutants, and dosage 
 * [ ] `Fri. Apr 10` - PROBLEM SET #1 Due
 * [ ] `Mon. Apr 13` - Complementation, PS#2 out
