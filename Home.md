@@ -27,13 +27,18 @@ Click on a lecture to be taken to its [lecture guide](Lecture Guides)
         * Ch. 3 (81-89) - Independent Assortment
 * [ ] `Wed. Apr 01` - [[Chromosome theory, mitosis, and meiosis]]    
     * Reading: 
-        * Ch. 2 (34-54; 65; 77; 78-79) - Chromosomal basis of inheritance; Mitosis; Meiosis
-        * Ch. 17 (599-622) - Aneuploidy; Chromosome abnormalities
+        * Ch. 02 (034-054; 65; 77; 78-79) - Chromosomal basis of inheritance; Mitosis; Meiosis
+        * Ch. 03 (094-096) - Chromosomal basis of independent assortment
+        * Ch. 17 (606-616) - Chromosome abnormalities
 * [ ] `Fri. Apr 03` - __QUIZ #1__
     * Fill out the [Post Quiz Survey](http://goo.gl/forms/AM8NWbZXrF)
 * [ ] `Mon. Apr 06` - Recombination and mapping
-    * Reading: Ch. 3 (99-100), Ch. 4 (121-137
+    * _Reading:_
+        * Ch. 3 (099-101) - Recombination
+        * Ch. 4 (121-137) - Mapping by recombination
+        * Ch. 5 (188-192) - Bacteriophage genetics
 * [ ] `Wed. Apr 08` - Screens, selections, mutants, and dosage 
+    * _Reading_
 * [ ] `Fri. Apr 10` - PROBLEM SET #1 Due
 * [ ] `Mon. Apr 13` - Complementation, PS#2 out
 * [ ] `Wed. Apr 15` - Genetic interactions: epistasis
