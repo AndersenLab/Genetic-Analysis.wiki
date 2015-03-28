@@ -27,7 +27,7 @@ Click on a lecture to be taken to its [lecture guide](Lecture Guides)
         * Ch. 3 (81-89) - Independent Assortment
 * [ ] `Wed. Apr 01` - [[Chromosome theory, mitosis, and meiosis]]    
     * _Reading:_
-        * Ch. 02 (034-054; 65; 77; 78-79) - Chromosomal basis of inheritance; Mitosis; Meiosis
+        * Ch. 02 (034-065; 77; 78-79) - Chromosomal basis of inheritance; Mitosis; Meiosis
         * Ch. 03 (094-096) - Chromosomal basis of independent assortment
         * Ch. 17 (606-616) - Chromosome abnormalities
 * [ ] `Fri. Apr 03` - __QUIZ #1__
