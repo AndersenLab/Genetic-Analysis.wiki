@@ -41,8 +41,8 @@ Click on a lecture to be taken to its [lecture guide](Lecture Guides)
     * _Reading:_
         * Ch. 16 (553-558; 564-568) - Mutation types, Causes
         * Ch. 17 (599-606) - Gene Dosage
-* [ ] `Fri. Apr 10` - PROBLEM SET #1 Due
-* [ ] `Mon. Apr 13` - Complementation, PS#2 out
+* [ ] `Fri. Apr 10` - __PROBLEM SET #1 Due__
+* [ ] `Mon. Apr 13` - Complementation, Problem Set #2 out
 * [ ] `Wed. Apr 15` - Genetic interactions: epistasis
     * _Reading:_
         * Ch. 6 (211-235) - Complementation
@@ -51,27 +51,27 @@ Click on a lecture to be taken to its [lecture guide](Lecture Guides)
 * [ ] `Mon. Apr 20` - Genetic interactions: enhancement and suppression
 * [ ] `Wed. Apr 22` - Principles and methods of genetic analysis I
 * [ ] `Fri. Apr 24` - __PROBLEM SET #2 Due__
-* [ ] `Mon. Apr 27` - Principles and methods of genetic analysis II, PS#3 out
+* [ ] `Mon. Apr 27` - Principles and methods of genetic analysis II, Problem Set #3 out
 * [ ] `Wed. Apr 29` - Principles and methods of genetic analysis III
 * [ ] `Fri. May 01` - __MIDTERM EXAMINATION__
 * [ ] `Mon. May 04` - Developmental genetics I 
 * [ ] `Wed. May 06` - Developmental genetics II
 * [ ] `Fri. May 08` - __PROBLEM SET #3 Due__
-* [ ] `Mon. May 11` - Behavioral genetics
+* [ ] `Mon. May 11` - Behavioral genetics, Problem Set #4 out
 * [ ] `Wed. May 13` - Model organisms in genetics (from cells to humans) 
 * [ ] `Fri. May 15` - __QUIZ #3__
     * Fill out the [Post Quiz Survey](http://goo.gl/forms/AM8NWbZXrF)
 * [ ] `Mon. May 18` - Human variation and allele frequency spectrum
 * [ ] `Wed. May 20` - Pedigrees and linkage mapping
-* [ ] `Fri. May 22` - PROBLEM SET #4 Due
-* [ ] `Mon. May 25` - Linkage disequilibrium and population structure
+* [ ] `Fri. May 22` - __PROBLEM SET #4 Due__
+* [ ] `Mon. May 25` - Linkage disequilibrium and population structure, Problem Set #5 out
 * [ ] `Wed. May 27` - Complex traits and GWAS
 * [ ] `Fri. May 29` - __QUIZ #5__
     * Fill out the [Post Quiz Survey](http://goo.gl/forms/AM8NWbZXrF)
 * [ ] `Mon. June 01` - Epigenetics and transgenerational effects
 * [ ] `Wed. June 03` - Genome sequencing, exome sequencing, and what do we do
 * [ ] `Fri. June 05` - __PROBLEM SET #5 Due__
-* [ ] `???. June XX` - __FINAL EXAM__
+* [ ] `Wed. June 10 3-5 PM` - __FINAL EXAM__
 
 #### Resources
 
