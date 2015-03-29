@@ -9,7 +9,7 @@
 
 #### Problem Sets
 
-* __Problem Set #1__
+* __[Problem Set #1](https://github.com/AndersenLab/Genetic-Analysis/blob/master/problem_sets/PS1.pdf)__
 * __Problem Set #2__
 * __Problem Set #3__
 * __Problem Set #4__
@@ -20,7 +20,7 @@
 Click on a lecture to be taken to its [lecture guide](Lecture Guides)
 
 * [ ] `Mon. Mar 30` - [Mendelian Inheritance, Basic probability](Mendelian Inheritance, Basic probability)
-    * Problem Set #1 Available
+    * Problem Set #1 [Available](https://github.com/AndersenLab/Genetic-Analysis/blob/master/problem_sets/PS1.pdf)
     * _Reading:_
         * Ch. 1 (01-26) - Review
         * Ch. 2 (27-34) - Mendel's Experiments
