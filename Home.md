@@ -66,7 +66,7 @@ Click on a lecture to be taken to its [lecture guide](Lecture Guides)
 * [ ] `Mon. May 18` - Human variation and allele frequency spectrum
 * [ ] `Wed. May 20` - Pedigrees and linkage mapping
 * [ ] `Fri. May 22` - __PROBLEM SET #4 Due__
-* [ ] `Mon. May 25` - Linkage disequilibrium and population structure, Problem Set #5 out
+* [ ] `Mon. May 25` - NO CLASS - MEMORIAL DAY
 * [ ] `Wed. May 27` - Complex traits and GWAS
 * [ ] `Fri. May 29` - __QUIZ #5__
     * Fill out the [Post Quiz Survey](http://goo.gl/forms/AM8NWbZXrF)
