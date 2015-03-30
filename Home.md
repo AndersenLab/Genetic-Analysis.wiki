@@ -59,20 +59,21 @@ Click on a lecture to be taken to its [lecture guide](Lecture Guides)
 * [ ] `Mon. May 04` - Developmental genetics I 
 * [ ] `Wed. May 06` - Developmental genetics II
 * [ ] `Fri. May 08` - __QUIZ #3__
+    * Fill out the [Post Quiz Survey](http://goo.gl/forms/AM8NWbZXrF)
 * [ ] `Mon. May 11` - Behavioral genetics
 * [ ] `Wed. May 13` - Model organisms in genetics (from cells to humans) 
 * [ ] `Fri. May 15` - __PROBLEM SET #3 Due__
-    * Fill out the [Post Quiz Survey](http://goo.gl/forms/AM8NWbZXrF)
 * [ ] `Mon. May 18` - Human variation and allele frequency spectrum, Problem Set #4 out
 * [ ] `Wed. May 20` - Pedigrees and linkage mapping
 * [ ] `Fri. May 22` - __QUIZ #4__
+    * Fill out the [Post Quiz Survey](http://goo.gl/forms/AM8NWbZXrF)
 * [ ] `Mon. May 25` - NO CLASS - MEMORIAL DAY
 * [ ] `Wed. May 27` - Linkage disequilibrium and population structure
 * [ ] `Fri. May 29` - __PROBLEM SET #4 Due__
-    * Fill out the [Post Quiz Survey](http://goo.gl/forms/AM8NWbZXrF)
 * [ ] `Mon. June 01` - Complex traits and GWAS
 * [ ] `Wed. June 03` - Epigenetics and transgenerational effects
 * [ ] `Fri. June 05` - __Last QUIZ Make-up__Genome and exome sequencing: what do we do with these data?
+    * Fill out the [Post Quiz Survey](http://goo.gl/forms/AM8NWbZXrF)
 * [ ] `Wed. June 10 3-5 PM` - __FINAL EXAM__
 
 #### Resources
