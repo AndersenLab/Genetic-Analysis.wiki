@@ -58,21 +58,21 @@ Click on a lecture to be taken to its [lecture guide](Lecture Guides)
 * [ ] `Fri. May 01` - __MIDTERM EXAMINATION__
 * [ ] `Mon. May 04` - Developmental genetics I 
 * [ ] `Wed. May 06` - Developmental genetics II
-* [ ] `Fri. May 08` - __PROBLEM SET #3 Due__
-* [ ] `Mon. May 11` - Behavioral genetics, Problem Set #4 out
+* [ ] `Fri. May 08` - __QUIZ #3__
+* [ ] `Mon. May 11` - Behavioral genetics
 * [ ] `Wed. May 13` - Model organisms in genetics (from cells to humans) 
-* [ ] `Fri. May 15` - __QUIZ #3__
+* [ ] `Fri. May 15` - __PROBLEM SET #3 Due__
     * Fill out the [Post Quiz Survey](http://goo.gl/forms/AM8NWbZXrF)
-* [ ] `Mon. May 18` - Human variation and allele frequency spectrum
+* [ ] `Mon. May 18` - Human variation and allele frequency spectrum, Problem Set #4 out
 * [ ] `Wed. May 20` - Pedigrees and linkage mapping
-* [ ] `Fri. May 22` - __PROBLEM SET #4 Due__
+* [ ] `Fri. May 22` - __QUIZ #4__
 * [ ] `Mon. May 25` - NO CLASS - MEMORIAL DAY
-* [ ] `Wed. May 27` - Complex traits and GWAS
-* [ ] `Fri. May 29` - __QUIZ #5__
+* [ ] `Wed. May 27` - Linkage disequilibrium and population structure
+* [ ] `Fri. May 29` - __PROBLEM SET #4 Due__
     * Fill out the [Post Quiz Survey](http://goo.gl/forms/AM8NWbZXrF)
-* [ ] `Mon. June 01` - Epigenetics and transgenerational effects
-* [ ] `Wed. June 03` - Genome sequencing, exome sequencing, and what do we do
-* [ ] `Fri. June 05` - __PROBLEM SET #5 Due__
+* [ ] `Mon. June 01` - Complex traits and GWAS
+* [ ] `Wed. June 03` - Epigenetics and transgenerational effects
+* [ ] `Fri. June 05` - __Last QUIZ Make-up__Genome and exome sequencing: what do we do with these data?
 * [ ] `Wed. June 10 3-5 PM` - __FINAL EXAM__
 
 #### Resources
