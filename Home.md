@@ -52,10 +52,10 @@ Click on a lecture to be taken to its [lecture guide](Lecture Guides)
         * Ch. 6 (230-233) - Suppressors
 * [ ] `Wed. Apr 22` - Principles and methods of genetic analysis I
 * [ ] `Fri. Apr 24` - __PROBLEM SET #2 Due__
-* [ ] `Mon. Apr 27` - Principles and methods of genetic analysis II, Problem Set #3 out
+* [ ] `Mon. Apr 27` - Principles and methods of genetic analysis II
 * [ ] `Wed. Apr 29` - Principles and methods of genetic analysis III
 * [ ] `Fri. May 01` - __MIDTERM EXAMINATION__
-* [ ] `Mon. May 04` - Developmental genetics I 
+* [ ] `Mon. May 04` - Developmental genetics I, Problem Set #3 out
 * [ ] `Wed. May 06` - Developmental genetics II
 * [ ] `Fri. May 08` - __QUIZ #3__
     * Fill out the [Post Quiz Survey](http://goo.gl/forms/AM8NWbZXrF)
