@@ -72,7 +72,7 @@ Click on a lecture to be taken to its [lecture guide](Lecture Guides)
 * [ ] `Fri. May 29` - __PROBLEM SET #4 Due__
 * [ ] `Mon. June 01` - Complex traits and GWAS
 * [ ] `Wed. June 03` - Epigenetics and transgenerational effects
-* [ ] `Fri. June 05` - __Last QUIZ Make-up__Genome and exome sequencing: what do we do with these data?
+* [ ] `Fri. June 05` - __Last QUIZ Make-up__ Genome and exome sequencing
     * Fill out the [Post Quiz Survey](http://goo.gl/forms/AM8NWbZXrF)
 * [ ] `Wed. June 10 3-5 PM` - __FINAL EXAM__
 
