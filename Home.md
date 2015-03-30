@@ -13,7 +13,6 @@
 * __Problem Set #2__
 * __Problem Set #3__
 * __Problem Set #4__
-* __Problem Set #5__
 
 #### Course Outline
 
