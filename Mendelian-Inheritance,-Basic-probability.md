@@ -36,7 +36,7 @@ __The Law of Dominance__ - Some alleles are dominant while others are recessive;
 
 Mendel applied a new method to an existing problem - crossing pea plants; but he was also quite serindipitous in identifying some of the fundamental principles of genetics. There were several reasons why he was lucky:
 
-1. Pea plants are __diploid__, meaning they have two copies (alleles) of every gene.
+1. Pea plants are __diploid__, meaning they have two copies (alleles) of every autosomal chromosome. 
 1. Mendel examined 7 traits and identified the same patterns of inheritance in each. All seven of the traits he examined _not_ linked. It turns out that when genes are close together on chromosomes - they do not segregate independently. Therefore, Mendel's second law does not apply in all cases.
 1. The traits examined were not multigenic, or under the control of many genes.  
 1. The traits did not follow additional inheritence patterns such as codominance or incomplete dominance.
