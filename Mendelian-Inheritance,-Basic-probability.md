@@ -51,7 +51,35 @@ For example, two flowers (one red, one white) bred together produce offspring th
 
 __Codominance__ - Occurs when both alleles produce a phenotype independent of one another.
 
-The best example of this human blood type. The phenotype is the antigen present on the surface of erythrocytes (red blood cells). It is possible to express multiple antigens:
+The best example of this human ABO blood type. ABO blood type is controlled by the ABO gene. There are three alleles of the ABO gene: A, B, and O. The A and B alleles express A and B antigens that are expressed on the surface of erythrocytes (red blood cells), while the O type does not result in expression of any antigen. Crucially, the phenotype is the antigen, or antigens expressed. The following genotypes produce differing phenotypes:
+
+| Genotype | Phenotype |
+|----------|-----------|
+| AA       | A         |
+| BB       | B         |
+| AB       | AB        |
+| OO       | O         |
+
+#### Basic Probability
+
+Mendel's investigation of heredity revealed the presence of independent events (allelic segregation) that act in a predictable manner. We can use the rules of probability to determine the likelihood of observing the presence of two or more genotypes/phenotypes based on Mendel's laws.
+
+__Example__
+
+The following is a generalized Punnet Square:
+
+__Genotype__ 
+
+| Genotype | A  | a  |
+|----------|----|----|
+| A        | AA | Aa |
+| a        | Aa | aa |
+
+| Phenotype | A | a |
+|-----------|---|---|
+| A         | A | A |
+| a         | A | a |
+
 
 #### Further Resources
 
