@@ -9,9 +9,11 @@ Humans had been selectively breeding and domesticating organisms for tens of tho
 
 ### The Monohybrid Cross
 
-Mendel performed crosses using __true breeding strains__, meaning that when bred together (selfed) they produced offspring with the same phenotype. Mendel crossed a parental strain (Round=R) with a wrinkled true breeding strain (wrinkled=r) and observed that all progeny in the first generation (F1, 1st Filial Generation) were Round. He then selfed this F1 generation and observed offspring that Round:Wrinkled appeared in a roughly 3:1 ratio.
+Mendel performed crosses using __true breeding strains__, meaning that when bred together (selfed) they produced offspring with the same phenotype. Mendel crossed Round (R) plants with true breeding wrinkled (r) plants and observed that all progeny in the first generation (F1, 1st Filial Generation) were Round. He then selfed this F1 generation to produce an F2 generation and observed offspring that Round:Wrinkled appeared in a roughly 3:1 ratio. 
 
 ![Monohybrid Cross](http://teacherweb.com/CA/NogalesHighSchool/mespinoza/fig25Monohybrid.jpg)
+
+By comparing the parental, F1, and F2 generations one can formulate one of the basic principles of genetics - the __law of dominance__, which states that alleles that confer the __recessive__ phenotype will be masked by the alleles that confer the dominant phenotype.
 
 
 
