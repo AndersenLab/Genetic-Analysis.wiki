@@ -11,7 +11,7 @@ Humans had been selectively breeding and domesticating organisms for tens of tho
 
 Mendel performed crosses using __true breeding strains__, meaning that when bred together (selfed) they produced offspring with the same phenotype.
 
-[Monohybrid Cross](http://teacherweb.com/CA/NogalesHighSchool/mespinoza/fig25Monohybrid.jpg)
+![Monohybrid Cross](http://teacherweb.com/CA/NogalesHighSchool/mespinoza/fig25Monohybrid.jpg)
 
 
 
