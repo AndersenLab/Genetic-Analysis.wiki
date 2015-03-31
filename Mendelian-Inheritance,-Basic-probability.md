@@ -62,24 +62,11 @@ The best example of this human ABO blood type. ABO blood type is controlled by t
 
 #### Basic Probability
 
-Mendel's investigation of heredity revealed the presence of independent events (allelic segregation) that act in a predictable manner. We can use the rules of probability to determine the likelihood of observing the presence of two or more genotypes/phenotypes based on Mendel's laws.
+__p(A) = __  is shorthand notation for "The probability of event A occuring ="
 
-__Example__
+__The Product Rules__ states that the probability of any two independent events co-occuring is the product of their individual probabilities. For example, the probability of rolling a 12 with two dice is the probability of rolling a 6 on both dice (1/6 * 1/6 = 1/36).
 
-The following is a generalized Punnet Square:
-
-__Genotype__ 
-
-| Genotype | A  | a  |
-|----------|----|----|
-| A        | AA | Aa |
-| a        | Aa | aa |
-
-| Phenotype | A | a |
-|-----------|---|---|
-| A         | A | A |
-| a         | A | a |
-
+__The Sum Rule__ states that the probability of two or more events occuring is the sum of their individual probabilities. For example, the p(1 or 2) = 2/6 or 33.333%
 
 #### Further Resources
 
