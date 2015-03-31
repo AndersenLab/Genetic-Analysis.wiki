@@ -39,7 +39,7 @@ Mendel applied a new method to an existing problem - crossing pea plants; but he
 1. Pea plants are __diploid__, meaning they have two copies (alleles) of every autosomal chromosome. 
 1. Mendel examined 7 traits and identified the same patterns of inheritance in each. All seven of the traits he examined _not_ linked. It turns out that when genes are close together on chromosomes - they do not segregate independently. Therefore, Mendel's second law does not apply in all cases.
 1. The traits examined were not multigenic, or under the control of many genes.  
-1. The traits did not follow additional inheritence patterns such as codominance or incomplete dominance.
+1. The traits did not follow inheritence patterns such as codominance or incomplete dominance.
 
 #### Codominance and Incomplete Dominance
 
