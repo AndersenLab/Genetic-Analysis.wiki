@@ -1,3 +1,9 @@
+### What is Genetics
+
+Genetics is the study of heredity; the passing of traits from one generation to the next. The basic unit of heredity is a __gene__. 
+
+Gregor Johann Mendel (20 July 1822 – 6 January 1884) was the founder of the science of genetics. 
+
 ![Gregor Mendel](/AndersenLab/Genetic-Analysis/blob/master/img/Gregor_Mendel.png)
 
 
