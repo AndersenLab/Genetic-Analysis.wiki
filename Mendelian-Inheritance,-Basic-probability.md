@@ -1,6 +1,6 @@
 ### What is Genetics
 
-Genetics is the study of heredity; the passing of traits from one generation to the next. The basic unit of heredity is a __gene__. The founder of genetics, Gregor Mendel (1822–1884), never knew what a gene was, but he was able to formulate some of the basic principles of genetics that we still utilize today. These discoveries, like many in science, were made by doing two things:
+Genetics is the study of heredity; the study of how traits are passed from one generation to the next. The basic unit of heredity is a __gene__. The founder of genetics, Gregor Mendel (1822–1884), never knew what a gene was, but he was able to formulate some of the basic principles of genetics that we still utilize today. These discoveries, like many in science, were made by doing two things:
 
 1. Applying a new idea or way of thinking to an old problem.
 2. Being lucky.
@@ -9,9 +9,9 @@ Humans had been selectively breeding and domesticating organisms for tens of tho
 
 ### The Monohybrid Cross
 
+Mendel performed crosses using __true breeding strains__, meaning that when bred together (selfed) they produced offspring with the same phenotype.
 
 
-To 
 
 ![Gregor Mendel](/AndersenLab/Genetic-Analysis/blob/master/img/Gregor_Mendel.png)
 
