@@ -25,13 +25,12 @@ Mendel also performed a dihybrid cross:
 ![Dihybrid Cross](http://upload.wikimedia.org/wikipedia/en/thumb/a/ae/Grasak.JPG/350px-Grasak.JPG)
 
 From these crosses he was able to deduce three basic principles of genetics still in use today.
+
 __The Law of Segregation__ - During gamete formation, the alleles for each gene segregate from each other so that each gamete carries only one allele for each gene.
 
 __The Law of Independent Assortment__ - Genes for different traits can segregate independently during the formation of gametes.
 
 __The Law of Dominance__ - Some alleles are dominant while others are recessive; an organism with at least one dominant allele will display the effect of the dominant allele.
-
-
 
 #### Further Resources
 
