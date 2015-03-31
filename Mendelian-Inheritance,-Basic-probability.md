@@ -62,7 +62,7 @@ The best example of this human ABO blood type. ABO blood type is controlled by t
 
 #### Basic Probability
 
-__p(A) =__  is shorthand notation for "The probability of event A occuring ="
+__p(A)__  is shorthand notation for "The probability of event A occurring"
 
 __The Product Rules__ states that the probability of any two independent events co-occuring is the product of their individual probabilities. For example, the probability of rolling a 12 with two dice is the probability of rolling a 6 on both dice (1/6 * 1/6 = 1/36).
 
