@@ -7,16 +7,16 @@ Genetics is the study of heredity; the study of how traits are passed from one g
 1. Applying a new idea or way of thinking to an old problem.
 2. Being lucky.
 
-Humans had been selectively breeding and domesticating organisms for tens of thousands of years prior to Mendel's time, but the basic rules that governed inheritance were not known. Mendel's "new idea applied to an old problem" was to _quantify_ the results of genetic crosses in pea plants. From the results, he was able to establish some basic rules which are fundamental to genetic analysis today.
+Humans had been selectively breeding and domesticating organisms for tens of thousands of years prior to Mendel's time, but the basic rules that governed inheritance were not known. Mendel's "new idea applied to an old problem" was to _quantify_ the results of genetic crosses in pea plants. From the results, he was able to establish some basic rules which are fundamental to genetic analysis today. See below to find out why he was lucky.
 
 ### Mendels Laws
 
-Mendel established fundamentals of genetics by performing crosses between pea plants with different traits. Mendel chose to use pea plants for a number of reasons:
+Mendel established fundamentals of genetics by performing crosses between pea plants with different traits. Mendel chose to use pea plants for a two reasons:
 
-1. Control over which strains crossed.
-1. A reproducible __true breeding strain__. When True breeding strains are bred together they produce offspring with the same phenotype.
+1. __Ease of Experimental Manipulation__ - Control over which strains crossed. In other words - the ability to _experimentally manipulate generations of individuals_.
+1. A reproducible __strain__. When True breeding strains are bred together they produce offspring with the same phenotype. This is essential for experimental validation.
 
-The simplest cross performed cross he performed was a __monohybrid cross__ which involves crossing two individuals with different __alleles__ at the same __locus__.  
+The simplest cross performed cross mendel performed was a __monohybrid cross__ which involves crossing two individuals with different __alleles__ at the same __locus__.  
 
 ![Monohybrid Cross](http://teacherweb.com/CA/NogalesHighSchool/mespinoza/fig25Monohybrid.jpg)
 
@@ -31,6 +31,27 @@ __The Law of Segregation__ - During gamete formation, the alleles for each gene 
 __The Law of Independent Assortment__ - Genes for different traits can segregate independently during the formation of gametes.
 
 __The Law of Dominance__ - Some alleles are dominant while others are recessive; an organism with at least one dominant allele will display the effect of the dominant allele.
+
+#### Mendel's Luck
+
+Mendel applied a new method to an existing problem - crossing pea plants; but he was also quite serindipitous in identifying some of the fundamental principles of genetics. There were several reasons why he was lucky:
+
+1. Pea plants are __diploid__, meaning they have two copies (alleles) of every gene.
+1. Mendel examined 7 traits and identified the same patterns of inheritance in each. All seven of the traits he examined _not_ linked. It turns out that when genes are close together on chromosomes - they do not segregate independently. Therefore, Mendel's second law does not apply in all cases.
+1. The traits examined were not multigenic, or under the control of many genes.  
+1. The traits did not follow additional inheritence patterns such as codominance or incomplete dominance.
+
+#### Codominance and Incomplete Dominance
+
+In addition to a Dominant/Recessive relationship between alleles at the same locus, it is possible to have additional relationship types.
+
+__Incomplete Dominance__ - Occurs when both alleles contribute to a phenotype.
+
+For example, two flowers (one red, one white) bred together produce offspring that are pink. 
+
+__Codominance__ - Occurs when both alleles produce a phenotype independent of one another.
+
+The best example of this human blood type. The phenotype is the antigen present on the surface of erythrocytes (red blood cells). It is possible to express multiple antigens:
 
 #### Further Resources
 
