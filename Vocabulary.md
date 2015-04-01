@@ -7,7 +7,7 @@ __Pro Tip:__ Use `Ctrl + F` (windows) or `Cmd + F` (mac) to quickly find a term.
 
 ### A 
 
-__Aneuploidy__ - Having particular chromosomes or regions of chromosomes in extra or fewer copies than in the wild type.
+* __Aneuploidy__ - Having particular chromosomes or regions of chromosomes in extra or fewer copies than in the wild type.
 
 ### B 
 ### C 
