@@ -13,6 +13,10 @@
 * ♂ - Male
 * ♀ - Female
 
+#### Non-disjunction
+
+* __Non-disjunction__ is the failure of one or more pairs of homologous chromosomes or sister chromatids to separate normally during nuclear division, usually resulting in an abnormal distribution of chromosomes in the daughter nuclei.
+
 #### Further Resources
 
 * [Developing the Chromosome Theory](http://www.nature.com/scitable/topicpage/developing-the-chromosome-theory-164)
