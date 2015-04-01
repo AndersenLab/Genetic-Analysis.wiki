@@ -6,8 +6,14 @@ __Pro Tip:__ Use `Ctrl + F` (windows) or `Cmd + F` (mac) to quickly find a term.
 
 
 ### A 
+
+__Aneuploidy__ - Having particular chromosomes or regions of chromosomes in extra or fewer copies than in the wild type.
+
 ### B 
 ### C 
+
+* __Cytokinesis__ - the process in which the cytoplasm of a single eukaryotic cell is divided to form two daughter cells.
+
 ### D
 
 * __Diploid__ - An individual with two sets of homologous chromosomes.
@@ -40,11 +46,13 @@ __Pro Tip:__ Use `Ctrl + F` (windows) or `Cmd + F` (mac) to quickly find a term.
 ### P
 
 * __Phenotype__ - All of the traits or characteristics of an individual. 
+* __Polyploidy__ - Containing more than two homologous sets of chromosomes.
 
 ### Q 
 ### R
 
 * __Recessive__ - The phenotypic trait not observed in an individual heterozygous a particular locus.
+* __Recipricol Cross__ - a pair of crosses between a male of one strain and a female of another, and vice versa.
 
 ### T
 
