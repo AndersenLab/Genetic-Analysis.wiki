@@ -8,10 +8,10 @@
 
 #### Gender Symbols
 
-☿ - Virgin Female
-⚥ - Hermaphrodite
-♂ - Male
-♀ - Famale
+* ☿ - Virgin Female
+* ⚥ - Hermaphrodite
+* ♂ - Male
+* ♀ - Female
 
 #### Further Resources
 
