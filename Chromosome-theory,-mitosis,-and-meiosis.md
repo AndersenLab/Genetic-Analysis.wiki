@@ -4,7 +4,7 @@
 
 #### Meiosis
 
-![Meiosis](http://commons.wikimedia.org/wiki/File%3AMeiosis_diagram.jpg)
+![Meiosis](http://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Meiosis_diagram.jpg/1280px-Meiosis_diagram.jpg)
 
 #### Further Resources
 
