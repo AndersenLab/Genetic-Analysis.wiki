@@ -1,5 +1,7 @@
 ![Gregor Mendel](/AndersenLab/Genetic-Analysis/blob/master/img/Gregor_Mendel.png)
 
+[Download Slides](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/L01_Mendelian_Inheritance.pdf)
+
 ### What is Genetics
 
 Genetics is the study of heredity. The basic unit of heredity is a __gene__. The founder of genetics, Gregor Mendel (1822–1884), never knew what a gene was, but he was able to formulate some of the basic principles of genetics that we still utilize today. These discoveries, like many in science, were made by doing two things:
