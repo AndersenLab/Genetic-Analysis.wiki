@@ -17,6 +17,8 @@
 
 * __Non-disjunction__ is the failure of one or more pairs of homologous chromosomes or sister chromatids to separate normally during nuclear division, usually resulting in an abnormal distribution of chromosomes in the daughter nuclei.
 
+Consider the following cross between a red eyed (wild type) male and a white eyed female. On average, approximately 1/2000 offspring will be red eyed males (X+Y) and white eyed female (X<sup>w</sup>Xw)
+
 ![Non-Disjunction Cross](https://raw.githubusercontent.com/AndersenLab/Genetic-Analysis/master/img/drosophila_NDJ_cross.png)
 
 ![NDJ 1](https://raw.githubusercontent.com/AndersenLab/Genetic-Analysis/master/img/NDJ_1.png)
