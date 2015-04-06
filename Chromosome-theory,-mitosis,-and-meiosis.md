@@ -26,9 +26,14 @@ Consider the following cross between a red eyed (wild type) male and a white eye
 Red eyed males and white eyed females can result from non-disjunction occurring in meiosis I. These are the crosses that will produce these results:
 
 * X<sup>null</sup> x X<sup>w+</sup> will produce red eyed males.
-* X<sup>w</sup>X<sup>w</sup> x Y will be white eyed females.
+* X<sup>w</sup>X<sup>w</sup> x Y will produce white eyed females.
 
 ![NDJ 2](https://raw.githubusercontent.com/AndersenLab/Genetic-Analysis/master/img/NDJ_2.png)
+
+Non-disjunction occurring during meiosis II can also produce the unexpected red eyed males and white eyed females.
+
+* X<sup>null</sup> x X<sup>w+</sup> will produce red eyed males.
+* X<sup>w</sup>X<sup>w</sup> x Y will produce white eyed females.
 
 #### Further Resources
 
