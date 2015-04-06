@@ -17,6 +17,12 @@
 
 * __Non-disjunction__ is the failure of one or more pairs of homologous chromosomes or sister chromatids to separate normally during nuclear division, usually resulting in an abnormal distribution of chromosomes in the daughter nuclei.
 
+![Non-Disjunction Cross](https://raw.githubusercontent.com/AndersenLab/Genetic-Analysis/master/img/drosophila_NDJ_cross.png)
+
+![NDJ 1](https://raw.githubusercontent.com/AndersenLab/Genetic-Analysis/master/img/NDJ_1.png)
+
+![NDJ 2](https://raw.githubusercontent.com/AndersenLab/Genetic-Analysis/master/img/NDJ_2.png)
+
 #### Further Resources
 
 * [Developing the Chromosome Theory](http://www.nature.com/scitable/topicpage/developing-the-chromosome-theory-164)
