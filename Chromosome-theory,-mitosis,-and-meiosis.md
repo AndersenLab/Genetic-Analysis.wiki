@@ -1,5 +1,5 @@
-[Download Slides #1](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/L02_Chromosometheory_Mitosis_Meiosis.pdf)
-[Download Slides #2](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/L02_addendum_NDJ.pdf)
+* [Download Slides #1](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/L02_Chromosometheory_Mitosis_Meiosis.pdf)
+* [Download Slides #2](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/L02_addendum_NDJ.pdf)
 
 #### Mitosis
 
