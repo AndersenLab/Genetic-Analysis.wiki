@@ -1,3 +1,6 @@
+[Download Slides #1](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/L02_Chromosometheory_Mitosis_Meiosis.pdf)
+[Download Slides #2](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/L02_addendum_NDJ.pdf)
+
 #### Mitosis
 
 ![Mitosis](http://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Animal_cell_cycle.svg/1000px-Animal_cell_cycle.svg.png)
