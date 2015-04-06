@@ -40,5 +40,6 @@ Non-disjunction occurring during meiosis II can also produce the unexpected red 
 
 #### Further Resources
 
+* [Non-disjunction I and II Video](https://www.youtube.com/watch?v=nQ3Rjh661X8) - Explanatory video of non-disjunction during meiosis I and II.
 * [Developing the Chromosome Theory](http://www.nature.com/scitable/topicpage/developing-the-chromosome-theory-164)
 * [Mitosis and Meiosis Guide](http://courses.bio.indiana.edu/L311-Forrester/mitmeirev.pdf) - Good guide detailing how to count chromosomes and chromatids.
