@@ -31,7 +31,7 @@ Click on a lecture to be taken to its [lecture guide](Lecture Guides)
         * Ch. 17 (606-623) - Chromosome abnormalities
 * [ ] `Fri. Apr 03` - __QUIZ #1__
     * Fill out the [Post Quiz Survey](http://goo.gl/forms/AM8NWbZXrF)
-* [ ] `Mon. Apr 06` - Recombination and mapping
+* [ ] `Mon. Apr 06` - [[Recombination and mapping]]
     * _Reading:_
         * Ch. 3 (99-101) - Recombination
         * Ch. 4 (121-137; 148-150) - Mapping by recombination
