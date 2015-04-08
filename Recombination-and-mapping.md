@@ -13,3 +13,7 @@ Recombination produces __recombinant__ and __parental__ chromosome products.
 #### Marey Maps
 
 ![Marey Map](https://raw.githubusercontent.com/AndersenLab/Genetic-Analysis/master/img/marey_map.png)
+
+#### Additional Resources
+
+* [Recombination and Mapping](http://www.nature.com/scitable/topicpage/thomas-hunt-morgan-genetic-recombination-and-gene-496)
