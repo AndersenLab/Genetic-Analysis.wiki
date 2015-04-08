@@ -35,7 +35,7 @@ Click on a lecture to be taken to its [lecture guide](Lecture Guides)
     * _Reading:_
         * Ch. 3 (99-101) - Recombination
         * Ch. 4 (121-137; 148-150) - Mapping by recombination
-* [ ] `Wed. Apr 08` - Screens, selections, mutants, and dosage 
+* [ ] `Wed. Apr 08` - [[Screens, selections, mutants, and dosage]]
     * _Reading:_
         * Ch. 16 (553-558; 564-568) - Mutation types, Causes
 * [ ] `Fri. Apr 10` - __PROBLEM SET #1 Due__
