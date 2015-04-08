@@ -2,9 +2,14 @@
 
 #### Recombination 
 
-__Recombination produces __recombinant__ and __parental__ chromosome products.
+Recombination produces __recombinant__ and __parental__ chromosome products.
+
+![Recombination](https://raw.githubusercontent.com/AndersenLab/Genetic-Analysis/master/img/meiosis_recombination.png)
 
 #### Three Factor Cross
 
+![Three factor cross](https://raw.githubusercontent.com/AndersenLab/Genetic-Analysis/master/img/three_factor_cross.png)
 
 #### Marey Maps
+
+![Marey Map](https://raw.githubusercontent.com/AndersenLab/Genetic-Analysis/master/img/marey_map.png)
