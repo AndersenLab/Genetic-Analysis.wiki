@@ -16,4 +16,4 @@ Recombination produces __recombinant__ and __parental__ chromosome products.
 
 #### Additional Resources
 
-* [Recombination and Mapping](http://www.nature.com/scitable/topicpage/thomas-hunt-morgan-genetic-recombination-and-gene-496)
+* [Recombination and Mapping - Nature Guide](http://www.nature.com/scitable/topicpage/thomas-hunt-morgan-genetic-recombination-and-gene-496)
