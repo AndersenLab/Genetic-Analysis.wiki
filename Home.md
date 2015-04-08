@@ -60,18 +60,18 @@ Click on a lecture to be taken to its [lecture guide](Lecture Guides)
 * [ ] `Fri. May 08` - __QUIZ #3__
     * Fill out the [Post Quiz Survey](http://goo.gl/forms/AM8NWbZXrF)
 * [ ] `Mon. May 11` - Behavioral genetics
-* [ ] `Wed. May 13` - Model organisms in genetics (from cells to humans) 
+* [ ] `Wed. May 13` - Human variation and allele frequency spectrum
 * [ ] `Fri. May 15` - __PROBLEM SET #3 Due__
-* [ ] `Mon. May 18` - Human variation and allele frequency spectrum, Problem Set #4 out
-* [ ] `Wed. May 20` - Pedigrees and linkage mapping
+* [ ] `Mon. May 18` - Pedigrees and phase, Problem Set #4 out
+* [ ] `Wed. May 20` - Linkage mapping and LOD scores
 * [ ] `Fri. May 22` - __QUIZ #4__
     * Fill out the [Post Quiz Survey](http://goo.gl/forms/AM8NWbZXrF)
 * [ ] `Mon. May 25` - NO CLASS - MEMORIAL DAY
 * [ ] `Wed. May 27` - Linkage disequilibrium and population structure
 * [ ] `Fri. May 29` - __PROBLEM SET #4 Due__
 * [ ] `Mon. June 01` - Complex traits and GWAS
-* [ ] `Wed. June 03` - Epigenetics and transgenerational effects
-* [ ] `Fri. June 05` - __Last QUIZ Make-up__ Genome and exome sequencing
+* [ ] `Wed. June 03` - __Last QUIZ Make-up__
+* [ ] `Fri. June 05` -  No class, Reading week
     * Fill out the [Post Quiz Survey](http://goo.gl/forms/AM8NWbZXrF)
 * [ ] `Wed. June 10 3-5 PM` - __FINAL EXAM__
 
