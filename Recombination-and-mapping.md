@@ -2,6 +2,8 @@
 
 #### Recombination 
 
+__Recombination produces __recombinant__ and __parental__ chromosome products.
+
 #### Three Factor Cross
 
 
