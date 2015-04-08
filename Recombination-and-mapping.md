@@ -14,7 +14,7 @@ Genetic crosses can be used to determine genetic distance, which is measured in 
 
 #### Marey Maps
 
-__MareyMap__ is a software package that can be used to visualize the relationship between recombination (centimorgan) frequency and physical position. The plot below illustrates the relationship in __C. elegans__.
+__MareyMap__ is a software package that can be used to visualize the relationship between recombination (centimorgan) frequency and physical position. The plot below illustrates the relationship in _C. elegans_.
 
 ![Marey Map](https://raw.githubusercontent.com/AndersenLab/Genetic-Analysis/master/img/marey_map.png)
 
