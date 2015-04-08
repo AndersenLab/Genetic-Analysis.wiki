@@ -54,6 +54,10 @@ __Pro Tip:__ Use `Ctrl + F` (windows) or `Cmd + F` (mac) to quickly find a term.
 * __Recessive__ - The phenotypic trait not observed in an individual heterozygous a particular locus.
 * __Recipricol Cross__ - a pair of crosses between a male of one strain and a female of another, and vice versa.
 
+### S
+
+* __Synthetic Lethality__ - Lethality resulting from a combination of mutations occurring in two or more genes. 
+ 
 ### T
 
 * __Test Cross__ - Cross of an individual with an individual that is homozygous for alleles that confer the recessive phenotype.
