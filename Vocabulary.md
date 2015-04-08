@@ -42,6 +42,9 @@ __Pro Tip:__ Use `Ctrl + F` (windows) or `Cmd + F` (mac) to quickly find a term.
 * __Locus__ - Site on a chromosome where a gene is located.
 
 ### M 
+
+* __Marey Map__ - A visual representation of the relationship between genetic linkage and physical location of genetic markers.
+
 ### N 
 ### O 
 ### P
