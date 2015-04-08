@@ -21,3 +21,4 @@ __MareyMap__ is a software package that can be used to visualize the relationshi
 #### Additional Resources
 
 * [Recombination and Mapping - Nature Guide](http://www.nature.com/scitable/topicpage/thomas-hunt-morgan-genetic-recombination-and-gene-496)
+* [Three Factor Cross Tutorial](http://www.ncbi.nlm.nih.gov/books/NBK22073/)
