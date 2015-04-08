@@ -1,0 +1,1 @@
+* [Download Lecture Slides](https://github.com/AndersenLab/Genetic-Analysis/raw/master/lectures/L04_Screens_Selections_Dosage.pdf)
