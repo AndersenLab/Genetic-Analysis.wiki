@@ -25,6 +25,8 @@ __Pro Tip:__ Use `Ctrl + F` (windows) or `Cmd + F` (mac) to quickly find a term.
 ### G
 
 * __Gene__ - the unit of heredity.
+* __Genetic Selection__ - A growth condition that allows for selective propagation of genetically marked cells.
+* __Genetic Screen__ - A growth condition where both mutant and wild-type are able to grow but can be distinguished phenotypically.
 * __Genotype__ - All of the alleles of an individual.
 
 ### H
