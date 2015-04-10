@@ -19,6 +19,7 @@ __Pro Tip:__ Use `Ctrl + F` (windows) or `Cmd + F` (mac) to quickly find a term.
 
 * __Diploid__ - An individual with two sets of homologous chromosomes.
 * __Dominant__ - The phenotypic trait observed in an individual heterozygous a particular locus.
+* __Dominant Negative__ - (antimorph) - a mutation that acts antagonistically to the wild-type allele. Therefore, the presence of a dominant negative allele will alter the phenotype even in the presence of the wild type allele.
 
 ### E
 ### F 
