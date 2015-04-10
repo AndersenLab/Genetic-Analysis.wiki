@@ -22,6 +22,9 @@ __Pro Tip:__ Use `Ctrl + F` (windows) or `Cmd + F` (mac) to quickly find a term.
 * __Dominant Negative__ - (antimorph) - a mutation that acts antagonistically to the wild-type allele. Therefore, the presence of a dominant negative allele will alter the phenotype even in the presence of the wild type allele.
 
 ### E
+
+* __Expressivity__ - the level of variation observed in a mutant phenotype among individuals carrying the same genotype.
+
 ### F 
 ### G
 
@@ -53,6 +56,7 @@ __Pro Tip:__ Use `Ctrl + F` (windows) or `Cmd + F` (mac) to quickly find a term.
 ### O 
 ### P
 
+* __Penetrance__ - the extent to which a particular gene or set of genes is expressed in the phenotypes of individuals carrying it, measured by the proportion of carriers showing the characteristic phenotype.
 * __Phenotype__ - All of the traits or characteristics of an individual. 
 * __Polyploidy__ - Containing more than two homologous sets of chromosomes.
 
