@@ -9,8 +9,8 @@
 
 #### Problem Sets
 
-* __[Problem Set #1](https://github.com/AndersenLab/Genetic-Analysis/blob/master/problem_sets/PS1.pdf)__
-* __[Problem Set #2](https://github.com/AndersenLab/Genetic-Analysis/blob/master/problem_sets/PS2.pdf)__
+* __[Problem Set #1](https://github.com/AndersenLab/Genetic-Analysis/raw/master/problem_sets/PS1.pdf)__
+* __[Problem Set #2](https://github.com/AndersenLab/Genetic-Analysis/raw/master/problem_sets/PS2.pdf)__
 * __Problem Set #3__
 * __Problem Set #4__
 
@@ -19,7 +19,7 @@
 Click on a lecture to be taken to its [lecture guide](Lecture Guides)
 
 * [ ] `Mon. Mar 30` - [Mendelian Inheritance, Basic probability](Mendelian Inheritance, Basic probability)
-    * Problem Set #1 [Available](https://github.com/AndersenLab/Genetic-Analysis/blob/master/problem_sets/PS1.pdf)
+    * Problem Set #1 [Available](https://github.com/AndersenLab/Genetic-Analysis/raw/master/problem_sets/PS1.pdf)
     * _Reading:_
         * Ch. 1 (1-26) - Review
         * Ch. 2 (27-34) - Mendel's Experiments
@@ -39,7 +39,7 @@ Click on a lecture to be taken to its [lecture guide](Lecture Guides)
     * _Reading:_
         * Ch. 16 (553-558; 564-568) - Mutation types, Causes
 * [ ] `Fri. Apr 10` - __PROBLEM SET #1 Due__
-* [ ] `Mon. Apr 13` - Complementation, Problem Set #2 [available](https://github.com/AndersenLab/Genetic-Analysis/blob/master/problem_sets/PS2.pdf)
+* [ ] `Mon. Apr 13` - Complementation, Problem Set #2 [available](https://github.com/AndersenLab/Genetic-Analysis/raw/master/problem_sets/PS2.pdf)
     * _Reading:_
         * Ch. 6 (211-218) - Complementation
 * [ ] `Wed. Apr 15` - Genetic interactions: epistasis
