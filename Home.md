@@ -10,7 +10,7 @@
 #### Problem Sets
 
 * __[Problem Set #1](https://github.com/AndersenLab/Genetic-Analysis/blob/master/problem_sets/PS1.pdf)__
-* __Problem Set #2__
+* __[Problem Set #2](https://github.com/AndersenLab/Genetic-Analysis/blob/master/problem_sets/PS2.pdf)__
 * __Problem Set #3__
 * __Problem Set #4__
 
@@ -39,7 +39,7 @@ Click on a lecture to be taken to its [lecture guide](Lecture Guides)
     * _Reading:_
         * Ch. 16 (553-558; 564-568) - Mutation types, Causes
 * [ ] `Fri. Apr 10` - __PROBLEM SET #1 Due__
-* [ ] `Mon. Apr 13` - Complementation, Problem Set #2 out
+* [ ] `Mon. Apr 13` - Complementation, Problem Set #2 [available](https://github.com/AndersenLab/Genetic-Analysis/blob/master/problem_sets/PS2.pdf)
     * _Reading:_
         * Ch. 6 (211-218) - Complementation
 * [ ] `Wed. Apr 15` - Genetic interactions: epistasis
