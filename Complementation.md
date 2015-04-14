@@ -2,4 +2,3 @@
 
 ### Further Resources
 
-* [Muller's Morphs](http://en.wikipedia.org/wiki/Muller%27s_morphs)
