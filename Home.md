@@ -9,7 +9,7 @@
 
 #### Problem Sets
 
-* __[Problem Set #1](https://github.com/AndersenLab/Genetic-Analysis/raw/master/problem_sets/PS1.pdf)__
+* __[Problem Set #1](https://github.com/AndersenLab/Genetic-Analysis/raw/master/problem_sets/PS1.pdf)__ - __[PS1 Key](https://github.com/AndersenLab/Genetic-Analysis/blob/master/problem_sets/PS1_key.pdf)__
 * __[Problem Set #2](https://github.com/AndersenLab/Genetic-Analysis/raw/master/problem_sets/PS2.pdf)__
 * __Problem Set #3__
 * __Problem Set #4__
