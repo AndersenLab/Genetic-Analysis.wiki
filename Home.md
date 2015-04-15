@@ -43,7 +43,7 @@ Click on a lecture to be taken to its [lecture guide](Lecture Guides)
     * Problem Set #2 [available](https://github.com/AndersenLab/Genetic-Analysis/raw/master/problem_sets/PS2.pdf)
     * _Reading:_
         * Ch. 6 (211-218) - Complementation
-* [ ] `Wed. Apr 15` - Genetic interactions: epistasis
+* [ ] `Wed. Apr 15` - [[Genetic interactions: epistasis]]
     * _Reading:_
         * Ch. 6 (219-235) - Genetic interactions
 * [ ] `Fri. Apr 17` - __QUIZ #2__
