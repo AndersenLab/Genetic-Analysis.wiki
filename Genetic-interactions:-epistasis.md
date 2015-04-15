@@ -1,1 +1,1 @@
-* [Download Lecture](https://github.com/AndersenLab/Genetic-Analysis/raw/master/lectures/L06_GeneticInteractions_Epistasis.pdf)
+* [Download Lecture Slides](https://github.com/AndersenLab/Genetic-Analysis/raw/master/lectures/L06_GeneticInteractions_Epistasis.pdf)
