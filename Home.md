@@ -69,7 +69,8 @@ Click on a lecture to be taken to its [lecture guide](Lecture Guides)
     * Fill out the [Post Quiz Survey](http://goo.gl/forms/AM8NWbZXrF)
 * [ ] `Mon. May 25` - NO CLASS - MEMORIAL DAY
 * [ ] `Wed. May 27` - Linkage disequilibrium and population structure
-* [ ] `Fri. May 29` - __PROBLEM SET #4 Due__ Last quiz make-up
+* [ ] `Fri. May 29` - __PROBLEM SET #4 Due__ 
+    * Last quiz make-up
 * [ ] `Mon. June 01` - Complex traits and GWAS
 * [ ] `Wed. June 03` -  No class, Reading week
 * [ ] `Fri. June 05` -  No class, Reading week
