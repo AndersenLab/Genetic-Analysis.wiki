@@ -48,7 +48,7 @@ Click on a lecture to be taken to its [lecture guide](Lecture Guides)
         * Ch. 6 (219-235) - Genetic interactions
 * [ ] `Fri. Apr 17` - __QUIZ #2__
     * Fill out the [Post Quiz Survey](http://goo.gl/forms/AM8NWbZXrF)
-* [ ] `Mon. Apr 20` - Genetic interactions: enhancement and suppression
+* [ ] `Mon. Apr 20` - [[Genetic interactions: enhancement and suppression]]
     * _Reading:_
         * Ch. 6 (230-233) - Suppressors
 * [ ] `Wed. Apr 22` - Principles and methods of genetic analysis I
