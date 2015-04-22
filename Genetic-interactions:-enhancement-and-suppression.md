@@ -16,3 +16,5 @@ How is it possible to determine when incomplete penetrance is occurring? In clon
 
 #### Further Resources
 
+* [Penetrance and Expressivity](http://www.ncbi.nlm.nih.gov/books/NBK22090/) - A good overview.
+
