@@ -19,4 +19,4 @@ In a regulatory pathway, __downstream (later)__ genes can mask (or be epistatic 
 
 #### Further Resources
 
-* [Epistasis](http://www.gs.washington.edu/academics/courses/kurjan/37203/quiz/images/epistasis.pdf) - Excellent overview and explanation of biosynthetic vs. regulatory pathways.
+* [Epistasis](http://www.gs.washington.edu/academics/courses/kurjan/37203/quiz/images/epistasis.pdf) - Excellent overview and explanation of biosynthetic (metabolic) vs. regulatory pathways.
