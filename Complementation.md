@@ -1,7 +1,12 @@
 * [Download Lecture Slides](https://github.com/AndersenLab/Genetic-Analysis/raw/master/lectures/L05_Complementation.pdf)
 
+#### Complementation Example
+
 ![Complementation](http://upload.wikimedia.org/wikipedia/commons/f/fa/Complementation.svg)
+
+The cross above is an example of genetic complementation. Two white eyed strains are observed, and we want to know whether they suffer a loss of function mutation in the same gene. To determine whether or not this is the case, we can cross the two strains and observe whether the offspring have the wild type phenotype or the mutant (white eyed) phenotype. If they do not, then the mutations are said to __complement__ one another, and occur in different genes.
 
 ### Further Resources
 
 * [Genetic Complementation](http://en.wikipedia.org/wiki/Complementation_%28genetics%29) - Complementation on Wikipedia
+* [Complementation - MIT Open Courseware](https://www.youtube.com/watch?v=uERjKWXO4NQ) - Video explaining complementation
