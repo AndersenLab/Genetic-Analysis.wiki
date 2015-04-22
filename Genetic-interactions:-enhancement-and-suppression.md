@@ -14,6 +14,12 @@ Similarly, the severity of a phenotype or disease can differ among people with t
 
 How is it possible to determine when incomplete penetrance is occurring? In clonal populations of organisms (such a _C. elegans_) it is very straightforward. If the trait being examined is observed to be incompletely penetrant, then individual worms can be isolated and allowed to self-fertilize and produce offspring. You can then examine the resulting phenotypes and observe whether the trait is again observed with a similar frequency. 
 
+#### Suppressors and Enhancers
+
+__Suppressors__ - make the mutant phenotype better. The normal function of the gene is to act in opposition to a suppressor.
+
+__Enhancer__ - make mutant phenotypes worse. The normal function of the enhancer gene acts with the same effect as the original gene.
+
 #### Further Resources
 
 * [Penetrance and Expressivity](http://www.ncbi.nlm.nih.gov/books/NBK22090/) - A good overview.
