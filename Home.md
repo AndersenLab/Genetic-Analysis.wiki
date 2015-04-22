@@ -14,6 +14,10 @@
 * __Problem Set #3__
 * __Problem Set #4__
 
+#### Quiz Keys
+
+* __[Quiz 1 Key](https://github.com/AndersenLab/Genetic-Analysis/raw/master/quizzes/Quiz1Key.pdf)__
+
 #### Course Outline
 
 Click on a lecture to be taken to its [lecture guide](Lecture Guides)
