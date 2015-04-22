@@ -30,6 +30,7 @@ __Pro Tip:__ Use `Ctrl + F` (windows) or `Cmd + F` (mac) to quickly find a term.
 
 ### E
 
+* __Enhancer__ - enhancers modify the existing mutant phenotypes by making the mutant phenotype worse (enhancing it). The normal function of the enhancer gene acts with the same effect as the original gene.
 * __Expressivity__ - the level of variation observed in a mutant phenotype among individuals carrying the same genotype.
 
 ### F 
@@ -78,6 +79,7 @@ __Pro Tip:__ Use `Ctrl + F` (windows) or `Cmd + F` (mac) to quickly find a term.
 
 ### S
 
+* __Suppressor__ - Suppressors make a mutant phenotype better. Their normal function __acts oppositely__ to the function of the originally mutated gene.
 * __Synthetic Lethality__ - Lethality resulting from a combination of mutations occurring in two or more genes. 
  
 ### T
