@@ -49,6 +49,9 @@ __Pro Tip:__ Use `Ctrl + F` (windows) or `Cmd + F` (mac) to quickly find a term.
 
 
 ### I 
+
+* __Incomplete Penetrance__ - the proportion of individuals carrying a particular variant of a gene that also expresses an associated trait.
+
 ### J 
 ### K 
 ### L
