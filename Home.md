@@ -33,7 +33,7 @@ Click on a lecture to be taken to its [lecture guide](Lecture Guides)
         * Ch. 02 (34-65; 77-79) - Chromosomal basis of inheritance; Mitosis; Meiosis
         * Ch. 03 (94-98) - Chromosomal basis of independent assortment
         * Ch. 17 (606-623) - Chromosome abnormalities
-* [ ] `Fri. Apr 03` - __QUIZ #1__
+* [ ] `Fri. Apr 03` - __QUIZ #1__ - [Key](https://github.com/AndersenLab/Genetic-Analysis/raw/master/quizzes/Quiz1Key.pdf)
     * Fill out the [Post Quiz Survey](http://goo.gl/forms/AM8NWbZXrF)
 * [ ] `Mon. Apr 06` - [[Recombination and mapping]]
     * _Reading:_
