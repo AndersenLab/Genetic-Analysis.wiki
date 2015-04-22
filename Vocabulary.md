@@ -13,6 +13,7 @@ __Pro Tip:__ Use `Ctrl + F` (windows) or `Cmd + F` (mac) to quickly find a term.
 ### C 
 
 * __Centimorgan__ - distance between chromosome positions (also termed, loci or markers) for which the expected average number of intervening chromosomal crossovers in a single generation is 0.01.
+* __Complementation__ - occurs when two strains of an organism with different homozygous recessive mutations that produce the same mutant phenotype produce offspring with the wild-type phenotype when mated or crossed.
 * __Cytokinesis__ - the process in which the cytoplasm of a single eukaryotic cell is divided to form two daughter cells.
 
 ### D
