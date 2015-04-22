@@ -81,6 +81,7 @@ Click on a lecture to be taken to its [lecture guide](Lecture Guides)
 * [ ] `Fri. May 29` - __PROBLEM SET #4 Due__ 
     * Last quiz make-up
 * [ ] `Mon. June 01` - Complex traits and GWAS
+    * Ch. 19 (683-723)
 * [ ] `Wed. June 03` -  No class, Reading week
 * [ ] `Fri. June 05` -  No class, Reading week
 * [ ] `Wed. June 10 3-5 PM` - __FINAL EXAM__
