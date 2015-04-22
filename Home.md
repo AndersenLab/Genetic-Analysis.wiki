@@ -57,18 +57,27 @@ Click on a lecture to be taken to its [lecture guide](Lecture Guides)
 * [ ] `Wed. Apr 29` - Principles and methods of genetic analysis III
 * [ ] `Fri. May 01` - __MIDTERM EXAMINATION__
 * [ ] `Mon. May 04` - Developmental genetics I, Problem Set #3 out
+    * _Reading:_
+        * Ch. 13 (475-458)
 * [ ] `Wed. May 06` - Developmental genetics II
+    * _Reading:_
+        * Ch. 13 (449-452)
 * [ ] `Fri. May 08` - __QUIZ #3__
     * Fill out the [Post Quiz Survey](http://goo.gl/forms/AM8NWbZXrF)
 * [ ] `Mon. May 11` - Behavioral genetics
 * [ ] `Wed. May 13` - Human variation and allele frequency spectrum
 * [ ] `Fri. May 15` - __PROBLEM SET #3 Due__
 * [ ] `Mon. May 18` - Pedigrees and phase, Problem Set #4 out
+    * _Reading:_
+        * Ch. 2 (54-64) - Human Pedigree Analysis
 * [ ] `Wed. May 20` - Linkage mapping and LOD scores
 * [ ] `Fri. May 22` - __QUIZ #4__
     * Fill out the [Post Quiz Survey](http://goo.gl/forms/AM8NWbZXrF)
 * [ ] `Mon. May 25` - NO CLASS - MEMORIAL DAY
 * [ ] `Wed. May 27` - Linkage disequilibrium and population structure
+    * _Reading:_
+        * Ch. 18 (637-648) 
+        * Ch. 18 (659-661) - Linkage Disequilibrium
 * [ ] `Fri. May 29` - __PROBLEM SET #4 Due__ 
     * Last quiz make-up
 * [ ] `Mon. June 01` - Complex traits and GWAS
