@@ -10,6 +10,12 @@ __Pro Tip:__ Use `Ctrl + F` (windows) or `Cmd + F` (mac) to quickly find a term.
 * __Aneuploidy__ - Having particular chromosomes or regions of chromosomes in extra or fewer copies than in the wild type.
 
 ### B 
+
+* __Balancer Chromosome__ - Balancer chromosomes are special, modified chromosomes used for genetically screening a population of organisms to select for heterozygotes. They have three functional characteristics: 
+    * They have many inversions to eliminate recombination from occurring.
+    * They confers an easily scored dominant phenotype.
+    * They are recessive lethal.
+
 ### C 
 
 * __Centimorgan__ - distance between chromosome positions (also termed, loci or markers) for which the expected average number of intervening chromosomal crossovers in a single generation is 0.01.
