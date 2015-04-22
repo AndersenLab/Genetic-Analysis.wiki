@@ -11,7 +11,11 @@ Determining epistasis requires some understanding of the nature of the genetic p
 ![Metabolic/biosynthetic vs. regulatory](https://github.com/AndersenLab/Genetic-Analysis/blob/master/img/reg_vs_bio.png)
 
 * __Biosynthetic/Metabolic pathways__ produce a product. Each gene (usually coding for enzymes) modifies a precursor through a series of steps to produce a final product.
-* __Regulatory Pathways__ involves a series of genes that either activate (+) or inactivate (-) downstream members of the pathway.
+* __Regulatory Pathways__ involve a series of genes that either activate (+) or inactivate (-) downstream members of the pathway.
+
+In a biosynthetic pathway, __upstream (earlier)__ genes can mask (or be epistatic to) __downstream (later)__ genes because halt production of a product at a precursor or intermediate stage.
+
+In a regulatory pathway, __downstream (later)__ genes can mask (or be epistatic to) __upstream (earlier)__ genes if they negate the input of earlier genes.
 
 #### Further Resources
 
