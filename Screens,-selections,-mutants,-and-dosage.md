@@ -18,6 +18,11 @@ __Balancer Chromosomes__ are an important tool used to perform genetic crosses a
 2. confers an easily scored dominant phenotype 
 3. is recessive lethal
 
+#### Muller's Morphs
+
+This handy diagram may help when assigning muller's morphs.
+
+![Mullers Morphs](https://github.com/AndersenLab/Genetic-Analysis/blob/master/img/mullers.png)
 
 #### Further Resources
 
