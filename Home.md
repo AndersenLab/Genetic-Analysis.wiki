@@ -22,40 +22,40 @@
 
 Click on a lecture to be taken to its [lecture guide](Lecture Guides)
 
-* [ ] `Mon. Mar 30` - [Mendelian Inheritance, Basic probability](Mendelian Inheritance, Basic probability)
+* [X] `Mon. Mar 30` - [Mendelian Inheritance, Basic probability](Mendelian Inheritance, Basic probability)
     * Problem Set #1 [Available](https://github.com/AndersenLab/Genetic-Analysis/raw/master/problem_sets/PS1.pdf)
     * _Reading:_
         * Ch. 1 (1-26) - Review
         * Ch. 2 (27-34) - Mendel's Experiments
         * Ch. 3 (81-93) - Independent Assortment
-* [ ] `Wed. Apr 01` - [[Chromosome theory, mitosis, and meiosis]]    
+* [X] `Wed. Apr 01` - [[Chromosome theory, mitosis, and meiosis]]    
     * _Reading:_
         * Ch. 02 (34-65; 77-79) - Chromosomal basis of inheritance; Mitosis; Meiosis
         * Ch. 03 (94-98) - Chromosomal basis of independent assortment
         * Ch. 17 (606-623) - Chromosome abnormalities
-* [ ] `Fri. Apr 03` - __QUIZ #1__ - [Key](https://github.com/AndersenLab/Genetic-Analysis/raw/master/quizzes/Quiz1Key.pdf)
+* [X] `Fri. Apr 03` - __QUIZ #1__ - [Key](https://github.com/AndersenLab/Genetic-Analysis/raw/master/quizzes/Quiz1Key.pdf)
     * Fill out the [Post Quiz Survey](http://goo.gl/forms/AM8NWbZXrF)
-* [ ] `Mon. Apr 06` - [[Recombination and mapping]]
+* [X] `Mon. Apr 06` - [[Recombination and mapping]]
     * _Reading:_
         * Ch. 3 (99-101) - Recombination
         * Ch. 4 (121-137; 148-150) - Mapping by recombination
-* [ ] `Wed. Apr 08` - [[Screens, selections, mutants, and dosage]]
+* [X] `Wed. Apr 08` - [[Screens, selections, mutants, and dosage]]
     * _Reading:_
         * Ch. 16 (553-558; 564-568) - Mutation types, Causes
-* [ ] `Fri. Apr 10` - __PROBLEM SET #1 Due__
-* [ ] `Mon. Apr 13` - [[Complementation]]
+* [X] `Fri. Apr 10` - __PROBLEM SET #1 Due__
+* [X] `Mon. Apr 13` - [[Complementation]]
     * Problem Set #2 [available](https://github.com/AndersenLab/Genetic-Analysis/raw/master/problem_sets/PS2.pdf)
     * _Reading:_
         * Ch. 6 (211-218) - Complementation
-* [ ] `Wed. Apr 15` - [[Genetic interactions: epistasis]]
+* [X] `Wed. Apr 15` - [[Genetic interactions: epistasis]]
     * _Reading:_
         * Ch. 6 (219-235) - Genetic interactions
-* [ ] `Fri. Apr 17` - __QUIZ #2__
+* [X] `Fri. Apr 17` - __QUIZ #2__
     * Fill out the [Post Quiz Survey](http://goo.gl/forms/AM8NWbZXrF)
-* [ ] `Mon. Apr 20` - [[Genetic interactions: enhancement and suppression]]
+* [X] `Mon. Apr 20` - [[Genetic interactions: enhancement and suppression]]
     * _Reading:_
         * Ch. 6 (230-233) - Suppressors
-* [ ] `Wed. Apr 22` - Principles and methods of genetic analysis I
+* [X] `Wed. Apr 22` - [[Principles and methods of genetic analysis]] I
 * [ ] `Fri. Apr 24` - __PROBLEM SET #2 Due__
 * [ ] `Mon. Apr 27` - Principles and methods of genetic analysis II
 * [ ] `Wed. Apr 29` - Principles and methods of genetic analysis III
