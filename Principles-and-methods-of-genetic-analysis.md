@@ -1,0 +1,1 @@
+* [Download Lecture Slides](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/L08-L10_GeneticAnalysis.pdf)
