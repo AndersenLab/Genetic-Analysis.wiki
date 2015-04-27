@@ -1,1 +1,1 @@
-* [Download Lecture Slides](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/L08-L10_GeneticAnalysis.pdf)
+* [Principles of Genetic Analysis I](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/L08_GeneticAnalysis.pdf)
