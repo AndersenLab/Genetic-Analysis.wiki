@@ -69,6 +69,7 @@ __Pro Tip:__ Use `Ctrl + F` (windows) or `Cmd + F` (mac) to quickly find a term.
 
 * __Penetrance__ - the extent to which a particular gene or set of genes is expressed in the phenotypes of individuals carrying it, measured by the proportion of carriers showing the characteristic phenotype.
 * __Phenotype__ - All of the traits or characteristics of an individual. 
+* __Pleiotropy__ - Occurs when one gene influences multiple, seemingly unrelated phenotypic traits
 * __Polyploidy__ - Containing more than two homologous sets of chromosomes.
 
 ### Q 
