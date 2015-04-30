@@ -1,2 +1,3 @@
 * [L08 - Principles of Genetic Analysis I](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/L08_GeneticAnalysis.pdf)
 * [L09 - Principles of Genetic Analysis II](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/L09_GeneticAnalysis.pdf)
+* [L10 - Principles of Genetic Analysis II](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/L10_GeneticAnalysis.pdf)
