@@ -59,7 +59,7 @@ Click on a lecture to be taken to its [lecture guide](Lecture Guides)
 * [X] `Wed. Apr 22` - [[Principles and methods of genetic analysis]] I
 * [X] `Fri. Apr 24` - __PROBLEM SET #2 Due__
 * [X] `Mon. Apr 27` - [[Principles and methods of genetic analysis]] II
-* [ ] `Wed. Apr 29` - Principles and methods of genetic analysis III
+* [X] `Wed. Apr 29` - [[Principles and methods of genetic analysis]] III
 * [ ] `Fri. May 01` - __MIDTERM EXAMINATION__
 * [ ] `Mon. May 04` - Developmental genetics I, Problem Set #3 out
     * _Reading:_
