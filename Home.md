@@ -61,7 +61,7 @@ Click on a lecture to be taken to its [lecture guide](Lecture Guides)
 * [X] `Mon. Apr 27` - [[Principles and methods of genetic analysis]] II
 * [X] `Wed. Apr 29` - [[Principles and methods of genetic analysis]] III
 * [ ] `Fri. May 01` - __MIDTERM EXAMINATION__
-* [ ] `Mon. May 04` - Developmental genetics I, Problem Set #3 out
+* [ ] `Mon. May 04` - Developmental genetics I, [Problem Set #3](https://github.com/AndersenLab/Genetic-Analysis/raw/master/problem_sets/PS3.pdf) out
     * _Reading:_
         * Ch. 13 (475-458)
 * [ ] `Wed. May 06` - Developmental genetics II
