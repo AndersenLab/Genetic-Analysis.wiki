@@ -21,8 +21,9 @@
 
 #### Exams
 
-* __[Midterm](https://github.com/AndersenLab/Genetic-Analysis/raw/master/midterm/2015_Midterm.pdf)__
+* __[Midterm](https://github.com/AndersenLab/Genetic-Analysis/raw/master/midterm/2015_Midterm.pdf)__ - [[2015 Midterm Class Results]]
 * __[Midterm Key](https://github.com/AndersenLab/Genetic-Analysis/raw/master/midterm/2015_Midterm_Key.pdf)__
+
 
 #### Course Outline
 
