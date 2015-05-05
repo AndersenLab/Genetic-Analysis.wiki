@@ -2,4 +2,4 @@
 
 #### Further Resources
 
-* __[http://www.wormbook.org/chapters/www_vulvaldev/vulvaldev.html]__ - Review of Vulval Development in _C. elegans_; __Excellent review for Lecture 11__.
+* __[Wormbook: Vulval Development](http://www.wormbook.org/chapters/www_vulvaldev/vulvaldev.html)__ - __Excellent review for Lecture 11__.
