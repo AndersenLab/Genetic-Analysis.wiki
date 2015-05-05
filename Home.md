@@ -19,6 +19,11 @@
 * __[Quiz 1 Key](https://github.com/AndersenLab/Genetic-Analysis/raw/master/quizzes/Quiz1Key.pdf)__
 * __[Quiz 2 Key](https://github.com/AndersenLab/Genetic-Analysis/raw/master/quizzes/Quiz2Key.pdf)__
 
+#### Exams
+
+* __[Midterm](https://github.com/AndersenLab/Genetic-Analysis/raw/master/midterm/2015_Midterm.pdf)__
+* __[Midterm Key](https://github.com/AndersenLab/Genetic-Analysis/raw/master/midterm/2015_Midterm_Key.pdf)__
+
 #### Course Outline
 
 Click on a lecture to be taken to its [lecture guide](Lecture Guides)
