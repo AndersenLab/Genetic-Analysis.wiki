@@ -1,4 +1,5 @@
-* __[Lecture Slides](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/L11_DevGen1.pdf)__
+* __[Lecture 11](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/L11_DevGen1.pdf)__
+* __[Lecture 12](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/L12_DevGen2.pdf)__
 
 #### Further Resources
 
