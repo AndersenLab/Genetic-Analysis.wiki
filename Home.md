@@ -70,7 +70,7 @@ Click on a lecture to be taken to its [lecture guide](Lecture Guides)
 * [X] `Mon. May 04` - [[Developmental genetics]] I, [Problem Set #3](https://github.com/AndersenLab/Genetic-Analysis/raw/master/problem_sets/PS3.pdf) out
     * _Reading:_
         * Ch. 13 (475-458)
-* [ ] `Wed. May 06` - Developmental genetics II
+* [X] `Wed. May 06` - Developmental genetics II
     * _Reading:_
         * Ch. 13 (449-452)
 * [ ] `Fri. May 08` - __QUIZ #3__
