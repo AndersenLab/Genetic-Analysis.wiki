@@ -10,3 +10,4 @@ Lecture Guides offer a thorough review of the material presented in lectures.
 * __Lecture 8-10__ - [[Principles and methods of genetic analysis]]
 * __Lecture 11-12__ - [[Developmental Genetics]]
 * __Lecture 13__ - [[Behavioral Genetics]]
+* __Lecture 14__ - [[Human variation and allele frequency spectrum]]
