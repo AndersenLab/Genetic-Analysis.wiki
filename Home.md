@@ -70,13 +70,13 @@ Click on a lecture to be taken to its [lecture guide](Lecture Guides)
 * [X] `Mon. May 04` - [[Developmental genetics]] I, [Problem Set #3](https://github.com/AndersenLab/Genetic-Analysis/raw/master/problem_sets/PS3.pdf) out
     * _Reading:_
         * Ch. 13 (475-458)
-* [X] `Wed. May 06` - Developmental genetics II
+* [X] `Wed. May 06` - [[Developmental genetics]] II
     * _Reading:_
         * Ch. 13 (449-452)
 * [ ] `Fri. May 08` - __QUIZ #3__
     * Fill out the [Post Quiz Survey](http://goo.gl/forms/AM8NWbZXrF)
-* [ ] `Mon. May 11` - Behavioral genetics
-* [ ] `Wed. May 13` - Human variation and allele frequency spectrum
+* [ ] `Mon. May 11` - [[Behavioral genetics]]
+* [ ] `Wed. May 13` - [[Human variation and allele frequency spectrum]]
 * [ ] `Fri. May 15` - __PROBLEM SET #3 Due__
 * [ ] `Mon. May 18` - Pedigrees and phase, Problem Set #4 out
     * _Reading:_
