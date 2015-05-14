@@ -1,0 +1,1 @@
+* __[Lecture 14](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/L14_IntroHumanGen.pdf)__
