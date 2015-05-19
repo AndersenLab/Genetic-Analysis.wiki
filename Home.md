@@ -73,12 +73,12 @@ Click on a lecture to be taken to its [lecture guide](Lecture Guides)
 * [X] `Wed. May 06` - [[Developmental genetics]] II
     * _Reading:_
         * Ch. 13 (449-452)
-* [ ] `Fri. May 08` - __QUIZ #3__
+* [X] `Fri. May 08` - __QUIZ #3__
     * Fill out the [Post Quiz Survey](http://goo.gl/forms/AM8NWbZXrF)
-* [ ] `Mon. May 11` - [[Behavioral genetics]]
-* [ ] `Wed. May 13` - [[Human variation and allele frequency spectrum]]
-* [ ] `Fri. May 15` - __PROBLEM SET #3 Due__
-* [ ] `Mon. May 18` - [[Pedigrees and phase]], Problem Set #4 out
+* [X] `Mon. May 11` - [[Behavioral genetics]]
+* [X] `Wed. May 13` - [[Human variation and allele frequency spectrum]]
+* [X] `Fri. May 15` - __PROBLEM SET #3 Due__
+* [X] `Mon. May 18` - [[Pedigrees and phase]], Problem Set #4 out
     * _Reading:_
         * Ch. 2 (54-64) - Human Pedigree Analysis
 * [ ] `Wed. May 20` - Linkage mapping and LOD scores
