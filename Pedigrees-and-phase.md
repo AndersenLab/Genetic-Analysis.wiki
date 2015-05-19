@@ -1,0 +1,1 @@
+* __[Lecture 15](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/L15_Pedigrees_Inh_Phase_Twins.pdf)__
