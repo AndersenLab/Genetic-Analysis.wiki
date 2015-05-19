@@ -78,7 +78,7 @@ Click on a lecture to be taken to its [lecture guide](Lecture Guides)
 * [ ] `Mon. May 11` - [[Behavioral genetics]]
 * [ ] `Wed. May 13` - [[Human variation and allele frequency spectrum]]
 * [ ] `Fri. May 15` - __PROBLEM SET #3 Due__
-* [ ] `Mon. May 18` - Pedigrees and phase, Problem Set #4 out
+* [ ] `Mon. May 18` - [[Pedigrees and phase]], Problem Set #4 out
     * _Reading:_
         * Ch. 2 (54-64) - Human Pedigree Analysis
 * [ ] `Wed. May 20` - Linkage mapping and LOD scores
