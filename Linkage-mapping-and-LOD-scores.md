@@ -1,0 +1,1 @@
+* [https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/L16_LinkageMapping_LODscores.pdf](Lecture 16)
