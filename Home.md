@@ -81,7 +81,7 @@ Click on a lecture to be taken to its [lecture guide](Lecture Guides)
 * [X] `Mon. May 18` - [[Pedigrees and phase]], Problem Set #4 out
     * _Reading:_
         * Ch. 2 (54-64) - Human Pedigree Analysis
-* [ ] `Wed. May 20` - Linkage mapping and LOD scores
+* [X] `Wed. May 20` - [[Linkage mapping and LOD scores]]
 * [ ] `Fri. May 22` - __QUIZ #4__
     * Fill out the [Post Quiz Survey](http://goo.gl/forms/AM8NWbZXrF)
 * [ ] `Mon. May 25` - NO CLASS - MEMORIAL DAY
