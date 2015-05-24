@@ -82,7 +82,7 @@ Click on a lecture to be taken to its [lecture guide](Lecture Guides)
     * _Reading:_
         * Ch. 2 (54-64) - Human Pedigree Analysis
 * [X] `Wed. May 20` - [[Linkage mapping and LOD scores]]
-* [ ] `Fri. May 22` - __QUIZ #4__
+* [X] `Fri. May 22` - __QUIZ #4__
     * Fill out the [Post Quiz Survey](http://goo.gl/forms/AM8NWbZXrF)
 * [ ] `Mon. May 25` - NO CLASS - MEMORIAL DAY
 * [ ] `Wed. May 27` - Linkage disequilibrium and population structure
