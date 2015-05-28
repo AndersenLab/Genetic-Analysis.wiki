@@ -1,0 +1,1 @@
+* __[Lecture 17](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/L17_LD_haplotypes_structure.pdf)__
