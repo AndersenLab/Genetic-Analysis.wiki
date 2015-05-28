@@ -13,3 +13,4 @@ Lecture Guides offer a thorough review of the material presented in lectures.
 * __Lecture 14__ - [[Human variation and allele frequency spectrum]]
 * __Lecture 15__ - [[Pedigrees and phase]]
 * __Lecture 16__ - [[Linkage mapping and LOD scores]]
+* __Lecture 17__ - [[Linkage disequilibrium and population structure]]
