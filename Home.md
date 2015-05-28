@@ -85,7 +85,7 @@ Click on a lecture to be taken to its [lecture guide](Lecture Guides)
 * [X] `Fri. May 22` - __QUIZ #4__
     * Fill out the [Post Quiz Survey](http://goo.gl/forms/AM8NWbZXrF)
 * [ ] `Mon. May 25` - NO CLASS - MEMORIAL DAY
-* [ ] `Wed. May 27` - Linkage disequilibrium and population structure
+* [ ] `Wed. May 27` - [[Linkage disequilibrium and population structure]]
     * _Reading:_
         * Ch. 18 (637-648) 
         * Ch. 18 (659-661) - Linkage Disequilibrium
