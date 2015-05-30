@@ -91,7 +91,7 @@ Click on a lecture to be taken to its [lecture guide](Lecture Guides)
         * Ch. 18 (659-661) - Linkage Disequilibrium
 * [ ] `Fri. May 29` - __PROBLEM SET #4 Due__ 
     * Last quiz make-up
-* [ ] `Mon. June 01` - Complex traits and GWAS
+* [ ] `Mon. June 01` - [[Complex traits and GWAS]]
     * Ch. 19 (683-723)
 * [ ] `Wed. June 03` -  No class, Reading week
 * [ ] `Fri. June 05` -  No class, Reading week
