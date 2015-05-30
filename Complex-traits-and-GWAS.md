@@ -1,0 +1,1 @@
+* __[Lecture 18](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/L18_GWAS_GRR_future_of_genetic_medicine.pdf)__
