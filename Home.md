@@ -12,12 +12,14 @@
 * __[Problem Set #1](https://github.com/AndersenLab/Genetic-Analysis/raw/master/problem_sets/PS1.pdf)__ - __[PS1 Key](https://github.com/AndersenLab/Genetic-Analysis/blob/master/problem_sets/PS1_key.pdf)__
 * __[Problem Set #2](https://github.com/AndersenLab/Genetic-Analysis/raw/master/problem_sets/PS2.pdf)__ - __[PS2 Key](https://github.com/AndersenLab/Genetic-Analysis/blob/master/problem_sets/PS2_key.pdf)__
 * __[Problem Set #3](https://github.com/AndersenLab/Genetic-Analysis/raw/master/problem_sets/PS3.pdf)__ - __[PS3 Key](https://github.com/AndersenLab/Genetic-Analysis/blob/master/problem_sets/PS3_key.pdf)__
-* __[Problem Set #4](https://github.com/AndersenLab/Genetic-Analysis/raw/master/problem_sets/PS4.pdf)__
+* __[Problem Set #4](https://github.com/AndersenLab/Genetic-Analysis/raw/master/problem_sets/PS4.pdf)__ - __[PS4 Key](https://github.com/AndersenLab/Genetic-Analysis/blob/master/problem_sets/PS4_key.pdf)__
 
 #### Quiz Keys
 
 * __[Quiz 1 Key](https://github.com/AndersenLab/Genetic-Analysis/raw/master/quizzes/Quiz1Key.pdf)__
 * __[Quiz 2 Key](https://github.com/AndersenLab/Genetic-Analysis/raw/master/quizzes/Quiz2Key.pdf)__
+* __[Quiz 3 Key](https://github.com/AndersenLab/Genetic-Analysis/raw/master/quizzes/Quiz3Key.pdf)__
+* __[Quiz 4 Key](https://github.com/AndersenLab/Genetic-Analysis/raw/master/quizzes/Quiz4Key.pdf)__
 
 #### Exams
 
