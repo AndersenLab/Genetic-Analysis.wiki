@@ -1,0 +1,2 @@
+![Class Distribution](https://github.com/AndersenLab/Genetic-Analysis/blob/master/img/2015_final_distribution.png)
+![Per Question](https://github.com/AndersenLab/Genetic-Analysis/raw/master/img/2015_final_by_question.png)
