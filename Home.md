@@ -25,7 +25,8 @@
 
 * __[Midterm](https://github.com/AndersenLab/Genetic-Analysis/raw/master/midterm/2015_Midterm.pdf)__ - [[2015 Midterm Class Results]]
 * __[Midterm Key](https://github.com/AndersenLab/Genetic-Analysis/raw/master/midterm/2015_Midterm_Key.pdf)__
-
+* __[Final]__ - [[2015 Final Class Results]]
+* __[Final Key]__ 
 
 #### Course Outline
 
