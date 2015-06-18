@@ -87,18 +87,18 @@ Click on a lecture to be taken to its [lecture guide](Lecture Guides)
 * [X] `Wed. May 20` - [[Linkage mapping and LOD scores]]
 * [X] `Fri. May 22` - __QUIZ #4__
     * Fill out the [Post Quiz Survey](http://goo.gl/forms/AM8NWbZXrF)
-* [ ] `Mon. May 25` - NO CLASS - MEMORIAL DAY
-* [ ] `Wed. May 27` - [[Linkage disequilibrium and population structure]]
+* [X] `Mon. May 25` - NO CLASS - MEMORIAL DAY
+* [X] `Wed. May 27` - [[Linkage disequilibrium and population structure]]
     * _Reading:_
         * Ch. 18 (637-648) 
         * Ch. 18 (659-661) - Linkage Disequilibrium
-* [ ] `Fri. May 29` - __PROBLEM SET #4 Due__ 
+* [X] `Fri. May 29` - __PROBLEM SET #4 Due__ 
     * Last quiz make-up
-* [ ] `Mon. June 01` - [[Complex traits and GWAS]]
+* [X] `Mon. June 01` - [[Complex traits and GWAS]]
     * Ch. 19 (683-723)
-* [ ] `Wed. June 03` -  No class, Reading week
-* [ ] `Fri. June 05` -  No class, Reading week
-* [ ] `Wed. June 10 3-5 PM` - __FINAL EXAM__
+* [X] `Wed. June 03` -  No class, Reading week
+* [X] `Fri. June 05` -  No class, Reading week
+* [X] `Wed. June 10 3-5 PM` - __FINAL EXAM__
 
 #### Resources
 
