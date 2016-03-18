@@ -61,7 +61,7 @@ Click on a lecture to be taken to its [lecture guide](Lecture Guides)
         * Ch. 2 (58-70) - Human Pedigree Analysis
     * Problem Set #2 
 * [X] `Thu. May 19` - [[Linkage mapping and LOD scores]]
-* [X] `Fri. May 20` - __QUIZ #4__
+* [X] `Fri. May 20` - __QUIZ #3__
 
 * [X] `Tue. May 24` - [[Linkage disequilibrium and population structure]]
     * _Reading:_
