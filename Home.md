@@ -34,7 +34,8 @@ Click on a lecture to be taken to its [lecture guide](Lecture Guides)
 * [X] `Thu. Apr 14` - [[Complementation]]
     * _Reading:_
         * Ch. 6 (227-238) - Complementation
-* [X] `Fri. Apr 15` - - __QUIZ #1__ - [[Genetic interactions: epistasis]]
+* [X] `Fri. Apr 15` - - __QUIZ #1__ - 
+    *[[Genetic interactions: epistasis]]
     * _Reading:_
         * Ch. 6 (231-238) - Genetic interactions
 * [X] `Tue. Apr 19` - [[Genetic interactions: enhancement and suppression]]
