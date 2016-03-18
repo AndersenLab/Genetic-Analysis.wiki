@@ -8,6 +8,7 @@ __Pro Tip:__ Use `Ctrl + F` (windows) or `Cmd + F` (mac) to quickly find a term.
 ### A 
 
 * __Aneuploidy__ - Having particular chromosomes or regions of chromosomes in extra or fewer copies than in the wild type.
+* __Allele__ - One of the different forms of a gene that can exist at a single locus.
 
 ### B 
 
@@ -62,7 +63,8 @@ __Pro Tip:__ Use `Ctrl + F` (windows) or `Cmd + F` (mac) to quickly find a term.
 ### M 
 
 * __Marey Map__ - A visual representation of the relationship between genetic linkage and physical location of genetic markers.
-
+* __Meiosis__ - Two successive nuclear divisions (with corresponding cellular division) that produce gametes (in animals) or sexual spores (in plants and fungi) that have one-half of the genetic material of the original cell.
+* __Mitosis__ - TA type of nuclear division (occurring at cell division) that produces two daughter nuclei identical with the parent nucleus.
 ### N 
 ### O 
 ### P
