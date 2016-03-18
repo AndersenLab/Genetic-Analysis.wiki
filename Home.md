@@ -24,58 +24,57 @@ Click on a lecture to be taken to its [lecture guide](Lecture Guides)
         * Ch. 02 (39-70; 77-79) - Chromosomal basis of inheritance; Mitosis; Meiosis
         * Ch. 03 (101-108) - Chromosomal basis of independent assortment
         * Ch. 17 (618-651) - Chromosome abnormalities
-* [X] `Fri. Apr 08` - - __QUIZ #1__ - 
-* [X] `Tues. Apr 12` - [[Recombination and mapping]]
+* [X] `Fri. Apr 08` - [[Recombination and mapping]]
     * _Reading:_
         * Ch. 3 (104-108) - Recombination
         * Ch. 4 (135-143; 148-150) - Mapping by recombination
-* [X] `Thu. Apr 14` - [[Screens, selections, mutants, and dosage]]
+* [X] `Tues. Apr 12` - [[Screens, selections, mutants, and dosage]]
     * _Reading:_
         * Ch. 16 (583-586; 586-595) - Mutation types, Causes
-* [X] `Fri. Apr 15` - __PROBLEM SET #1 Due__
-* [X] `Tue. Apr 19` - [[Complementation]]
-    * Problem Set #2 
+* [X] `Thu. Apr 14` - [[Complementation]]
     * _Reading:_
         * Ch. 6 (227-238) - Complementation
-* [X] `Thu. Apr 21` - NO CLASS
-* [X] `Fri. Apr 22` - [[Genetic interactions: epistasis]]
+* [X] `Fri. Apr 15` - - __QUIZ #1__ - [[Genetic interactions: epistasis]]
     * _Reading:_
         * Ch. 6 (231-238) - Genetic interactions
-* [X] `Tue. Apr 26` - [[Genetic interactions: enhancement and suppression]]
+* [X] `Tue. Apr 19` - [[Genetic interactions: enhancement and suppression]]
     * _Reading:_
         * Ch. 6 (231-238) - Suppressors
-* [X] `Thu. Apr 28` - [[Principles and methods of genetic analysis]] I
-* [X] `Fri. Apr 29` - __QUIZ #2__ and __PROBLEM SET #2 DUE__
-* [X] `Tue. May 3` - [[Principles and methods of genetic analysis]] II
-* [X] `Thu. May 5` - [[Principles and methods of genetic analysis]] III
-* [X] `Fri. May 6` - MIDTERM EXAMINATION
-* [X] `Tue. May 10` - [[Developmental genetics]] I
+* [X] `Thu. Apr 21` - NO CLASS
+* [X] `Fri. Apr 22` - __PROBLEM SET #1 DUE__
+* [X] `Tue. Apr 26` - [[Principles and methods of genetic analysis]] I
+* [X] `Thu. Apr 28` - [[Principles and methods of genetic analysis]] II
+* [X] `Fri. Apr 29` - __MIDTERM EXAMINATION__
+* [X] `Tue. May 3` - [[Developmental genetics]] I
     * _Reading:_
         * Ch. 13 (471-502)
-* [X] `Thu. May 12` - [[Developmental genetics]] II
+    * Problem Set #2 
+* [X] `Thu. May 5` - [[Developmental genetics]] II
+* [X] `Fri. May 6` - - __QUIZ #1__ -
+* [X] `Tue. May 10` - [[Behavioral genetics]]
+* [X] `Thu. May 12` - [[Human variation and allele frequency spectrum]]
     * _Reading:_
         * Ch. 13 (471-502)
-* [X] `Fri. May 13` -  __QUIZ #3__
-* [X] `Tue. May 17` - [[Behavioral genetics]]
-* [X] `Thu. May 19` - [[Human variation and allele frequency spectrum]]
-* [X] `Fri. May 20` - __PROBLEM SET #3 Due__
-* [X] `Tue. May 24` - [[Pedigrees and phase]], Problem Set #4 out
+* [X] `Fri. May 13` -  __PROBLEM SET #2 Due__
+* [X] `Tue. May 17` - [[Pedigrees and phase]], Problem Set #4 out
     * _Reading:_
         * Ch. 2 (58-70) - Human Pedigree Analysis
-* [X] `Thu. May 26` - [[Linkage mapping and LOD scores]]
-* [X] `Fri. May 27` - __QUIZ #4__
-* [X] `Tue. May 31` - [[Linkage disequilibrium and population structure]]
+    * Problem Set #2 
+* [X] `Thu. May 19` - [[Linkage mapping and LOD scores]]
+* [X] `Fri. May 20` - __QUIZ #4__
+
+* [X] `Tue. May 24` - [[Linkage disequilibrium and population structure]]
     * _Reading:_
         * Ch. 18 (666-684) 
         * Ch. 18 (689-690) - Linkage Disequilibrium
-* [X] `Thu. June 02` - [[Complex traits and GWAS]]
+* [X] `Thu. May 26` - [[Complex traits and GWAS]]
     * Ch. 19 (715-755)
-* [X] `Fri. June 03` - __PROBLEM SET #4 Due__ 
+* [X] `Fri. May 27` - [[Human Genetics and the Future]], Class Discussion
+* [X] `Tue. May 31` - __PROBLEM SET #3 Due__ - Quiz make-up
+* [X] `Thu. June 02` - No class, Reading week
+* [X] `Fri. June 03` - No class, Reading week
     * Last quiz make-up
-* [X] `Tue. June 07` - [[Human Genetics and the Future]], Class Discussion
-* [X] `Thu. June 09` -  No class, Reading week
-* [X] `Fri. June 10` -  No class, Reading week
-* [X] `Wed. June 10 3-5 PM` - __FINAL EXAM__
+* [X] `Thu. June 09` -  3-5 PM` - __FINAL EXAM__
 
 #### Resources
 
