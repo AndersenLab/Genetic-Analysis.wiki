@@ -57,10 +57,10 @@ Click on a lecture to be taken to its [lecture guide](Lecture Guides)
     * _Reading:_
         * Ch. 13 (471-502)
 * [X] `Fri. May 13` -  __PROBLEM SET #2 Due__
-* [X] `Tue. May 17` - [[Pedigrees and phase]], Problem Set #4 out
+* [X] `Tue. May 17` - [[Pedigrees and phase]]
     * _Reading:_
         * Ch. 2 (58-70) - Human Pedigree Analysis
-    * Problem Set #2 
+    * Problem Set #3
 * [X] `Thu. May 19` - [[Linkage mapping and LOD scores]]
 * [X] `Fri. May 20` - __QUIZ #3__
 
