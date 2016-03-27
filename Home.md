@@ -4,7 +4,7 @@
 
 #### Course Surveys
 
-* [Introductory Survey](http://goo.gl/forms/4GlyKLy515)
+* [Introductory Survey](https://docs.google.com/forms/d/19HOvWEXb0P8_1CsrA87H3tPAgmlf32Zhh90CQr_qMRw/viewform)
 * [Post Quiz Survey](http://goo.gl/forms/AM8NWbZXrF)
 
 #### Course Outline
