@@ -20,7 +20,7 @@ Click on a lecture to be taken to its [lecture guide](Lecture Guides)
         * Ch. 1 (1-27) - Review
         * Ch. 2 (34-39) - Mendel's Experiments
         * Ch. 3 (87-108) - Independent Assortment
-* [X] `Thu. Apr 07` - [[Chromosome theory, mitosis, and meiosis]]    
+* [X] `Thu. Apr 07` - Chromosome theory, mitosis, and meiosis    
     * _Reading:_
         * Ch. 02 (39-70; 77-79) - Chromosomal basis of inheritance; Mitosis; Meiosis
         * Ch. 03 (101-108) - Chromosomal basis of independent assortment
