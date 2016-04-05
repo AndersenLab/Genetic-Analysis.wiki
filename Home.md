@@ -39,7 +39,7 @@ Click on a lecture to be taken to its [lecture guide](Lecture Guides)
     * Genetic interactions: epistasis
     * _Reading:_
         * Ch. 6 (231-238) - Genetic interactions
-* [X] `Tue. Apr 19` - [[Genetic interactions: enhancement and suppression]]
+* [X] `Tue. Apr 19` - Genetic interactions: enhancement and suppression
     * _Reading:_
         * Ch. 6 (231-238) - Suppressors
 * [X] `Thu. Apr 21` - NO CLASS
