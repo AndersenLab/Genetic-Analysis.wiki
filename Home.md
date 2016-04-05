@@ -81,4 +81,6 @@ Click on a lecture to be taken to its [lecture guide](Lecture Guides)
 
 * [Vocabulary](Vocabulary)
 
+[[test]]
+
 <img src="http://imgs.xkcd.com/comics/date.png" style="width:250px; float:right; margin-right:50px" />
