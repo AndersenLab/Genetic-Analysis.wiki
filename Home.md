@@ -51,7 +51,7 @@ Click on a lecture to be taken to its [lecture guide](Lecture Guides)
         * Ch. 13 (471-502)
     * Problem Set #2 
 * [X] `Thu. May 5` - Developmental genetics II
-* [X] `Fri. May 6` - - __QUIZ #2__ -
+* [X] `Fri. May 6` - - __QUIZ #2__
 * [X] `Tue. May 10` - Behavioral genetics
 * [X] `Thu. May 12` - Human variation and allele frequency spectrum
     * _Reading:_
