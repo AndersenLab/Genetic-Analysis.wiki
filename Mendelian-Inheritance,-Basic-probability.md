@@ -1,6 +1,6 @@
 ![Gregor Mendel](/AndersenLab/Genetic-Analysis/blob/master/img/Gregor_Mendel.png)
 
-[Download Slides](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/L01_Mendelian_Inheritance.pdf)
+[Download Slides](https://github.com/AndersenLab/Genetic-Analysis/raw/master/lectures/Lecture1_MendelianInheritance.pdf)
 
 ### What is Genetics
 
