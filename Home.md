@@ -16,7 +16,7 @@ Click on a lecture to be taken to its [lecture guide](Lecture Guides)
 * [X] `Fri. Apr 01` - NO CLASS
 * [X] `Tue. Apr 05`- [Mendelian Inheritance, Basic probability](Mendelian Inheritance, Basic probability)
     * [Lecture #1](https://github.com/AndersenLab/Genetic-Analysis/raw/master/lectures/Lecture1_MendelianInheritance.pdf)
-    * Problem Set #1 
+    * [Problem Set #1](https://github.com/AndersenLab/Genetic-Analysis/raw/master/problem_sets/PS1.pdf)
     * _Reading:_
         * Ch. 1 (1-27) - Review
         * Ch. 2 (34-39) - Mendel's Experiments
