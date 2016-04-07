@@ -15,7 +15,7 @@ Click on a lecture to be taken to its [lecture guide](Lecture Guides)
 * [X] `Thu. Mar 31` - NO CLASS
 * [X] `Fri. Apr 01` - NO CLASS
 * [X] `Tue. Apr 05`- [Mendelian Inheritance, Basic probability](Mendelian Inheritance, Basic probability)
-    * [Lecture #1](https://github.com/AndersenLab/Genetic-Analysis/lectures/Lecture1_MendelianInheritance.pdf)
+    * [Lecture #1](https://github.com/AndersenLab/Genetic-Analysis/raw/master/lectures/Lecture1_MendelianInheritance.pdf)
     * Problem Set #1 
     * _Reading:_
         * Ch. 1 (1-27) - Review
