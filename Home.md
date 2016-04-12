@@ -33,7 +33,7 @@ Click on a lecture to be taken to its [lecture guide](Lecture Guides)
         * Ch. 3 (104-108) - Recombination
         * Ch. 4 (135-143; 148-150) - Mapping by recombination
 * [X] `Tues. Apr 12` - [[Screens, selections, mutants, and dosage]]
-    *[Lecture #4](https://github.com/AndersenLab/Genetic-Analysis/raw/master/lectures/Lecture4_ScreensSelctionsMutantsDosage.pdf)
+    * [Lecture #4](https://github.com/AndersenLab/Genetic-Analysis/raw/master/lectures/Lecture4_ScreensSelctionsMutantsDosage.pdf)
     * _Reading:_
         * Ch. 16 (583-586; 586-595) - Mutation types, Causes
 * [X] `Thu. Apr 14` - Complementation
