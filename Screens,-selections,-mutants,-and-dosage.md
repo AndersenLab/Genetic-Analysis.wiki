@@ -1,4 +1,4 @@
-* [Download Lecture Slides](https://github.com/AndersenLab/Genetic-Analysis/raw/master/lectures/L04_Screens_Selections_Dosage.pdf)
+* [Lecture #4](https://github.com/AndersenLab/Genetic-Analysis/raw/master/lectures/Lecture4_ScreensSelctionsMutantsDosage.pdf)
 
 #### Isolating Mutants: Selections vs. Screens
 
