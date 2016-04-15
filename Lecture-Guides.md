@@ -4,3 +4,4 @@ Lecture Guides offer a thorough review of the material presented in lectures.
 * __Lecture 2__ - [[Chromosome theory, mitosis, and meiosis]]
 * __Lecture 3__ - [[Recombination and mapping]]
 * __Lecture 4__ - [[Screens, selections, mutants, and dosage]]
+* __Lecture 4__ - [[Complementation]]
