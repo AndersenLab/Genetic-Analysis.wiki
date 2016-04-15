@@ -1,4 +1,4 @@
-* [Download Lecture Slides](https://github.com/AndersenLab/Genetic-Analysis/raw/master/lectures/L06_GeneticInteractions_Epistasis.pdf)
+[Lecture #6](https://github.com/AndersenLab/Genetic-Analysis/raw/master/lectures/Lecture6_GeneticInteractions_Epistasis.pdf)
 
 #### What is Epistasis?
 
