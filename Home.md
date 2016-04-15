@@ -36,7 +36,8 @@ Click on a lecture to be taken to its [lecture guide](Lecture Guides)
     * [Lecture #4](https://github.com/AndersenLab/Genetic-Analysis/raw/master/lectures/Lecture4_ScreensSelctionsMutantsDosage.pdf)
     * _Reading:_
         * Ch. 16 (583-586; 586-595) - Mutation types, Causes
-* [X] `Thu. Apr 14` - Complementation
+* [X] `Thu. Apr 14` - [[Complementation]]
+    * [Lecture #5](https://github.com/AndersenLab/Genetic-Analysis/raw/master/lectures/Lecture5_Complementation.pdf)
     * _Reading:_
         * Ch. 6 (227-238) - Complementation
 * [X] `Fri. Apr 15` - Genetic interactions: epistasis then __QUIZ #1__
