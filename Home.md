@@ -40,7 +40,8 @@ Click on a lecture to be taken to its [lecture guide](Lecture Guides)
     * [Lecture #5](https://github.com/AndersenLab/Genetic-Analysis/raw/master/lectures/Lecture5_Complementation.pdf)
     * _Reading:_
         * Ch. 6 (227-238) - Complementation
-* [X] `Fri. Apr 15` - Genetic interactions: epistasis then __QUIZ #1__
+* [X] `Fri. Apr 15` - [[Genetic interactions: epistasis]] then __QUIZ #1__
+    * [Lecture #6](https://github.com/AndersenLab/Genetic-Analysis/raw/master/lectures/Lecture6_GeneticInteractions_Epistasis.pdf)
     * _Reading:_
         * Ch. 6 (231-238) - Genetic interactions
 * [X] `Tue. Apr 19` - Genetic interactions: enhancement and suppression
