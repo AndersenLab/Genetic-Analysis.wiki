@@ -1,4 +1,4 @@
-[Download Lecture Slides](https://github.com/AndersenLab/Genetic-Analysis/raw/master/lectures/L07_GeneticInteractions_SupEnh.pdf)
+[Download Lecture Slides](https://github.com/AndersenLab/Genetic-Analysis/raw/master/lectures/Lecture7_Geneticinteractions.pdf)
 
 #### Incomplete Penetrance vs. Expressivity
 
