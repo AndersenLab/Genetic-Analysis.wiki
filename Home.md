@@ -9,6 +9,10 @@
 
 #### Problem Sets
 * __[Problem Set #1](https://github.com/AndersenLab/Genetic-Analysis/raw/master/problem_sets/PS1.pdf)__
+* __[Problem Set #1](https://github.com/AndersenLab/Genetic-Analysis/raw/master/problem_sets/PS1key.pdf)__
+
+#### Quizzes 
+* __[Quiz #1](https://github.com/AndersenLab/Genetic-Analysis/raw/master/quizzes/Quiz1key.pdf)__
 
 Click on a lecture to be taken to its [lecture guide](Lecture Guides)
 
