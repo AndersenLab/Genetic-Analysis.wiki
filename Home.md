@@ -55,6 +55,7 @@ Click on a lecture to be taken to its [lecture guide](Lecture Guides)
 * [X] `Thu. Apr 21` - NO CLASS
 * [X] `Fri. Apr 22` - __PROBLEM SET #1 DUE__
 * [X] `Tue. Apr 26` - Principles and methods of genetic analysis I
+    * [Lecture #8](https://github.com/AndersenLab/Genetic-Analysis/raw/master/lectures/Lecture8_GeneticAnalysis.pdf)
 * [X] `Thu. Apr 28` - Principles and methods of genetic analysis II
 * [X] `Fri. Apr 29` - __MIDTERM EXAMINATION__
 * [X] `Tue. May 3` - Developmental genetics I
