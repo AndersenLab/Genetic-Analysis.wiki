@@ -12,7 +12,7 @@
 * __[Problem Set #1 Solutions](https://github.com/AndersenLab/Genetic-Analysis/raw/master/problem_sets/PS1key.pdf)__
 
 #### Quizzes 
-* __[Quiz #1](https://github.com/AndersenLab/Genetic-Analysis/raw/master/quizzes/Quiz1key.pdf)__
+* __[Quiz #1 Solutions](https://github.com/AndersenLab/Genetic-Analysis/raw/master/quizzes/Quiz1key.pdf)__
 
 #### Midterm
 * __[Midterm #1](https://github.com/AndersenLab/Genetic-Analysis/raw/master/midterms/Midterm2016.pdf)__
