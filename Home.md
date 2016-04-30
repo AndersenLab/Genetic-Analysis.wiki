@@ -14,6 +14,10 @@
 #### Quizzes 
 * __[Quiz #1](https://github.com/AndersenLab/Genetic-Analysis/raw/master/quizzes/Quiz1key.pdf)__
 
+#### Midterm
+* __[Midterm #1](https://github.com/AndersenLab/Genetic-Analysis/raw/master/midterms/Midterm2016.pdf)__
+
+
 Click on a lecture to be taken to its [lecture guide](Lecture Guides)
 
 * [X] `Thu. Mar 31` - NO CLASS
@@ -57,6 +61,7 @@ Click on a lecture to be taken to its [lecture guide](Lecture Guides)
 * [X] `Tue. Apr 26` - Principles and methods of genetic analysis I
     * [Lecture #8](https://github.com/AndersenLab/Genetic-Analysis/raw/master/lectures/Lecture8_GeneticAnalysis.pdf)
 * [X] `Thu. Apr 28` - Principles and methods of genetic analysis II
+    * [Lecture #9](https://github.com/AndersenLab/Genetic-Analysis/raw/master/lectures/Lecture9_GeneticAnalysis.pdf)
 * [X] `Fri. Apr 29` - __MIDTERM EXAMINATION__
 * [X] `Tue. May 3` - Developmental genetics I
     * _Reading:_
