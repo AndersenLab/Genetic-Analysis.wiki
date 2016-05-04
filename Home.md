@@ -17,7 +17,7 @@
 
 #### Midterm
 * __[Midterm #1](https://github.com/AndersenLab/Genetic-Analysis/raw/master/midterms/Midterm2016.pdf)__
-
+* __[Midterm #1 Key](https://github.com/AndersenLab/Genetic-Analysis/raw/master/midterms/Midterm2016Key.pdf)__
 
 Click on a lecture to be taken to its [lecture guide](Lecture Guides)
 
@@ -69,6 +69,7 @@ Click on a lecture to be taken to its [lecture guide](Lecture Guides)
         * Ch. 13 (471-502)
     * Problem Set #2 
 * [X] `Thu. May 5` - Developmental genetics II
+    * [Lecture #10](https://github.com/AndersenLab/Genetic-Analysis/raw/master/lectures/Lecture10_DevelopmentalGenetics1.pdf.pdf)
 * [X] `Fri. May 6` - - __QUIZ #2__
 * [X] `Tue. May 10` - Behavioral genetics
 * [X] `Thu. May 12` - Human variation and allele frequency spectrum
