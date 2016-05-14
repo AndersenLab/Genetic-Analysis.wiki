@@ -73,7 +73,9 @@ Click on a lecture to be taken to its [lecture guide](Lecture Guides)
     * [Lecture #11](https://github.com/AndersenLab/Genetic-Analysis/raw/master/lectures/Lecture11_DevelopmentalGenetics2.pdf)
 * [X] `Fri. May 6` - - __QUIZ #2__
 * [X] `Tue. May 10` - Behavioral genetics
+    * [Lecture #12](https://github.com/AndersenLab/Genetic-Analysis/raw/master/lectures/Lecture12_BehavioralGen.pdf)
 * [X] `Thu. May 12` - Human variation and allele frequency spectrum
+    * [Lecture #13](https://github.com/AndersenLab/Genetic-Analysis/raw/master/lectures/Lecture13_IntroHumanGen.pdf)
     * _Reading:_
         * Ch. 13 (471-502)
 * [X] `Fri. May 13` -  __PROBLEM SET #2 Due__
