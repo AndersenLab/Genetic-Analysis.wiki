@@ -1,1 +1,1 @@
-* __[Lecture 13](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/L13_BehavioralGen.pdf)__
+* __[Lecture 12](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/Lecture12_BehavioralGen.pdf)__
