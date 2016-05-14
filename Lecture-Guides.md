@@ -7,4 +7,5 @@ Lecture Guides offer a thorough review of the material presented in lectures.
 * __Lecture 5__ - [[Complementation]]
 * __Lecture 6__ - [[Genetic interactions: epistasis]]
 * __Lecture 7__ - [[Genetic interactions: enhancement and suppression]]
-* __Lecture 11-12__ - [[Developmental Genetics]]
+* __Lecture 11__ - [[Developmental Genetics]]
+* __Lecture 12__ - [[Behavioral Genetics]]
