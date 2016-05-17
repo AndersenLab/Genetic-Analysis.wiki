@@ -13,6 +13,8 @@
 
 * __[Problem Set #2](https://github.com/AndersenLab/Genetic-Analysis/raw/master/problem_sets/PS2.pdf)__
 
+* __[Problem Set #3](https://github.com/AndersenLab/Genetic-Analysis/raw/master/problem_sets/PS3.pdf)__
+
 #### Additional Questions
 * __[Practice Problems](https://github.com/AndersenLab/Genetic-Analysis/raw/master/problem_sets/practice_questions.pdf)__
 
@@ -84,6 +86,7 @@ Click on a lecture to be taken to its [lecture guide](Lecture Guides)
         * Ch. 13 (471-502)
 * [X] `Fri. May 13` -  __PROBLEM SET #2 Due__
 * [X] `Tue. May 17` - Pedigrees and phase
+    * [Lecture #14](https://github.com/AndersenLab/Genetic-Analysis/raw/master/lectures/Lecture14_Pedigrees,Inh,Phase.pdf)
     * _Reading:_
         * Ch. 2 (58-70) - Human Pedigree Analysis
     * Problem Set #3
