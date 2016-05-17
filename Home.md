@@ -12,6 +12,10 @@
 * __[Problem Set #1 Solutions](https://github.com/AndersenLab/Genetic-Analysis/raw/master/problem_sets/PS1key.pdf)__
 
 * __[Problem Set #2](https://github.com/AndersenLab/Genetic-Analysis/raw/master/problem_sets/PS2.pdf)__
+
+#### Additional Questions
+* __[Practice Problems](https://github.com/AndersenLab/Genetic-Analysis/raw/master/problem_sets/practice_questions.pdf)__
+
 #### Quizzes 
 * __[Quiz #1 Solutions](https://github.com/AndersenLab/Genetic-Analysis/raw/master/quizzes/Quiz1key.pdf)__
 
