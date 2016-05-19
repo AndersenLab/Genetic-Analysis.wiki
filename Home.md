@@ -91,6 +91,7 @@ Click on a lecture to be taken to its [lecture guide](Lecture Guides)
         * Ch. 2 (58-70) - Human Pedigree Analysis
     * Problem Set #3
 * [X] `Thu. May 19` - Linkage mapping and LOD scores
+    * [Lecture #15](https://github.com/AndersenLab/Genetic-Analysis/raw/master/lectures/Lecture15_LinkageMapping,LODscores.pdf)
 * [X] `Fri. May 20` - __QUIZ #3__
 
 * [X] `Tue. May 24` - Linkage disequilibrium and population structure
