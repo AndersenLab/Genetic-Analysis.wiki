@@ -96,6 +96,7 @@ Click on a lecture to be taken to its [lecture guide](Lecture Guides)
 * [X] `Fri. May 20` - __QUIZ #3__
 
 * [X] `Tue. May 24` - Linkage disequilibrium and population structure
+    * [Lecture #16](https://github.com/AndersenLab/Genetic-Analysis/raw/master/lectures/Lecture16_LD,haplotypes,structure.pdf)
     * _Reading:_
         * Ch. 18 (666-684) 
         * Ch. 18 (689-690) - Linkage Disequilibrium
