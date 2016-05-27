@@ -15,6 +15,7 @@
 * __[Problem Set #2 Solutions](https://github.com/AndersenLab/Genetic-Analysis/raw/master/problem_sets/PS2_key.pdf)__
 
 * __[Problem Set #3](https://github.com/AndersenLab/Genetic-Analysis/raw/master/problem_sets/PS3.pdf)__
+* __[Problem Set #3 Solutions](https://github.com/AndersenLab/Genetic-Analysis/raw/master/problem_sets/PS3_key.pdf)__
 
 #### Additional Questions
 * __[Practice Problems](https://github.com/AndersenLab/Genetic-Analysis/raw/master/problem_sets/practice_questions.pdf)__
