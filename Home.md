@@ -106,7 +106,7 @@ Click on a lecture to be taken to its [lecture guide](Lecture Guides)
 * [X] `Tue. May 31` - __PROBLEM SET #3 Due__ - Quiz make-up
 * [X] `Thu. June 02` - No class, Reading week
 * [X] `Fri. June 03` - No class, Reading week
-* [X] `Thu. June 09` -  12-2 PM` - __FINAL EXAM__
+* [X] `Thu. June 09` -  12-2 PM` - __FINAL EXAM__ in Tech LG68
 
 #### Resources
 
