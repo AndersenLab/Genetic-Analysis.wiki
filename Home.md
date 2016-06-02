@@ -20,8 +20,15 @@
 #### Additional Questions
 * __[Practice Problems](https://github.com/AndersenLab/Genetic-Analysis/raw/master/problem_sets/practice_questions.pdf)__
 
+#### Final Review
+* __[Review lecture](https://github.com/AndersenLab/Genetic-Analysis/raw/master/lectures/ReviewSession.pdf)__
+
 #### Quizzes 
 * __[Quiz #1 Solutions](https://github.com/AndersenLab/Genetic-Analysis/raw/master/quizzes/Quiz1key.pdf)__
+* __[Quiz #2 Solutions](https://github.com/AndersenLab/Genetic-Analysis/raw/master/quizzes/Quiz2key.pdf)__
+* __[Quiz #3 Solutions](https://github.com/AndersenLab/Genetic-Analysis/raw/master/quizzes/Quiz3key.pdf)__
+
+
 
 #### Midterm
 * __[Midterm #1](https://github.com/AndersenLab/Genetic-Analysis/raw/master/midterms/Midterm2016.pdf)__
@@ -102,6 +109,7 @@ Click on a lecture to be taken to its [lecture guide](Lecture Guides)
         * Ch. 18 (666-684) 
         * Ch. 18 (689-690) - Linkage Disequilibrium
 * [X] `Thu. May 26` - Complex traits and GWAS
+    * [Lecture #17](https://github.com/AndersenLab/Genetic-Analysis/raw/master/lectures/Lecture17_GWAS, GRR, future of genetic medicine.pdf)
     * Ch. 19 (715-755)
 * [X] `Fri. May 27` - Human Genetics and the Future, Class Discussion
 * [X] `Tue. May 31` - __PROBLEM SET #3 Due__ - Quiz make-up
