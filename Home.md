@@ -111,8 +111,8 @@ Click on a lecture to be taken to its [lecture guide](Lecture Guides)
 * [X] `Thu. May 26` - Complex traits and GWAS
     * [Lecture #17](https://github.com/AndersenLab/Genetic-Analysis/raw/master/lectures/Lecture17_GWAS, GRR, future of genetic medicine.pdf)
     * Ch. 19 (715-755)
-* [X] `Fri. May 27` - Human Genetics and the Future, Class Discussion
-* [X] `Tue. May 31` - __PROBLEM SET #3 Due__ - Quiz make-up
+* [X] `Fri. May 27` - __PROBLEM SET #3 Due__ - Quiz make-up
+* [X] `Tue. May 31` - Review session (notes above)
 * [X] `Thu. June 02` - No class, Reading week
 * [X] `Fri. June 03` - No class, Reading week
 * [X] `Thu. June 09` -  12-2 PM` - __FINAL EXAM__ in Tech LG68
