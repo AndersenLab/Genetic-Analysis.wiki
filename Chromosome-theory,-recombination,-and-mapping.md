@@ -35,8 +35,28 @@ Non-disjunction occurring during meiosis II can also produce the unexpected red 
 * X<sup>null</sup> x X<sup>w+</sup> will produce red eyed males.
 * X<sup>w</sup>X<sup>w</sup> x Y will produce white eyed females.
 
+#### Recombination 
+
+Recombination produces __recombinant__ and __parental__ chromosome products. 
+
+![Recombination](https://raw.githubusercontent.com/AndersenLab/Genetic-Analysis/master/img/meiosis_recombination.png)
+
+#### Three Factor Cross
+
+Genetic crosses can be used to determine genetic distance, which is measured in __centimorgans__. A centimorgan is the distance between two loci at which a recombination event is expected to occur at a frequency of 0.01. Recombination frequencies can be used to map traits - determining their distance from one another, and identifying their position on a chromosome.
+
+![Three factor cross](https://raw.githubusercontent.com/AndersenLab/Genetic-Analysis/master/img/three_factor_cross.png)
+
+#### Marey Maps
+
+__MareyMap__ is a software package that can be used to visualize the relationship between recombination (centimorgan) frequency and physical position. The plot below illustrates the relationship in _C. elegans_.
+
+![Marey Map](https://raw.githubusercontent.com/AndersenLab/Genetic-Analysis/master/img/marey_map.png)
+
 #### Further Resources
 
 * [Non-disjunction I and II Video](https://www.youtube.com/watch?v=nQ3Rjh661X8) - Explanatory video of non-disjunction during meiosis I and II.
 * [Developing the Chromosome Theory](http://www.nature.com/scitable/topicpage/developing-the-chromosome-theory-164)
 * [Mitosis and Meiosis Guide](http://courses.bio.indiana.edu/L311-Forrester/mitmeirev.pdf) - Good guide detailing how to count chromosomes and chromatids.
+* [Recombination and Mapping - Nature Guide](http://www.nature.com/scitable/topicpage/thomas-hunt-morgan-genetic-recombination-and-gene-496)
+* [Three Factor Cross Tutorial](http://www.ncbi.nlm.nih.gov/books/NBK22073/)
