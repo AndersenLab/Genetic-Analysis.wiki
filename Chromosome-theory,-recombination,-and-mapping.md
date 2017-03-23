@@ -1,0 +1,42 @@
+#### Mitosis
+
+![Mitosis](http://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Animal_cell_cycle.svg/1000px-Animal_cell_cycle.svg.png)
+
+#### Meiosis
+
+![Meiosis](http://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Meiosis_diagram.jpg/1280px-Meiosis_diagram.jpg)
+
+#### Gender Symbols
+
+* ☿ - Virgin Female
+* ⚥ - Hermaphrodite
+* ♂ - Male
+* ♀ - Female
+
+#### Non-disjunction
+
+* __Non-disjunction__ is the failure of one or more pairs of homologous chromosomes or sister chromatids to separate normally during nuclear division, usually resulting in an abnormal distribution of chromosomes in the daughter nuclei.
+
+Consider the following cross between a red eyed (wild type) male and a white eyed female. On average, approximately 1/2000 offspring will be red eyed males (X<sup>w+</sup>Y) and white eyed female (X<sup>w</sup>X<sup>w</sup>). How can this be?
+
+![Non-Disjunction Cross](https://raw.githubusercontent.com/AndersenLab/Genetic-Analysis/master/img/drosophila_NDJ_cross.png)
+
+![NDJ 1](https://raw.githubusercontent.com/AndersenLab/Genetic-Analysis/master/img/NDJ_1.png)
+
+Red eyed males and white eyed females can result from non-disjunction occurring in meiosis I. These are the crosses that will produce these results:
+
+* X<sup>null</sup> x X<sup>w+</sup> will produce red eyed males.
+* X<sup>w</sup>X<sup>w</sup> x Y will produce white eyed females.
+
+![NDJ 2](https://raw.githubusercontent.com/AndersenLab/Genetic-Analysis/master/img/NDJ_2.png)
+
+Non-disjunction occurring during meiosis II can also produce the unexpected red eyed males and white eyed females.
+
+* X<sup>null</sup> x X<sup>w+</sup> will produce red eyed males.
+* X<sup>w</sup>X<sup>w</sup> x Y will produce white eyed females.
+
+#### Further Resources
+
+* [Non-disjunction I and II Video](https://www.youtube.com/watch?v=nQ3Rjh661X8) - Explanatory video of non-disjunction during meiosis I and II.
+* [Developing the Chromosome Theory](http://www.nature.com/scitable/topicpage/developing-the-chromosome-theory-164)
+* [Mitosis and Meiosis Guide](http://courses.bio.indiana.edu/L311-Forrester/mitmeirev.pdf) - Good guide detailing how to count chromosomes and chromatids.
