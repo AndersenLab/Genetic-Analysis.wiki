@@ -4,9 +4,6 @@
 
 #### Course Surveys
 
-* [Introductory Survey](https://docs.google.com/forms/d/19HOvWEXb0P8_1CsrA87H3tPAgmlf32Zhh90CQr_qMRw/viewform)
-* [Post-Midterm Survey](http://goo.gl/forms/AM8NWbZXrF)
-
 #### Problem Sets
 
 #### Additional Questions
