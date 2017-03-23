@@ -44,11 +44,11 @@ Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
 * [X] `Thu. Apr 20` - Principles and methods of genetic analysis II
 * [X] `Fri. Apr 21` - __PROBLEM SET #2 DUE__
 * [X] `Tue. Apr 25` - __MIDTERM EXAMINATION__
-* [X] `Thu. Apr 27` - Developmental genetics I
+* [X] `Thu. Apr 27` - [[Developmental genetics I]]
     * _Reading:_
         * Ch. 13 (471-502) Developmental genetics
     * Problem Set #3
-* [X] `Tue. May 2 ` - Developmental genetics II
+* [X] `Tue. May 2 ` - [[Developmental genetics II]]
 * [X] `Thu. May 4` - Behavioral genetics
 * [X] `Fri. May 5` - __PROBLEM SET #3 DUE__
 * [X] `Tue. May 9` - Variation and allele frequency spectrum
