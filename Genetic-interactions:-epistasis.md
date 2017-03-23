@@ -1,5 +1,3 @@
-[Lecture #6](https://github.com/AndersenLab/Genetic-Analysis/raw/master/lectures/Lecture6_GeneticInteractions_Epistasis.pdf)
-
 #### What is Epistasis?
 
 __Epistasis__ ("standing upon") occurs when the allele of one gene masks the expression of the alleles of another gene. We say that __gene A__ is epistatic to __gene B__ when __gene A__ _masks_ the phenotype of __gene B__.
