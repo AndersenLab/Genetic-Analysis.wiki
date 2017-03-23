@@ -1,5 +1,3 @@
-* [Download Lecture Slides](https://github.com/AndersenLab/Genetic-Analysis/raw/master/lectures/Lecture5_Complementation.pdf)
-
 #### Complementation Example
 
 ![Complementation](http://upload.wikimedia.org/wikipedia/commons/f/fa/Complementation.svg)
