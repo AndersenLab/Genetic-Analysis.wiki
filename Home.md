@@ -1,5 +1,7 @@
 # Bio393: Genetic Analysis
 
+[[test]]
+ 
 #### [Syllabus](https://github.com/AndersenLab/Genetic-Analysis/raw/master/2016Syllabus.pdf)
 
 #### Course Surveys
