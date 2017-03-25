@@ -38,7 +38,7 @@ Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
     * _Reading:_
       * Ch. 6 (231-238) - Genetic interactions
 * [X] `Tue. Apr 18` - [[Principles and methods of genetic analysis I]]
-* [X] `Thu. Apr 20` - Principles and methods of genetic analysis II
+* [X] `Thu. Apr 20` - [[Principles and methods of genetic analysis II]]
 * [X] `Fri. Apr 21` - __PROBLEM SET #2 DUE__
 * [X] `Tue. Apr 25` - __MIDTERM EXAMINATION__
 * [X] `Thu. Apr 27` - [[Developmental genetics I]]
