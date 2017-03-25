@@ -68,7 +68,7 @@ Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
 * [X] `Thu. June 1` - __NO CLASS; READING WEEK__
     * Office hours
 * [X] `Fri. June 2` - __PROBLEM SET #5 DUE__
-* [X] `XXX` - __FINAL EXAM TBD__
+* [X] `Tue. June 6` - __FINAL EXAM__ 12-2 pm Tech L170
 
 #### Resources
 
