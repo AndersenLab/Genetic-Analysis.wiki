@@ -5,8 +5,8 @@
 2. __Choose an organism:__ Consider mutation rates, number of organisms needed, space they take up, etc.
 
 3. __Perform a mutant hunt:__ You want to find an animal that has a phenotype of interest.
-    *Consider mutagenesis to increase chances of finding a loss of function mutation (10^-3 with mutagenesis) or a specific mutation (10^-5 - 10^-6) with mutagenesis
-    *Perform a __screen__ or a __selection__ experiment to isolate mutants of interest
+    * Consider mutagenesis to increase chances of finding a loss of function mutation (10^-3 with mutagenesis) or a specific mutation (10^-5 - 10^-6) with mutagenesis
+    * Perform a __screen__ or a __selection__ experiment to isolate mutants of interest
 
 4. __Screen until saturation:__ Keep in mind limits of time and number of mutations you can expect to find
 
