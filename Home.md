@@ -5,9 +5,6 @@
 #### Problem Sets
 * [__Problem Set 1__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/problem_sets/PS1.pdf)
 
-#### Additional Questions
-
-
 Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
 
 * [X] `Tue. March 28`- [[Mendelian Inheritance, Basic probability]]
