@@ -2,8 +2,6 @@
  
 #### [Syllabus](https://github.com/AndersenLab/Genetic-Analysis/blob/master/2017Syllabus.pdf)
 
-#### Course Surveys
-
 #### Problem Sets
 * [__Problem Set 1__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/problem_sets/PS1.pdf)
 
