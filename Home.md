@@ -19,9 +19,9 @@ Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
     * [__Lecture 2__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/Lecture2_Chromosometheory.pdf)
 
     * _Reading:_
-        * Ch. 02 (39-70; 77-79) - Chromosomal basis of inheritance; Mitosis; Meiosis
-        * Ch. 03 (101-108) - Independent assortment; Recombination
-        * Ch. 04 (135-143; 148-150) - Mapping by recombination
+        * Ch. 2 (39-70; 77-79) - Chromosomal basis of inheritance; Mitosis; Meiosis
+        * Ch. 3 (101-108) - Independent assortment; Recombination
+        * Ch. 4 (135-143; 148-150) - Mapping by recombination
         * Ch. 17 (618-651) - Chromosome abnormalities
 * [ ] `Tue. Apr 4` - [[Screens, selections, mutants, and dosage]]
     * _Reading:_
