@@ -15,7 +15,7 @@ Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
         * Ch. 2 (34-39) - Mendel's Experiments
         * Ch. 3 (87-108) - Independent Assortment
     * [__Problem Set 1__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/problem_sets/PS1.pdf)
-* [ X ] `Thu. March 30` - [[Chromosome theory, recombination, and mapping]]    
+* [X] `Thu. March 30` - [[Chromosome theory, recombination, and mapping]]    
     * [__Lecture 2__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/Lecture2_Chromosometheory.pdf)
 
     * _Reading:_
