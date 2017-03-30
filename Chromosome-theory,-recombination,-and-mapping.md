@@ -1,3 +1,5 @@
+[__Lecture 2__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/Lecture2_Chromosometheory.pdf)
+
 #### Mitosis
 
 ![Mitosis](http://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Animal_cell_cycle.svg/1000px-Animal_cell_cycle.svg.png)
@@ -35,6 +37,11 @@ Non-disjunction occurring during meiosis II can also produce the unexpected red 
 * X<sup>null</sup> x X<sup>w+</sup> will produce red eyed males.
 * X<sup>w</sup>X<sup>w</sup> x Y will produce white eyed females.
 
+__Consider these questions:__
+1. Why did the X<sup>w</sup>Y x X<sup>w+</sup>X<sup>w+</sup> cross not indicate that non-disjunction was occurring?
+
+2. How can you tell the difference between Meiosis I NDJ and Meiosis II NDJ?
+
 #### Recombination 
 
 Recombination produces __recombinant__ and __parental__ chromosome products. 
@@ -46,6 +53,25 @@ Recombination produces __recombinant__ and __parental__ chromosome products.
 Genetic crosses can be used to determine genetic distance, which is measured in __centimorgans__. A centimorgan is the distance between two loci at which a recombination event is expected to occur at a frequency of 0.01. Recombination frequencies can be used to map traits - determining their distance from one another, and identifying their position on a chromosome.
 
 ![Three factor cross](https://raw.githubusercontent.com/AndersenLab/Genetic-Analysis/master/img/three_factor_cross.png)
+
+
+__Steps to a three-factor cross mapping:__
+1. Determine the parental class of progeny (most prevalent class) and label.
+
+2. Are all classes present? (If not, lethality?)
+
+3. Label the least abundant class as the _double recombinant_. This tells you the gene that is in the middle!
+
+4. Write out the genotypes of the offspring (with the correct gene in the middle).
+
+5. Calculate the distance from one gene to middle gene.
+
+Number of recombinants / Total progeny x 100 = cM distance between genes
+
+6. Calculate the distance from the other gene to the middle gene.
+
+__Consider this question:__
+Why doesn't recombination occur in somatic (non-sex) cells?
 
 #### Marey Maps
 
