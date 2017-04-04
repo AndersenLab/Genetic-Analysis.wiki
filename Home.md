@@ -9,15 +9,13 @@ Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
 
 * [X] `Tue. March 28`- [[Mendelian Inheritance, Basic probability]]
     * [__Lecture 1__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/Lecture1_MendelianInheritance.pdf)
-
     * _Reading:_
         * Ch. 1 (1-27) - Review
         * Ch. 2 (34-39) - Mendel's Experiments
-        * Ch. 3 (87-108) - Independent Assortment
+        * Ch. 3 (87-108) - Independent Assortment]
     * [__Problem Set 1__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/problem_sets/PS1.pdf)
 * [X] `Thu. March 30` - [[Chromosome theory, recombination, and mapping]]    
     * [__Lecture 2__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/Lecture2_Chromosometheory.pdf)
-
     * _Reading:_
         * Ch. 2 (39-70; 77-79) - Chromosomal basis of inheritance; Mitosis; Meiosis
         * Ch. 3 (101-108) - Independent assortment; Recombination
