@@ -1,3 +1,5 @@
+[__Lecture 3__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/Lecture3_ScreensSelctionsMutantsDosage.pdf)
+
 #### Isolating Mutants: Selections vs. Screens
 
 Mutant individuals can be isolated using a __genetic selection experiment__ or a __genetic screening experiment__. The easiest way to differentiate between the two is to consider the growth condition that is used.
