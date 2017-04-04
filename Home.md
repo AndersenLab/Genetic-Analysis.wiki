@@ -23,7 +23,9 @@ Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
         * Ch. 3 (101-108) - Independent assortment; Recombination
         * Ch. 4 (135-143; 148-150) - Mapping by recombination
         * Ch. 17 (618-651) - Chromosome abnormalities
-* [ ] `Tue. Apr 4` - [[Screens, selections, mutants, and dosage]]
+* [X] `Tue. Apr 4` - [[Screens, selections, mutants, and dosage]]
+    * [__Lecture 3__] (https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/Lecture3_ScreensSelctionsMutantsDosage.pdf)
+
     * _Reading:_
         * Ch. 16 (583-586; 586-595) - Mutation types, Causes
 * [ ] `Thu. Apr 6` - [[Complementation]]
