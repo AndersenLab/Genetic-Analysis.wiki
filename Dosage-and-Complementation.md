@@ -1,3 +1,10 @@
+
+#### Muller's Morphs
+
+This handy diagram may help when assigning muller's morphs.
+
+![Mullers Morphs](https://github.com/AndersenLab/Genetic-Analysis/blob/master/img/mullers.png)
+
 #### Complementation Example
 
 ![Complementation](http://upload.wikimedia.org/wikipedia/commons/f/fa/Complementation.svg)
