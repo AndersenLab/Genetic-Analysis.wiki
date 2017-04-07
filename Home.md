@@ -26,7 +26,8 @@ Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
 
     * _Reading:_
         * Ch. 16 (583-586; 586-595) - Mutation types, Causes
-* [ ] `Thu. Apr 6` - [[Complementation]]
+* [X] `Thu. Apr 6` - [[Complementation]]
+    *[__Lecture 4__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/Lecture4_Complementation.pdf)
     * _Reading:_
         * Ch. 6 (227-238) - Complementation
 * [ ] `Fri. Apr 7` - __PROBLEM SET #1 DUE__
