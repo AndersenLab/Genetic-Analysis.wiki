@@ -23,4 +23,3 @@ __Balancer Chromosomes__ are an important tool used to perform genetic crosses a
 
 * [Genetic Selection vs. Screen experiments](http://www.gs.washington.edu/academics/courses/manoil/former/41108/lecture/lectureFeb20.pdf)
 * [Balancer Chromosomes](http://en.wikipedia.org/wiki/Balancer_chromosome)
-* [Muller's Morphs](http://en.wikipedia.org/wiki/Muller%27s_morphs)
