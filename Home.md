@@ -4,6 +4,8 @@
 
 #### Problem Sets
 * [__Problem Set 1__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/problem_sets/PS1.pdf)
+    * [__Problem Set 1 KEY__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/problem_sets/PS1%20key.pdf)
+* [__Problem Set 2__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/problem_sets/PS2-2.pdf)
 
 Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
 
@@ -31,7 +33,9 @@ Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
     * [__Lecture 4__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/Lecture4_Complementation.pdf)
     * _Reading:_
         * Ch. 6 (227-238) - Complementation
-* [ ] `Fri. Apr 7` - __PROBLEM SET #1 DUE__
+* [X] `Fri. Apr 7` - __PROBLEM SET #1 DUE__
+    * [__Problem Set 1 KEY__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/problem_sets/PS1%20key.pdf)
+    * [__Problem Set 2__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/problem_sets/PS2-2.pdf)
 * [ ] `Tue. Apr 11` - [[Enhancement and suppression]]
     * _Reading:_
         * Ch. 6 (231-238) - Suppressors
