@@ -35,11 +35,10 @@ Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
         * Ch. 6 (227-238) - Complementation
 * [X] `Fri. Apr 7` - __PROBLEM SET #1 DUE__
     * [__Problem Set 1 KEY__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/problem_sets/PS1%20key.pdf)
-    * [__Problem Set 2__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/problem_sets/PS2-2.pdf)
 * [ ] `Tue. Apr 11` - [[Enhancement and suppression]]
     * _Reading:_
         * Ch. 6 (231-238) - Suppressors
-    * Problem Set #2
+    * [__Problem Set 2__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/problem_sets/PS2-2.pdf)
 * [ ] `Thu. Apr 13` - [[Genetic interactions: epistasis]]
     * _Reading:_
       * Ch. 6 (231-238) - Genetic interactions
