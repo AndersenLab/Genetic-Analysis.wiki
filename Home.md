@@ -40,9 +40,10 @@ Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
         * Ch. 6 (231-238) - Suppressors
     * [__Problem Set 2__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/problem_sets/PS2-2.pdf)
     * [__Lecture 5__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/Lecture5_EnhSup.pdf)
-* [ ] `Thu. Apr 13` - [[Genetic interactions: epistasis]]
+* [X] `Thu. Apr 13` - [[Genetic interactions: epistasis]]
     * _Reading:_
       * Ch. 6 (231-238) - Genetic interactions
+    * [__Lecture 6__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/Lecture6_GeneticInteractions_Epistasis.pdf)
 * [ ] `Tue. Apr 18` - [[Principles and methods of genetic analysis I]]
 * [ ] `Thu. Apr 20` - [[Principles and methods of genetic analysis II]]
 * [ ] `Fri. Apr 21` - __PROBLEM SET #2 DUE__
