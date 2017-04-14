@@ -16,10 +16,19 @@ Determining epistasis requires some understanding of the nature of the genetic p
 In a biosynthetic pathway, there are two distinct phenotypes to follow:
 1. Deficiency in the pathway (where things get "stuck"):
     * A double mutant has the pathway deficiency phenotype of the most __downstream (later)__ gene.
+    * __For example:__ In the pathway above, a _gene A_;_gene C_ double mutant will have the pathway deficiency phenotype of the _gene C_ single mutant.
+      * If you supply extra __W__ to a _gene A_ mutant, Z will be produced as in wildtype.
+      * If you supply extra __Y__ to a _gene C_ mutant, Z will be produced as in wildtype.
+      * If you supply extra __W__ to a _gene A_;_gene C_ mutant, Z will __not__ be produced as in wildtype because gene C is mutant and the pathway still gets "stuck" at the transition from _X_ to _Y_.
+      * If you supply extra __Y__ to a _gene A_;_gene C_ mutant, Z will be produced as in wildtype.
     * Regardless of the gene action of the upstream gene, a mutation in the downstream gene will halt the pathway at a more downstream step anyway.
     * We would say that the __downstream gene is epistatic to the upstream gene__
 2. Accumulation of a precursor:
     * A double mutant accumulates the precursor of the most __upstream (earlier)__ gene.
+    * __For example:__ In the pathway above,
+      * A _gene A_ mutant accumulates precursor __Q__.
+      * A _gene C_ mutant accumulates precursor __X__.
+      * A _gene A_;_geneC_ double mutant accumulates precursor __Q__.
     * Regardless of the action of the downstream gene, a mutation in the upstream gene causes a build up of that precursor.
 
 In a regulatory pathway, __downstream (later)__ genes can mask (or be epistatic to) __upstream (earlier)__ genes if they negate the input of earlier genes.
