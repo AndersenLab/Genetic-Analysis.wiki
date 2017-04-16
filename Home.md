@@ -19,7 +19,7 @@ Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
 * [X] `Thu. March 30` - [[Chromosome theory, recombination, and mapping]]    
     * [__Lecture 2__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/Lecture2_Chromosometheory.pdf)
     * _Reading:_
-        * Ch. 2 (39-70; 77-79) - Chromosomal basis of inheritance; Mitosis; Meiosis
+        * Ch. 2 (39-70) - Chromosomal basis of inheritance; Mitosis; Meiosis
         * Ch. 3 (101-108) - Independent assortment; Recombination
         * Ch. 4 (135-143; 148-150) - Mapping by recombination
         * Ch. 17 (618-651) - Chromosome abnormalities
