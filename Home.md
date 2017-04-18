@@ -44,7 +44,8 @@ Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
     * _Reading:_
       * Ch. 6 (231-238) - Genetic interactions
     * [__Lecture 6__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/Lecture6_GeneticInteractions_Epistasis.pdf)
-* [ ] `Tue. Apr 18` - [[Principles and methods of genetic analysis I]]
+* [X] `Tue. Apr 18` - [[Principles and methods of genetic analysis I]]
+    * [__Lecture 7__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/Lecture7_GeneticAnalysis.pdf)
 * [ ] `Thu. Apr 20` - [[Principles and methods of genetic analysis II]]
 * [ ] `Fri. Apr 21` - __PROBLEM SET #2 DUE__
 * [ ] `Tue. Apr 25` - __MIDTERM EXAMINATION__
