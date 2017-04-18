@@ -1,4 +1,6 @@
-##Steps of genetic analysis
+[__Lecture 7__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/Lecture7_GeneticAnalysis.pdf)
+
+# Steps of genetic analysis
 
 1. __Define the problem:__ Let the question guide your analysis, not the other way around
 
@@ -45,5 +47,4 @@
 21. __Isolate suppressors and enhancers__
 
 22. __Investigate pathways:__ Interactions and epistasis?
-
 
