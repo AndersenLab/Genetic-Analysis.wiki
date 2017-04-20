@@ -46,8 +46,10 @@ Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
     * [__Lecture 6__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/Lecture6_GeneticInteractions_Epistasis.pdf)
 * [X] `Tue. Apr 18` - [[Principles and methods of genetic analysis I]]
     * [__Lecture 7__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/Lecture7_GeneticAnalysis.pdf)
-* [ ] `Thu. Apr 20` - [[Principles and methods of genetic analysis II]]
+* [X] `Thu. Apr 20` - [[Principles and methods of genetic analysis II]]
+    * [__Lecture 8__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/Lecture8_GeneticAnalysisEDIT.pdf)
 * [ ] `Fri. Apr 21` - __PROBLEM SET #2 DUE__
+* [ ] `Mon. Apr 24` - __Review Session__ Cook 3118 3:30pm - 5:30pm
 * [ ] `Tue. Apr 25` - __MIDTERM EXAMINATION__
 * [ ] `Thu. Apr 27` - [[Developmental genetics I]]
     * _Reading:_
