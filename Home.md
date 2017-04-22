@@ -6,6 +6,7 @@
 * [__Problem Set 1__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/problem_sets/PS1.pdf)
     * [__Problem Set 1 KEY__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/problem_sets/PS1%20key.pdf)
 * [__Problem Set 2__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/problem_sets/PS2-2.pdf)
+    * [__Problem Set 2 KEY__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/problem_sets/PS2_key.pdf)
 
 Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
 
