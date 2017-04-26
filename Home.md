@@ -2,6 +2,8 @@
  
 #### [Syllabus](https://github.com/AndersenLab/Genetic-Analysis/blob/master/2017Syllabus.pdf)
 
+[__Post-Midterm Survey__](https://docs.google.com/forms/d/e/1FAIpQLSeIiNEs8G4H2RZf9cQhVlhxhWsv2f17kcavxn72EokeGxeZog/viewform?usp=send_form)
+
 #### Problem Sets
 * [__Problem Set 1__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/problem_sets/PS1.pdf)
     * [__Problem Set 1 KEY__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/problem_sets/PS1%20key.pdf)
