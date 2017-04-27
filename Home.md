@@ -2,7 +2,12 @@
  
 #### [Syllabus](https://github.com/AndersenLab/Genetic-Analysis/blob/master/2017Syllabus.pdf)
 
+#### Midterm Materials
 [__Post-Midterm Survey__](https://docs.google.com/forms/d/e/1FAIpQLSeIiNEs8G4H2RZf9cQhVlhxhWsv2f17kcavxn72EokeGxeZog/viewform?usp=send_form)
+
+[__Midterm Exam__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/midterms/BIO393_midterm.pdf)
+
+[__Midterm Key__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/midterms/20170425_midterm_key.pdf)
 
 #### Problem Sets
 * [__Problem Set 1__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/problem_sets/PS1.pdf)
@@ -51,10 +56,13 @@ Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
     * [__Lecture 7__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/Lecture7_GeneticAnalysis.pdf)
 * [X] `Thu. Apr 20` - [[Principles and methods of genetic analysis II]]
     * [__Lecture 8__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/Lecture8_GeneticAnalysisEDIT.pdf)
-* [ ] `Fri. Apr 21` - __PROBLEM SET #2 DUE__
-* [ ] `Mon. Apr 24` - __Review Session__ Cook 3118 3:30pm - 5:30pm
-* [ ] `Tue. Apr 25` - __MIDTERM EXAMINATION__
-* [ ] `Thu. Apr 27` - [[Developmental genetics I]]
+* [X] `Fri. Apr 21` - __PROBLEM SET #2 DUE__
+* [X] `Mon. Apr 24` - __Review Session__ Cook 3118 3:30pm - 5:30pm
+* [X] `Tue. Apr 25` - __MIDTERM EXAMINATION__
+    * [__Midterm Exam__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/midterms/BIO393_midterm.pdf)
+    * [__Midterm Key__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/midterms/20170425_midterm_key.pdf)
+* [X] `Thu. Apr 27` - [[Developmental genetics I]]
+    * [__Lecture 9__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/Lecture9_DevelopmentalGenetics1.pdf)
     * _Reading:_
         * Ch. 13 (471-502) Developmental genetics
     * Problem Set #3
