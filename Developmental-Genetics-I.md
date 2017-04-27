@@ -31,7 +31,7 @@ Pop Quiz: Why was the GFP plasmid injected along with the _lin-3_ plasmid? Why w
     * start with a _let-60_ knockout animal
     * insert _let-60_ rescue plasmids with GFP (to track which cells have the construct)
     * look for examples where a certain cell type is non GFP (this means _let-60_ is deficient in this particular cell) and see if that animal is able to develop a normal vulva
-    * They found that lacking _let-60_ function in the AP or in non-vulval cells did not matter. __let-60__ rescue in the vulval cells was required to rescue the vulvaless phenotype and create a wild-type animal.
+    * They found that lacking _let-60_ function in the AP or in non-vulval cells did not matter. _let-60_ rescue in the vulval cells was __required__ to rescue the vulvaless phenotype and create a wild-type animal.
 
 12. Cell autonomy of _lin-3_ experiment:
     * Can you tell what the experiment was and what they found?
@@ -39,7 +39,6 @@ Pop Quiz: Why was the GFP plasmid injected along with the _lin-3_ plasmid? Why w
 13. _lin-2_, _lin-7_, and _lin-10_ all work together to localize the _let-23_ receptor to the proper side of the cell
 
 Question: Why do we care about vulval development in _C. elegans_? Answer: It taught us about RAS signaling and A LOT about cancer!
-
 
 #### Further Resources
 
