@@ -1,4 +1,4 @@
 #### Further Resources
 
-* [Wormbook: Vulval Development](http://www.wormbook.org/chapters/www_vulvaldev/vulvaldev.html) - __Excellent review for Lecture 11__.
+* [Wormbook: Vulval Development](http://www.wormbook.org/chapters/www_vulvaldev/vulvaldev.html) - __Excellent review for Lecture 9__.
 * [Wikipedia: Cell Fate Determination](http://en.wikipedia.org/wiki/Cell_fate_determination)
