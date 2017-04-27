@@ -65,7 +65,7 @@ Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
     * [__Lecture 9__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/Lecture9_DevelopmentalGenetics1.pdf)
     * _Reading:_
         * Ch. 13 (471-502) Developmental genetics
-    * Problem Set #3
+    * [__Problem Set #3__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/problem_sets/PS3-2.pdf)
 * [ ] `Tue. May 2 ` - [[Developmental genetics II]]
 * [ ] `Thu. May 4` - Behavioral genetics
 * [ ] `Fri. May 5` - __PROBLEM SET #3 DUE__
