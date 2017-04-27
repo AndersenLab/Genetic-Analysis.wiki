@@ -3,11 +3,11 @@
 #### [Syllabus](https://github.com/AndersenLab/Genetic-Analysis/blob/master/2017Syllabus.pdf)
 
 #### Midterm Materials
-[__Post-Midterm Survey__](https://docs.google.com/forms/d/e/1FAIpQLSeIiNEs8G4H2RZf9cQhVlhxhWsv2f17kcavxn72EokeGxeZog/viewform?usp=send_form)
+* [__Post-Midterm Survey__](https://docs.google.com/forms/d/e/1FAIpQLSeIiNEs8G4H2RZf9cQhVlhxhWsv2f17kcavxn72EokeGxeZog/viewform?usp=send_form)
 
-[__Midterm Exam__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/midterms/BIO393_midterm.pdf)
+* [__Midterm Exam__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/midterms/BIO393_midterm.pdf)
 
-[__Midterm Key__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/midterms/20170425_midterm_key.pdf)
+* [__Midterm Key__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/midterms/20170425_midterm_key.pdf)
 
 #### Problem Sets
 * [__Problem Set 1__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/problem_sets/PS1.pdf)
