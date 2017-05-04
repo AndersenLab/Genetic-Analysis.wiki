@@ -66,7 +66,8 @@ Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
     * _Reading:_
         * Ch. 13 (471-502) Developmental genetics
     * [__Problem Set #3__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/problem_sets/PS3-2.pdf)
-* [ ] `Tue. May 2 ` - [[Developmental genetics II]]
+* [X] `Tue. May 2 ` - [[Developmental genetics II]]
+    * [__Lecture 10__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/Lecture10_DevelopmentalGenetics2.pdf)
 * [ ] `Thu. May 4` - Behavioral genetics
 * [ ] `Fri. May 5` - __PROBLEM SET #3 DUE__
 * [ ] `Tue. May 9` - Variation and allele frequency spectrum
