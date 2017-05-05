@@ -68,7 +68,8 @@ Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
     * [__Problem Set #3__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/problem_sets/PS3-2.pdf)
 * [X] `Tue. May 2 ` - [[Developmental genetics II]]
     * [__Lecture 10__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/Lecture10_DevelopmentalGenetics2.pdf)
-* [ ] `Thu. May 4` - Behavioral genetics
+* [X] `Thu. May 4` - Behavioral genetics
+    * [__Lecture 11__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/lecture11_behavioralgen.pdf)
 * [ ] `Fri. May 5` - __PROBLEM SET #3 DUE__
 * [ ] `Tue. May 9` - Variation and allele frequency spectrum
     * Problem Set #4
