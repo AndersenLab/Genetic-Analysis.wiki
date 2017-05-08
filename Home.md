@@ -15,6 +15,8 @@
 * [__Problem Set 2__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/problem_sets/PS2-2.pdf)
     * [__Problem Set 2 KEY__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/problem_sets/PS2_key.pdf)
 * [__Problem Set 3__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/problem_sets/PS3-2.pdf)
+    * [__Problem Set 3 KEY__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/problem_sets/PS3_key.pdf)
+* [__Problem Set 4__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/problem_sets/PS4.pdf)
 
 Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
 
@@ -71,9 +73,9 @@ Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
     * [__Lecture 10__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/Lecture10_DevelopmentalGenetics2.pdf)
 * [X] `Thu. May 4` - Behavioral genetics
     * [__Lecture 11__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/lecture11_behavioralgen.pdf)
-* [ ] `Fri. May 5` - __PROBLEM SET #3 DUE__
+* [X] `Fri. May 5` - __PROBLEM SET #3 DUE__
 * [ ] `Tue. May 9` - Variation and allele frequency spectrum
-    * Problem Set #4
+    * [__Problem Set #4__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/problem_sets/PS4.pdf)
 * [ ] `Thu. May 11` - Pedigrees and phase
     * _Reading:_
         * Ch. 2 (58-70) - Human Pedigree Analysis
