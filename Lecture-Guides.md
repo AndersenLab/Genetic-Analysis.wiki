@@ -11,7 +11,7 @@ Lecture Guides offer a thorough review of the material presented in lectures.
 * __Lecture 9__ - [[Developmental Genetics I]]
 * __Lecture 10__ - [[Developmental Genetics II]]
 * __Lecture 11__ - [[Behavioral Genetics]]
-* __Lecture 12__ - Variation and allele frequency spectrum
+* __Lecture 12__ - [[Intro to Human Genetics]]
 * __Lecture 13__ - Pedigrees and phase
 * __Lecture 14__ - Linkage mapping and LOD scores
 * __Lecture 15__ - Linkage disequilibrium and pop. structure
