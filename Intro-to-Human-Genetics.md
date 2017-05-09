@@ -1,0 +1,1 @@
+[__Lecture 12__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/Lecture12_IntroHumanGen.pdf)
