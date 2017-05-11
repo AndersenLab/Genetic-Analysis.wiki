@@ -85,7 +85,6 @@ Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
     * _Reading:_
         * Ch. 18 (666-684) 
         * Ch. 18 (689-690) - Linkage Disequilibrium
-* [ ] `Fri. May 19` - __PROBLEM SET #4 DUE__
 * [ ] `Tue. May 23` - Complex traits and GWAS
     * Problem Set #5
     * _Reading:_
@@ -94,7 +93,7 @@ Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
 * [ ] `Tue. May 30` - __NO CLASS; READING WEEK__
 * [ ] `Thu. June 1` - __NO CLASS; READING WEEK__
     * Office hours
-* [ ] `Fri. June 2` - __PROBLEM SET #5 DUE__
+* [ ] `Fri. June 2` - __PROBLEM SET #4 DUE__
 * [ ] `Thurs. June 8` - __FINAL EXAM__ 12-2 pm Tech L170
 
 #### Resources
