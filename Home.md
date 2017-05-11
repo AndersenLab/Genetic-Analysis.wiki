@@ -91,7 +91,7 @@ Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
         * Ch. 19 (715-755)
 * [ ] `Thu. May 25` - Human genetics and the future, class discussion
 * [ ] `Tue. May 30` - __NO CLASS; READING WEEK__
-* [ ] `Thu. June 1` - __NO CLASS; READING WEEK__
+* [ ] `Thu. June 1` - 9:30 AM - 12:30 PM Review Session in Tech L170
     * Office hours
 * [ ] `Fri. June 2` - __PROBLEM SET #4 DUE__
 * [ ] `Thurs. June 8` - __FINAL EXAM__ 12-2 pm Tech L170
