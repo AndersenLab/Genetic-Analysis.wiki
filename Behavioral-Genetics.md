@@ -46,6 +46,7 @@ This gene, called _Clock_ was mapped to chromosome 5.
 
 These _Drosophila_ and mouse studies resulted in a better understanding of a very conserved mechanism of circadian rhythm:
 
+![Circadian Rhythm](https://github.com/AndersenLab/Genetic-Analysis/blob/master/img/period_timeless.jpg)
 
 __Neural Circuits__
 When neurons are activated, there is a high influx of calcium. By using indicators of calcium levels, we can watch neurons turn on and off.
