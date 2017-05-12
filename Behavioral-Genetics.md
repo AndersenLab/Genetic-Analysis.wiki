@@ -58,6 +58,7 @@ You can turn neurons __off__ at will with halorhodopsin, a chlorine pump that op
 Use these tools to dissect neuronal circuits -- see what happens when you turn each neuron on and off.
 
 __Further Resources__:
+
 [__Clock Mutants of _Drosophila melanogaster_ __](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC389363/?page=1)
 [__Genetics of Circadian Rhythms in Mammalian Model Organisms__](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3709251/)
 [__Adult Zebrafish as a Model Organism for Behavioral Genetics__](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2919542/)
