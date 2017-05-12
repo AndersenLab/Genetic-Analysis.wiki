@@ -77,9 +77,10 @@ Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
 * [X] `Tue. May 9` - Variation and allele frequency spectrum
     * [__Problem Set #4__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/problem_sets/PS4.pdf)
     * [__Lecture 12__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/Lecture12_IntroHumanGen.pdf)
-* [ ] `Thu. May 11` - Pedigrees and phase
+* [X] `Thu. May 11` - Pedigrees and phase
     * _Reading:_
         * Ch. 2 (58-70) - Human Pedigree Analysis
+    * [__Lecture 13__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/Lecture13_Pedigrees.pdf)
 * [ ] `Tue. May 16` - Linkage mapping and LOD scores
 * [ ] `Thu. May 18` - Linkage disequilibrium and pop. structure
     * _Reading:_
