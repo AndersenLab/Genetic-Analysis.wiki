@@ -83,10 +83,11 @@ Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
     * [__Lecture 13__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/Lecture13_Pedigrees.pdf)
 * [X] `Tue. May 16` - Linkage mapping and LOD scores
     * [__Lecture 14__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/Lecture14_LinkageMapping.pdf)
-* [ ] `Thu. May 18` - Linkage disequilibrium and pop. structure
+* [X] `Thu. May 18` - Linkage disequilibrium and pop. structure
     * _Reading:_
         * Ch. 18 (666-684) 
         * Ch. 18 (689-690) - Linkage Disequilibrium
+    * [__Lecture 15__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/Lecture15_LD.pdf)
 * [ ] `Tue. May 23` - Complex traits and GWAS
     * Problem Set #5
     * _Reading:_
