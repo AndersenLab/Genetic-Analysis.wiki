@@ -71,17 +71,17 @@ Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
     * [__Problem Set #3__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/problem_sets/PS3-2.pdf)
 * [X] `Tue. May 2 ` - [[Developmental genetics II]]
     * [__Lecture 10__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/Lecture10_DevelopmentalGenetics2.pdf)
-* [X] `Thu. May 4` - Behavioral genetics
+* [X] `Thu. May 4` - [[Behavioral genetics]]
     * [__Lecture 11__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/lecture11_behavioralgen.pdf)
 * [X] `Fri. May 5` - __PROBLEM SET #3 DUE__
-* [X] `Tue. May 9` - Variation and allele frequency spectrum
+* [X] `Tue. May 9` - [[Intro to Human Genetics]]
     * [__Problem Set #4__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/problem_sets/PS4.pdf)
     * [__Lecture 12__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/Lecture12_IntroHumanGen.pdf)
-* [X] `Thu. May 11` - Pedigrees and phase
+* [X] `Thu. May 11` - [[Pedigrees and phase]]
     * _Reading:_
         * Ch. 2 (58-70) - Human Pedigree Analysis
     * [__Lecture 13__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/Lecture13_Pedigrees.pdf)
-* [X] `Tue. May 16` - Linkage mapping and LOD scores
+* [X] `Tue. May 16` - [[Linkage mapping and LOD scores]]
     * [__Lecture 14__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/Lecture14_LinkageMapping.pdf)
 * [X] `Thu. May 18` - Linkage disequilibrium and pop. structure
     * _Reading:_
