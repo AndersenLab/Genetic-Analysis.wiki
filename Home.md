@@ -88,11 +88,11 @@ Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
         * Ch. 18 (666-684) 
         * Ch. 18 (689-690) - Linkage Disequilibrium
     * [__Lecture 15__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/Lecture15_LD.pdf)
-* [ ] `Tue. May 23` - Complex traits and GWAS
-    * Problem Set #5
+* [X] `Tue. May 23` - Complex traits and GWAS
     * _Reading:_
         * Ch. 19 (715-755)
-* [ ] `Thu. May 25` - Human genetics and the future, class discussion
+    * [__Lecture 16__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/Lecture16_GWAS%2C%20GRR%2C%20future%20of%20genetic%20medicine.pdf)
+* [ ] `Thu. May 25` - Review activity
 * [ ] `Tue. May 30` - __NO CLASS; READING WEEK__
 * [ ] `Thu. June 1` - 9:30 AM - 12:30 PM Review Session in Tech L170
     * Please bring questions!
