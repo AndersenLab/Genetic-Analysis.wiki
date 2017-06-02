@@ -17,6 +17,7 @@
 * [__Problem Set 3__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/problem_sets/PS3-2.pdf)
     * [__Problem Set 3 KEY__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/problem_sets/PS3_key.pdf)
 * [__Problem Set 4__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/problem_sets/PS4.pdf)
+    * [__Problem Set 4 KEY__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/problem_sets/PS4_key.pdf)
 
 Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
 
@@ -92,11 +93,11 @@ Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
     * _Reading:_
         * Ch. 19 (715-755)
     * [__Lecture 16__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/Lecture16_GWAS%2C%20GRR%2C%20future%20of%20genetic%20medicine.pdf)
-* [ ] `Thu. May 25` - Review activity
-* [ ] `Tue. May 30` - __NO CLASS; READING WEEK__
-* [ ] `Thu. June 1` - 9:30 AM - 12:30 PM Review Session in Tech L170
+* [X] `Thu. May 25` - Review activity
+* [X] `Tue. May 30` - __NO CLASS; READING WEEK__
+* [X] `Thu. June 1` - 9:30 AM - 12:30 PM Review Session in Tech L170
     * Please bring questions!
-* [ ] `Fri. June 2` - 12:00 - 3:00 PM Review Session in Cook 3118 __PROBLEM SET #4 DUE__ 
+* [X] `Fri. June 2` - 12:00 - 3:00 PM Review Session in Cook 3118 __PROBLEM SET #4 DUE__ 
 * [ ] `Thurs. June 8` - __FINAL EXAM__ 12-2 pm Tech L170
 
 #### Resources
