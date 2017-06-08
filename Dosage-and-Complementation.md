@@ -2,7 +2,7 @@
 
 #### Muller's Morphs
 
-This handy diagram may help when assigning muller's morphs.
+This handy diagram may help when assigning Muller's morphs.
 
 ![Mullers Morphs](https://github.com/AndersenLab/Genetic-Analysis/blob/master/img/mullers.png)
 
@@ -10,7 +10,7 @@ This handy diagram may help when assigning muller's morphs.
 
 ![Complementation](http://upload.wikimedia.org/wikipedia/commons/f/fa/Complementation.svg)
 
-The cross above is an example of genetic complementation. Two white eyed strains are observed, and we want to know whether they suffer a loss of function mutation in the same gene. To determine whether or not this is the case, we can cross the two strains and observe whether the offspring have the wild type phenotype or the mutant (white eyed) phenotype. If they do not, then the mutations are said to __complement__ one another, and occur in different genes.
+The cross above is an example of genetic complementation. Two white-eyed strains are observed, and we want to know whether they have a loss-of-function mutation in the same gene. To determine whether or not this situation is the case, we can cross the two strains and observe whether the offspring have the wild-type phenotype or the mutant (white-eyed) phenotype. If they have the wild-type phenotype, then the mutations are said to __complement__ one another, and occur in different functions or genes. If they have the mutant phenotype, the mutations are said to __fail to complement__ one another, and occur in the same function or gene.
 
 ### Further Resources
 
