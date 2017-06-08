@@ -17,25 +17,25 @@
 
 #### Non-disjunction
 
-* __Non-disjunction__ is the failure of one or more pairs of homologous chromosomes or sister chromatids to separate normally during nuclear division, usually resulting in an abnormal distribution of chromosomes in the daughter nuclei.
+* __Non-disjunction__ is the failure of one or more pairs of homologous chromosomes or sister chromatids to separate normally during nuclear division, resulting in an abnormal distribution of chromosomes in the daughter nuclei.
 
-Consider the following cross between a red eyed (wild type) male and a white eyed female. On average, approximately 1/2000 offspring will be red eyed males (X<sup>w+</sup>Y) and white eyed female (X<sup>w</sup>X<sup>w</sup>). How can this be?
+Consider the following cross between a red-eyed (wild-type) male and a white-eyed female. Nearly all offspring are red-eyed regardless of sex. However, approximately 1/2000 offspring will be red-eyed males (X<sup>w+</sup>Y) and white-eyed females (X<sup>w</sup>X<sup>w</sup>). How can this be?
 
 ![Non-Disjunction Cross](https://raw.githubusercontent.com/AndersenLab/Genetic-Analysis/master/img/drosophila_NDJ_cross.png)
 
 ![NDJ 1](https://raw.githubusercontent.com/AndersenLab/Genetic-Analysis/master/img/NDJ_1.png)
 
-Red eyed males and white eyed females can result from non-disjunction occurring in meiosis I. These are the crosses that will produce these results:
+Red-eyed males and white-eyed females can result from non-disjunction occurring in meiosis I. These are the crosses that will produce these results:
 
-* X<sup>null</sup> x X<sup>w+</sup> will produce red eyed males.
-* X<sup>w</sup>X<sup>w</sup> x Y will produce white eyed females.
+* X<sup>null</sup> x X<sup>w+</sup> will produce red-eyed males.
+* X<sup>w</sup>X<sup>w</sup> x Y will produce white-eyed females.
 
 ![NDJ 2](https://raw.githubusercontent.com/AndersenLab/Genetic-Analysis/master/img/NDJ_2.png)
 
-Non-disjunction occurring during meiosis II can also produce the unexpected red eyed males and white eyed females.
+Non-disjunction occurring during meiosis II can also produce the unexpected red-eyed males and white-eyed females.
 
-* X<sup>null</sup> x X<sup>w+</sup> will produce red eyed males.
-* X<sup>w</sup>X<sup>w</sup> x Y will produce white eyed females.
+* X<sup>null</sup> x X<sup>w+</sup> will produce red-eyed males.
+* X<sup>w</sup>X<sup>w</sup> x Y will produce white-eyed females.
 
 __Consider these questions:__
 1. Why did the X<sup>w</sup>Y x X<sup>w+</sup>X<sup>w+</sup> cross not indicate that non-disjunction was occurring?
@@ -48,9 +48,9 @@ Recombination produces __recombinant__ and __parental__ chromosome products.
 
 ![Recombination](https://raw.githubusercontent.com/AndersenLab/Genetic-Analysis/master/img/meiosis_recombination.png)
 
-#### Three Factor Cross
+#### Three-Factor Cross
 
-Genetic crosses can be used to determine genetic distance, which is measured in __centimorgans__. A centimorgan is the distance between two loci at which a recombination event is expected to occur at a frequency of 0.01. Recombination frequencies can be used to map traits - determining their distance from one another, and identifying their position on a chromosome.
+Genetic crosses can be used to determine genetic distance, which is measured in __centimorgans__. A centimorgan is the distance between two loci at which a recombination event is expected to occur at a frequency of 0.01 or 1%. Recombination frequencies can be used to map the genes that control traits, to determine distances of genes from each other, and to identify positions along a chromosome.
 
 ![Three factor cross](https://raw.githubusercontent.com/AndersenLab/Genetic-Analysis/master/img/three_factor_cross.png)
 
@@ -58,9 +58,9 @@ Genetic crosses can be used to determine genetic distance, which is measured in 
 __Steps to a three-factor cross mapping:__
 1. Determine the parental class of progeny (most prevalent class) and label.
 
-2. Are all classes present? (If not, lethality?)
+2. Are all classes present? (If not, lethality or small numbers of measured offspring?)
 
-3. Label the least abundant class as the _double recombinant_. This tells you the gene that is in the middle!
+3. If every class is present, label the least abundant class as the _double recombinant_. This step also tells you the gene that is in the middle!
 
 4. Write out the genotypes of the offspring (with the correct gene in the middle).
 
@@ -70,12 +70,9 @@ Number of recombinants / Total progeny x 100 = cM distance between genes
 
 6. Calculate the distance from the other gene to the middle gene.
 
-__Consider this question:__
-Why doesn't recombination occur in somatic (non-sex) cells?
-
 #### Marey Maps
 
-__MareyMap__ is a software package that can be used to visualize the relationship between recombination (centimorgan) frequency and physical position. The plot below illustrates the relationship in _C. elegans_.
+A __Marey map__ is a plot used to visualize the relationship between recombination (centimorgan) frequency and physical position on a chromosome. The plot below illustrates the relationship in _C. elegans_.
 
 ![Marey Map](https://raw.githubusercontent.com/AndersenLab/Genetic-Analysis/master/img/marey_map.png)
 
