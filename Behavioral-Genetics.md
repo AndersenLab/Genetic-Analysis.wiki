@@ -1,17 +1,17 @@
 [__Lecture 11__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/lecture11_behavioralgen.pdf)
 
-Behavioral genetics is the study of how inherited material determines phenotypes such as circadian rhythms, light attraction, and even personality.
+Behavioral genetics is the study of how genes determine traits such as circadian rhythms, light attraction, and even personality.
 
 __Fruit Fly Behavioral Genetics__
 
-The first behavioral genetic screen looked for _Drosophila_ mutants that were defective in their time of eclosion (emerging from the pupa stage), and locomotor activity. These two phenotypes are related to the circadian rhythm of the animal.
+The first behavioral genetic screen looked for _Drosophila_ mutants that were defective in their time of eclosion (emerging from the pupal stage) and their daily cycle of locomotor activity. These two phenotypes are related to the circadian rhythm of the animal.
 
 _About the screen:_
 * They were looking for mutations on chromosome X
 * Attached-X females (XXY) were mated to mutagenized males (XY)
     * Progeny that received the (XX) from the mom and (X) from dad are dead
     * Progeny that received the (Y) from the mom and the (Y) from the dad are dead
-    * Progeny that received the (XX) from the mom and the (Y) from the dad are female and _do not_ carry the mutagenized paternal (X) chromosome. These progeny are discarded
+    * Progeny that received the (XX) from the mom and the (Y) from the dad are female and _do not_ carry the mutagenized paternal (X) chromosome. These progeny are not studied.
     * Progeny that received the (Y) from the mom and the (X) from the dad look male and _might_ carry a mutation on the paternally-inherited X chromosome.
 
 __Pop quiz__: What are the advantages of doing this cross and screening for mutations on the X chromosome? Hint: think about what we would see in the F1 if the screen was done on an autosome.
@@ -23,11 +23,11 @@ This screen resulted in three different mutants that all mapped to the same spot
 
 Heterozygotes of each mutant allele were observed to assess dominance:
 * arrhythmic looks recessive
-* short and long both look dominant to wild-type
+* short and long both look dominant to the wild type
 
 __Pop quiz__:
-1. How do you tell the difference between recessive and dominant mutations?
-2. What does slide 11 suggest about the function of each of these mutants?
+1. How do you tell the difference between recessive and dominant phenotypes conferred by these mutant alleles?
+2. What does the lecture suggest about the function of each of these mutants?
 
 Because the three mutants fail to complement, they were said to be in the same gene, named _period_.
 
@@ -40,7 +40,7 @@ A mutant screen was performed to look for __dominant__ mutations that cause pert
 
 Out of __304__ mutants screened, __1__ was found to have a slightly lengthened circadian rhythm.
 
-__Pop quiz:__ Why did they look for dominant mutants?
+__Pop quiz:__ Why did they look for mutants with dominant phenotypes?
 
 This gene, called _Clock_ was mapped to chromosome 5.
 
@@ -51,7 +51,7 @@ These _Drosophila_ and mouse studies resulted in a better understanding of a ver
 __Neural Circuits__
 When neurons are activated, there is a high influx of calcium. By using indicators of calcium levels, we can watch neurons turn on and off.
 
-You can also turn neurons __on__ at will with channelrhodopsin. This is a gated sodium-potassium pump that opens when blue light shines on it. This causes an influx of sodium and causes the neuron to be in the active state.
+You can also turn neurons __on__ at will with channelrhodopsin. This channel is a gated sodium-potassium pump that opens when blue light shines on it, causing an influx of sodium and the neuron to be in the active state.
 
 You can turn neurons __off__ at will with halorhodopsin, a chlorine pump that opens when yellow light is shined on it, causing the neuron to be turned off.
 
