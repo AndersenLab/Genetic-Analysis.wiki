@@ -9,6 +9,10 @@
 
 * [__Midterm Key__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/midterms/20170425_midterm_key.pdf)
 
+* [__Final Exam__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/final/20170608_finalv3_reduced.pdf)
+
+* [__Final Exam Key__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/final/20170607_finalv2_key.pdf)
+
 #### Problem Sets
 * [__Problem Set 1__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/problem_sets/PS1.pdf)
     * [__Problem Set 1 KEY__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/problem_sets/PS1%20key.pdf)
