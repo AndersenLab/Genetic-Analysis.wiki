@@ -2,7 +2,7 @@
 
 The draft of the human genome was announced in 2000. Genetic samples from nine diverse humans were used to compile the "human genome".
 
-This is not a complete picture of all of the variation that exists in our population. This is known as a "reference genome" to which each human genome sequence can be compared. This comparison results in a list of variants between the "reference" and the sample you are testing.
+This one genome is known as a "reference genome" to which each individual human genome sequence can be compared. This comparison results in a list of variants between the "reference" and the sample you are testing. However, many classes of variants are found when comparing an individual genome to the reference genome - it is not just single nucleotide variants (SNVs).
 
 __Types of variation:__
 
@@ -16,7 +16,7 @@ _What can we learn by studying genetic variation in the human population?_
 
 1. Studying the genetic variants shared among individuals allows us to identify ancestral lineage!
 
-_Homo sapiens_ bred with _Homo neanderthalis_ and _Homo erectus at certain points after out-of-Africa migration. Because of these inter-breeding events, we each have some proportion of our genome that is not of _Homo sapiens_ origin!
+_Homo sapiens_ bred with _Homo neanderthalis_ and Denisovans at certain points after out-of-Africa migration. Because of these inter-breeding events, we each have some proportion of our genome that is not of _Homo sapiens_ origin.
 
 Because the "birthplace of man" was in Africa, African populations have had the most time to accumulate variation in their DNA and therefore African populations have large amounts of genetic diversity.
 
@@ -38,7 +38,7 @@ __Infinitesimal loci__ have a _small effect_ on phenotype and are _common_ in th
 
 __Goldilocks loci__ have a _moderate effect_ on phenotype and occur at a _low frequency_ in the population.
 
-We can use family pedigrees, trios (mother, father, child groups) or large populations of individuals to try to find these disease-causing variants.
+We can use family pedigrees, trios (mother, father, child groups), or large populations of individuals to try to find these disease-causing variants.
 
 
 __Further Resources:__
