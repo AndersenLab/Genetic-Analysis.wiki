@@ -24,9 +24,9 @@ __How to think through modes of inheritance:__
     * Yes - maybe maternal
 
 
-With pedigrees, we often want to use disease information to identify a disease marker. These could be single nucleotide variants (SNVs), insertion-deletion variants (indels), copy-number variants (CNVs), or micro satellites.
+With pedigrees, we often want to use disease information to identify a disease marker. These could be single nucleotide variants (SNVs), insertion-deletion variants (indels), copy-number variants (CNVs), or microsatellites/short tandem repeats.
 
-Often times we know (i) whether the individual is affected or not and (ii) the allele(s) the individual contains at a certain locus.
+Oftentimes, we know (i) whether the individual is affected or not and (ii) the allele(s) the individual contains at a certain locus.
 
 We need to establish which allele is on the same chromosome as the disease-causing allele (the _phase_) so we can use these markers as a test for likelihood of an individual inheriting the disease.
 
