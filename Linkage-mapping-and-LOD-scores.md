@@ -2,7 +2,7 @@
 
 __Phase:__
 
-The _phase_ of an individual is the chromosomal arrangement of two loci of interest, for example, a disease locus and a marker locus. If you know the phase of an individual, you know which marker allele is on the same chromosome as the disease locus allele.
+The _phase_ of an individual is the chromosomal arrangement of two loci of interest. For example, alleles at a disease locus and a marker locus. If you know the phase of an individual, you know which marker allele is on the same chromosome as the disease-causing allele.
 
 Example of phase shown on slide 2:
 
@@ -20,15 +20,15 @@ Sometimes we do not know the phase of the parents, like in slide 3. In this case
 
 __Just because you know the genotypes of the parents does not mean you can tell the phase of progeny__. Examples on slide 4 show how you could still have an uninformative individual even if you know that individual's parent's genotypes at the disease locus and marker locus.
 
-The recombination frequency tells you how close a marker is to the disease locus. You can calculate this by __(number of recombinants/total progeny)__. We call this value "theta". If theta is 0, that means the two loci are very close to each other -- they are in perfect linkage. If the theta is .5, that means the two loci are maximally distant from each other -- they are not in linkage. (Remember how the maximum recombination frequency between two markers was .5?)
+The recombination frequency tells you how close a marker is to the disease locus. You can calculate this by __(number of recombinants/total progeny)__. We call this value "theta". If theta is 0, that means the two loci are very close to each other -- they are in perfect linkage. If the theta is 0.5, that means the two loci are maximally distant from each other -- they are unlinked. Remember that the maximum recombination frequency between two markers is 0.5.
 
 __Pop Quiz:__ What is the advantage of finding a marker locus nearby the disease locus?
 
-We can report the association of the disease phenotype in this case (D allele) with a certain marker allele as the log of the odds score (LOD). This is the same as the __log<sub>10</sub>(probability of the given pedigree given the calculated recombination frequency/probability of the given pedigree given no linkage, where theta is .5)__
+We can report the association of the disease phenotype in this case (D allele) with a certain marker allele as the log of the odds score (LOD). This is the same as the __log<sub>10</sub>(probability of the given pedigree given the calculated recombination frequency/probability of the given pedigree given no linkage, where theta is 0.5)__
 
 _If we know the phase:_
 
-The probability of the pedigree given the calculated theta is: __(1-theta)<sup>#non-recombinants</sup> x (theta)<sup>#recombinants</sup>__ and the probability of the pedigree with no recombination is __(.5)<sup>(total #progeny)</sup>__
+The probability of the pedigree given the calculated theta is: __(1-theta)<sup>#non-recombinants</sup> x (theta)<sup>#recombinants</sup>__ and the probability of the pedigree with no recombination is __(0.5)<sup>(total #progeny)</sup>__
 
 _If we don't know the phase:_
 
