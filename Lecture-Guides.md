@@ -14,4 +14,4 @@ Lecture Guides offer a thorough review of the material presented in lectures.
 * __Lecture 12__ - [[Pedigrees and phase]]
 * __Lecture 13__ - [[Linkage mapping and LOD scores]]
 * __Lecture 14__ - [[Linkage disequilibrium and pop. structure]]
-* __Lecture 15__ - [[GWAS, relative risk, future of genetic medicine]]
+* __Lecture 15__ - [[Complex traits, GWAS, Human genetics and the future]]
