@@ -1,4 +1,4 @@
-[__Lecture 9__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/Lecture9_DevelopmentalGenetics1.pdf)
+__Lecture 9__
 
 ### Logical flow through Lecture 9
 
