@@ -1,4 +1,4 @@
-[__Lecture 2__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/Lecture2_Chromosometheory.pdf)
+__Lecture 2__
 
 #### Mitosis
 
