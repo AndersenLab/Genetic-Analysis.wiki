@@ -8,6 +8,5 @@ The cross above is an example of genetic complementation. Two white-eyed strains
 
 ### Further Resources
 
-* [Muller's Morphs](http://en.wikipedia.org/wiki/Muller%27s_morphs)
 * [Genetic Complementation](http://en.wikipedia.org/wiki/Complementation_%28genetics%29) - Complementation on Wikipedia
 * [Complementation - MIT Open Courseware](https://www.youtube.com/watch?v=uERjKWXO4NQ) - Video explaining complementation
