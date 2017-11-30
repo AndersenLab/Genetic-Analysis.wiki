@@ -1,4 +1,4 @@
-* [__Lecture 13__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/Lecture13_Pedigrees.pdf)
+* __Lecture 12__
 
 __How to think through modes of inheritance:__
 
