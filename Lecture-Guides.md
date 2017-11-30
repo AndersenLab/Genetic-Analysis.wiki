@@ -3,7 +3,7 @@ Lecture Guides offer a thorough review of the material presented in lectures.
 * __Lecture 1__ - [[Mendelian Inheritance, Basic probability]]
 * __Lecture 2__ - [[Chromosome theory, recombination, and mapping]]
 * __Lecture 3__ - [[Screens, selections, mutants, and dosage]]
-* __Lecture 4__ - [[Dosage and Complementation]]
+* __Lecture 4__ - [[Complementation]]
 * __Lecture 5__ - [[Enhancement and suppression]]
 * __Lecture 6__ - [[Genetic interactions: epistasis]]
 * __Lecture 7__ - [[Principles and methods of genetic analysis I]]
