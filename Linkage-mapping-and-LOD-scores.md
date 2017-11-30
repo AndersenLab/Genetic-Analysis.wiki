@@ -1,4 +1,4 @@
-[__Lecture 14__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/Lecture14_LinkageMapping.pdf)
+__Lecture 13__
 
 __Phase:__
 
