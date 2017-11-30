@@ -1,4 +1,4 @@
-[__Lecture 5__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/Lecture5_EnhSup.pdf)
+__Lecture 5__
 
 #### Incomplete Penetrance vs. Expressivity
 
