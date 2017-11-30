@@ -1,10 +1,4 @@
-[__Lecture 4__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/Lecture4_Complementation.pdf)
-
-#### Muller's Morphs
-
-This handy diagram may help when assigning Muller's morphs.
-
-![Mullers Morphs](https://github.com/AndersenLab/Genetic-Analysis/blob/master/img/mullers.png)
+__Lecture 4__
 
 #### Complementation Example
 
