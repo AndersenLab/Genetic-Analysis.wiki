@@ -1,4 +1,4 @@
-[__Lecture 11__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/lecture11_behavioralgen.pdf)
+__Lecture 10__
 
 Behavioral genetics is the study of how genes determine traits such as circadian rhythms, light attraction, and even personality.
 
