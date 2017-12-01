@@ -43,7 +43,7 @@ Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
 * [ ] `Fri. January 26` - __PROBLEM SET #3 DUE__
 * [ ] `Tue. January 30` - __MIDTERM #1__
 * [ ] `Thu. February 1` - __NO CLASS__
-* [ ] `Fri. February 2` - __NO CLASS__
+* [ ] `Fri. February 2` - __NO PROBLEM SET DUE__
 * [ ] `Tue. February 6` - [[Principles and methods of genetic analysis I]]
     * __Lecture 7__
     * __Problem Set #4__
@@ -61,7 +61,7 @@ Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
 * [ ] `Tue. February 20` - [[Variation and allele frequency spectrum]]
     * __Lecture 11__
 * [ ] `Thu. February 22` - __MIDTERM #2__
-* [ ] `Fri. February 23` - __NO CLASS__
+* [ ] `Fri. February 23` - __NO PROBLEM SET DUE__
 * [ ] `Tue. February 27` - [[Pedigrees and phase]]
     * __Lecture 12__
     * __Problem Set #6__
