@@ -2,6 +2,8 @@
  
 #### [Syllabus](https://github.com/AndersenLab/Genetic-Analysis/blob/master/2018Syllabus.pdf)
 
+#### [Pre-course Survey](https://goo.gl/forms/4UFoHPQUVqZKr7RR2)
+
 #### Problem Sets
 
 Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
