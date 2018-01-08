@@ -1,16 +1,16 @@
 # Bio393: Genetic Analysis
  
-#### [Syllabus](https://github.com/AndersenLab/Genetic-Analysis/blob/master/2018Syllabus.pdf)
+#### [Syllabus](https://github.com/AndersenLab/Genetic-Analysis/blob/master/BIO393_Syllabus.pdf)
 
 #### [Pre-course Survey](https://goo.gl/forms/4UFoHPQUVqZKr7RR2)
 
-#### Problem Sets
+#### [Problem Sets](https://github.com/AndersenLab/Genetic-Analysis/tree/master/problem_sets)
 
 Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
 
 * [ ] `Tue. January 9`- [[Mendelian Inheritance, Basic probability]]
     * __Lecture 1__
-    * __Problem Set #1__
+    * [__Problem Set #1__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/problem_sets/PS1.pdf)
     * _Reading:_
         * Ch. 1 (1-27) - Review
         * Ch. 2 (34-39) - Mendel's Experiments
