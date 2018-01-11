@@ -15,8 +15,8 @@ Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
         * Ch. 1 (1-27) - Review
         * Ch. 2 (34-39) - Mendel's Experiments
         * Ch. 3 (87-108) - Independent Assortment
-* [ ] `Thu. January 11` - [[Chromosome theory, recombination, and mapping]]    
-    * __Lecture 2__
+* [X] `Thu. January 11` - [[Chromosome theory, recombination, and mapping]]    
+    * [__Lecture 2__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/Lecture2_Chromosometheory%2Crecombination%2Candmapping%20.pdf)
     * _Reading:_
         * Ch. 2 (39-70) - Chromosomal basis of inheritance; Mitosis; Meiosis
         * Ch. 3 (101-108) - Independent assortment; Recombination
