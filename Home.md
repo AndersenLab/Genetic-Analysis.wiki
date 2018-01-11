@@ -83,9 +83,9 @@ Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
     * _Reading:_
         * Ch. 19 (715-755)
 * [ ] `Fri. March 9` - __PROBLEM SET #7 DUE__
-* [ ] `Tue. March 13` - __NO CLASS; READING WEEK__
-* [ ] `Thu. March 15` - __NO CLASS; READING WEEK; Genetics Escape Room (optional)__
-* [ ] `TBD` - __FINAL EXAMINATION__
+* [ ] `Tue. March 13` - __NO CLASS; READING WEEK; Genetics Escape Room (optional)__
+* [ ] `Thu. March 15` - __NO CLASS; READING WEEK__
+* [ ] `Fri. March 16` - __FINAL EXAMINATION__1-3 PM in Cook 3118__
 
 #### Resources
 
