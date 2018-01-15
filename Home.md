@@ -11,6 +11,7 @@ Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
 * [X] `Tue. January 9`- [[Mendelian Inheritance, Basic probability]]
     * [__Lecture 1__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/Lecture1_MendelianInheritance.pdf)
     * [__Problem Set #1__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/problem_sets/PS1.pdf)
+        * [KEY](https://github.com/AndersenLab/Genetic-Analysis/blob/master/problem_sets/PS1_key.pdf)
     * _Reading:_
         * Ch. 1 (1-27) - Review
         * Ch. 2 (34-39) - Mendel's Experiments
@@ -43,6 +44,7 @@ Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
     * _Reading:_
       * Ch. 6 (231-238) - Genetic interactions
 * [ ] `Fri. January 26` - __PROBLEM SET #3 DUE__
+    * __Problem solving session in Pancoe 3103!__
 * [ ] `Tue. January 30` - __MIDTERM #1__
 * [ ] `Thu. February 1` - __NO CLASS__
 * [ ] `Fri. February 2` - __NO PROBLEM SET DUE__
