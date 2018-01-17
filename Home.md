@@ -23,8 +23,8 @@ Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
         * Ch. 3 (101-108) - Independent assortment; Recombination
         * Ch. 4 (135-143; 148-150) - Mapping by recombination
         * Ch. 17 (618-651) - Chromosome abnormalities
-* [ ] `Fri. January 12` - __PROBLEM SET #1 DUE__
-* [ ] `Tue. January 16` - [[Screens, selections, mutants, and dosage]]
+* [X] `Fri. January 12` - __PROBLEM SET #1 DUE__
+* [X] `Tue. January 16` - [[Screens, selections, mutants, and dosage]]
     * __Lecture 3__
     * __Problem Set #2__
     * _Reading:_
