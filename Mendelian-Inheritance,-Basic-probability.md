@@ -1,4 +1,4 @@
-__Lecture 1 slides__
+[__Lecture 1 slides__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/Lecture1_MendelianInheritance.pdf)
 
 ![Gregor Mendel](/AndersenLab/Genetic-Analysis/blob/master/img/Gregor_Mendel.png)
 
