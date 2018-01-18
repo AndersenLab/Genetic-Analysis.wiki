@@ -2,7 +2,7 @@
 
 #### Mitosis
 
-![Mitosis](http://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Animal_cell_cycle.svg/1000px-Animal_cell_cycle.svg.png)
+![Mitosis](https://media1.britannica.com/eb-media/87/78587-004-0A22AB7F.jpg)
 
 #### Meiosis
 
