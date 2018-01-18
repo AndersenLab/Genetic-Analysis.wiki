@@ -1,4 +1,4 @@
-__Lecture 3__
+[__Lecture 3__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/Lecture3_ScreensSelctionsMutantsDosag.pdf)
 
 #### Isolating Mutants: Selections vs. Screens
 
