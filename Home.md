@@ -24,7 +24,7 @@ Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
         * Ch. 4 (135-143; 148-150) - Mapping by recombination
         * Ch. 17 (618-651) - Chromosome abnormalities
 * [X] `Fri. January 12` - __PROBLEM SET #1 DUE__
-* [X] `Tue. January 16` - [[Screens, selections, mutants, and dosage]]
+* [X] `Tue. January 16` - [[Screens, selections, and mutants]]
     * [__Lecture 3__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/Lecture3_ScreensSelctionsMutantsDosag.pdf)
     * [__Problem Set #2__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/problem_sets/PS2.pdf)
     * _Reading:_
