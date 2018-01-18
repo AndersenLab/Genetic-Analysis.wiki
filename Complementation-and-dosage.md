@@ -1,4 +1,4 @@
-__Lecture 4__
+[__Lecture 4__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/Lecture4_Complementation.pdf)
 
 #### Muller's Morphs
 
