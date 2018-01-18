@@ -1,4 +1,4 @@
-__Lecture 2__
+[__Lecture 2__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/Lecture2_Chromosometheory%2Crecombination%2Candmapping%20.pdf)
 
 #### Mitosis
 
