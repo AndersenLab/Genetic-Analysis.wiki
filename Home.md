@@ -29,7 +29,7 @@ Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
     * [__Problem Set #2__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/problem_sets/PS2.pdf)
     * _Reading:_
         * Ch. 16 (583-586; 586-595) - Mutation types, Causes
-* [ ] `Thu. January 18` - [[Complementation]]
+* [ ] `Thu. January 18` - [[Complementation and dosage]]
     * __Lecture 4__
     * _Reading:_
         * Ch. 6 (227-238) - Complementation
