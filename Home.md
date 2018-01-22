@@ -27,16 +27,17 @@ Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
 * [X] `Tue. January 16` - [[Screens, selections, and mutants]]
     * [__Lecture 3__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/Lecture3_ScreensSelctionsMutantsDosag.pdf)
     * [__Problem Set #2__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/problem_sets/PS2.pdf)
+        * [__KEY__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/problem_sets/PS2_key.pdf)
     * _Reading:_
         * Ch. 16 (583-586; 586-595) - Mutation types, Causes
 * [X] `Thu. January 18` - [[Complementation and dosage]]
     * [__Lecture 4__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/Lecture4_Complementation.pdf)
     * _Reading:_
         * Ch. 6 (227-238) - Complementation
-* [ ] `Fri. January 19` - __PROBLEM SET #2 DUE__
+* [X] `Fri. January 19` - __PROBLEM SET #2 DUE__
 * [ ] `Tue. January 23` - [[Enhancement and suppression]]
     * __Lecture 5__
-    * __Problem Set #3__
+    * [__Problem Set #3__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/problem_sets/PS3.pdf)
     * _Reading:_
         * Ch. 6 (231-238) - Suppressors
 * [ ] `Thu. January 25` - [[Genetic interactions: epistasis]]
