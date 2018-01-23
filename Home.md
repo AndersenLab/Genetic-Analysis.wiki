@@ -35,8 +35,8 @@ Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
     * _Reading:_
         * Ch. 6 (227-238) - Complementation
 * [X] `Fri. January 19` - __PROBLEM SET #2 DUE__
-* [ ] `Tue. January 23` - [[Enhancement and suppression]]
-    * __Lecture 5__
+* [X] `Tue. January 23` - [[Enhancement and suppression]]
+    * [__Lecture 5__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/Lecture5_EnhSup.pdf)
     * [__Problem Set #3__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/problem_sets/PS3.pdf)
     * _Reading:_
         * Ch. 6 (231-238) - Suppressors
