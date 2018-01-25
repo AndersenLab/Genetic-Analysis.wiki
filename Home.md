@@ -40,8 +40,8 @@ Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
     * [__Problem Set #3__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/problem_sets/PS3.pdf)
     * _Reading:_
         * Ch. 6 (231-238) - Suppressors
-* [ ] `Thu. January 25` - [[Genetic interactions: epistasis]]
-    * __Lecture 6__
+* [X] `Thu. January 25` - [[Genetic interactions: epistasis]]
+    * [__Lecture 6__](Genetic-Analysis/lectures/Lecture6_GeneticInteractions_Epistasis.pdf)
     * _Reading:_
       * Ch. 6 (231-238) - Genetic interactions
 * [ ] `Fri. January 26` - __PROBLEM SET #3 DUE__
