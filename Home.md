@@ -38,13 +38,14 @@ Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
 * [X] `Tue. January 23` - [[Enhancement and suppression]]
     * [__Lecture 5__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/Lecture5_EnhSup.pdf)
     * [__Problem Set #3__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/problem_sets/PS3.pdf)
+        * [__KEY__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/problem_sets/PS3_key.pdf)
     * _Reading:_
         * Ch. 6 (231-238) - Suppressors
 * [X] `Thu. January 25` - [[Genetic interactions: epistasis]]
     * [__Lecture 6__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/Lecture6_GeneticInteractions_Epistasis.pdf)
     * _Reading:_
       * Ch. 6 (231-238) - Genetic interactions
-* [ ] `Fri. January 26` - __PROBLEM SET #3 DUE__
+* [X] `Fri. January 26` - __PROBLEM SET #3 DUE__
     * __Problem solving session in Pancoe 3103!__
 * [ ] `Tue. January 30` - __MIDTERM #1__
 * [ ] `Thu. February 1` - __NO CLASS__
