@@ -2,7 +2,7 @@
  
 #### [Syllabus](https://github.com/AndersenLab/Genetic-Analysis/blob/master/BIO393_Syllabus.pdf)
 
-#### [Pre-course Survey](https://goo.gl/forms/4UFoHPQUVqZKr7RR2)
+#### [Post-midterm Survey](https://goo.gl/forms/bPaF6yREuuCDOPsu2)
 
 #### [Problem Sets](https://github.com/AndersenLab/Genetic-Analysis/tree/master/problem_sets)
 
@@ -47,7 +47,7 @@ Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
       * Ch. 6 (231-238) - Genetic interactions
 * [X] `Fri. January 26` - __PROBLEM SET #3 DUE__
     * __Problem solving session in Pancoe 3103!__
-* [ ] `Tue. January 30` - __MIDTERM #1__
+* [X] `Tue. January 30` - __MIDTERM #1__
 * [ ] `Thu. February 1` - __NO CLASS__
 * [ ] `Fri. February 2` - __NO PROBLEM SET DUE__
 * [ ] `Tue. February 6` - [[Principles and methods of genetic analysis I]]
