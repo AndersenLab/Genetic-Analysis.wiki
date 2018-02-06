@@ -48,8 +48,8 @@ Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
 * [X] `Fri. January 26` - __PROBLEM SET #3 DUE__
     * __Problem solving session in Pancoe 3103!__
 * [X] `Tue. January 30` - __MIDTERM #1__
-* [ ] `Thu. February 1` - __NO CLASS__
-* [ ] `Fri. February 2` - __NO PROBLEM SET DUE__
+* [X] `Thu. February 1` - __NO CLASS__
+* [X] `Fri. February 2` - __NO PROBLEM SET DUE__
 * [ ] `Tue. February 6` - [[Principles and methods of genetic analysis I]]
     * __Lecture 7__
     * __Problem Set #4__
