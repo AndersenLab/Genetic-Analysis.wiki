@@ -52,7 +52,7 @@ Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
 * [X] `Fri. February 2` - __NO PROBLEM SET DUE__
 * [ ] `Tue. February 6` - [[Principles and methods of genetic analysis I]]
     * __Lecture 7__
-    * __Problem Set #4__
+    * [__Problem Set #4__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/problem_sets/PS4.pdf)
 * [ ] `Thu. February 8` - [[Principles and methods of genetic analysis II]]
     * __Lecture 8__
 * [ ] `Fri. February 9` - __PROBLEM SET #4 DUE__
