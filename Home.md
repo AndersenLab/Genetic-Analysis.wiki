@@ -6,6 +6,8 @@
 
 #### [Problem Sets](https://github.com/AndersenLab/Genetic-Analysis/tree/master/problem_sets)
 
+#### [Midterm 1 Key](https://github.com/AndersenLab/Genetic-Analysis/blob/master/midterms/Midterm1_Key.pdf)
+
 Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
 
 * [X] `Tue. January 9`- [[Mendelian Inheritance, Basic probability]]
