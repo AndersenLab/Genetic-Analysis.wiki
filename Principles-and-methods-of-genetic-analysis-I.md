@@ -1,4 +1,4 @@
-__Lecture 7__
+[__Lecture 7__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/Lecture7_GeneticAnalysis.pdf)
 
 # Steps of genetic analysis
 
