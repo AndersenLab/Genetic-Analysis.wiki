@@ -52,8 +52,8 @@ Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
 * [X] `Tue. January 30` - __MIDTERM #1__
 * [X] `Thu. February 1` - __NO CLASS__
 * [X] `Fri. February 2` - __NO PROBLEM SET DUE__
-* [ ] `Tue. February 6` - [[Principles and methods of genetic analysis I]]
-    * __Lecture 7__
+* [X] `Tue. February 6` - [[Principles and methods of genetic analysis I]]
+    * [__Lecture 7__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/Lecture7_GeneticAnalysis.pdf)
     * [__Problem Set #4__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/problem_sets/PS4.pdf)
 * [ ] `Thu. February 8` - [[Principles and methods of genetic analysis II]]
     * __Lecture 8__
