@@ -59,8 +59,8 @@ Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
 * [X] `Thu. February 8` - [[Principles and methods of genetic analysis II]]
     * [__Lecture 8__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/Lecture8_GeneticAnalysis.pdf)
 * [X] `Fri. February 9` - __PROBLEM SET #4 DUE__
-* [ ] `Tue. February 13` - [[Developmental genetics]]
-    * __Lecture 9__
+* [X] `Tue. February 13` - [[Developmental genetics]]
+    * [__Lecture 9__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/Lecture9_DevelopmentalGenetics.pdf)
     * [__Problem Set #5__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/problem_sets/PS5.pdf)
     * _Reading:_
         * Ch. 13 (471-502) Developmental genetics
