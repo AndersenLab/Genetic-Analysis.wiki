@@ -67,7 +67,7 @@ Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
         * Ch. 13 (471-502) Developmental genetics
 * [X] `Thu. February 15` - [[Behavioral genetics]]
     * [__Lecture 10__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/lecture10_BehavioralGenetics.pdf)
-* [ ] `Fri. February 16` - __PROBLEM SET #5 DUE__
+* [X] `Fri. February 16` - __PROBLEM SET #5 DUE__
 * [ ] `Tue. February 20` - [[Variation and allele frequency spectrum]]
     * __Lecture 11__
 * [ ] `Thu. February 22` - __MIDTERM #2__
