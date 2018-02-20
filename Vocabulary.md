@@ -134,6 +134,7 @@ __Pro Tip:__ Use `Ctrl + F` (windows) or `Cmd + F` (mac) to quickly find a term.
 * __Test Cross__ - Cross of an individual with an individual that is homozygous for alleles that confer the recessive phenotype.
 * __Trans__ - When two genes or mutations are in **trans** they are located on homologous chromosomes.
 * __True-breeding strain__ - line of individuals that when crossed with itself will always produce offspring with the same phenotype. 
+* __Twin spots__ - two neighboring groups of cells in drosophila that are a result of mitotic recombination that segregates a heterozygous cell into two reciprocal homozygous cells expressing different markers
 
 ### U 
 ### V 
