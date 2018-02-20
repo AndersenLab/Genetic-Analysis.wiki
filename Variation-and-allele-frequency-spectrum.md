@@ -1,4 +1,4 @@
-__Lecture 11__
+[__Lecture 11__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/Lecture11_IntroHumanGen.pdf)
 
 The draft of the human genome was announced in 2000. Genetic samples from nine diverse humans were used to compile the "human genome".
 
