@@ -2,11 +2,13 @@
  
 #### [Syllabus](https://github.com/AndersenLab/Genetic-Analysis/blob/master/BIO393_Syllabus.pdf)
 
-#### [Post-midterm Survey](https://goo.gl/forms/bPaF6yREuuCDOPsu2)
+#### [Post-midterm #2 Survey](https://goo.gl/forms/pQxzWMisnvbUdXvq2)
 
 #### [Problem Sets](https://github.com/AndersenLab/Genetic-Analysis/tree/master/problem_sets)
 
 #### [Midterm 1 Key](https://github.com/AndersenLab/Genetic-Analysis/blob/master/midterms/Midterm1_Key.pdf)
+
+#### [Post-midterm Survey](https://goo.gl/forms/bPaF6yREuuCDOPsu2)
 
 Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
 
