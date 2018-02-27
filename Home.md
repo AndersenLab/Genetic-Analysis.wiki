@@ -75,7 +75,7 @@ Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
 * [X] `Thu. February 22` - __MIDTERM #2__
 * [X] `Fri. February 23` - __NO PROBLEM SET DUE__
 * [ ] `Tue. February 27` - [[Pedigrees and phase]]
-    * __Lecture 12__
+    * [__Lecture 12__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/Lecture12_Pedigrees%2CInh%2CPhase%2CTwins%20post.pdf)
     * [__Problem Set #6__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/problem_sets/PS6.pdf)
     * _Reading:_
         * Ch. 2 (58-70) - Human Pedigree Analysis
