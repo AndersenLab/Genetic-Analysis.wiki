@@ -72,11 +72,11 @@ Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
 * [X] `Fri. February 16` - __PROBLEM SET #5 DUE__
 * [X] `Tue. February 20` - [[Variation and allele frequency spectrum]]
     * [__Lecture 11__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/Lecture11_IntroHumanGen.pdf)
-* [ ] `Thu. February 22` - __MIDTERM #2__
-* [ ] `Fri. February 23` - __NO PROBLEM SET DUE__
+* [X] `Thu. February 22` - __MIDTERM #2__
+* [X] `Fri. February 23` - __NO PROBLEM SET DUE__
 * [ ] `Tue. February 27` - [[Pedigrees and phase]]
     * __Lecture 12__
-    * __Problem Set #6__
+    * [__Problem Set #6__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/problem_sets/PS6.pdf)
     * _Reading:_
         * Ch. 2 (58-70) - Human Pedigree Analysis
 * [ ] `Thu. March 1` - [[Linkage mapping and LOD scores]]
