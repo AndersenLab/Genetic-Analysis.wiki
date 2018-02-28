@@ -8,6 +8,8 @@
 
 #### [Midterm 1 Key](https://github.com/AndersenLab/Genetic-Analysis/blob/master/midterms/Midterm1_Key.pdf)
 
+#### [Midterm 2 Key](https://github.com/AndersenLab/Genetic-Analysis/blob/master/midterms/Midterm2_Key.pdf)
+
 #### [Post-midterm Survey](https://goo.gl/forms/bPaF6yREuuCDOPsu2)
 
 Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
@@ -74,13 +76,13 @@ Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
     * [__Lecture 11__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/Lecture11_IntroHumanGen.pdf)
 * [X] `Thu. February 22` - __MIDTERM #2__
 * [X] `Fri. February 23` - __NO PROBLEM SET DUE__
-* [ ] `Tue. February 27` - [[Pedigrees and phase]]
+* [X] `Tue. February 27` - [[Pedigrees and phase]]
     * [__Lecture 12__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/Lecture12_Pedigrees%2CInh%2CPhase%2CTwins%20post.pdf)
     * [__Problem Set #6__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/problem_sets/PS6.pdf)
     * _Reading:_
         * Ch. 2 (58-70) - Human Pedigree Analysis
 * [ ] `Thu. March 1` - [[Linkage mapping and LOD scores]]
-    * __Lecture 13__
+    * [__Lecture 13__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/Lecture13_LinkageMapping%2CLODscores.pdf)
 * [ ] `Fri. March 2` - __PROBLEM SET #6 DUE__
 * [ ] `Tue. March 6` - [[Linkage disequilibrium and pop. structure]]
     * __Lecture 14__
