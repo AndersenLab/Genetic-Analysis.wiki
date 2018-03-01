@@ -81,7 +81,7 @@ Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
     * [__Problem Set #6__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/problem_sets/PS6.pdf)
     * _Reading:_
         * Ch. 2 (58-70) - Human Pedigree Analysis
-* [ ] `Thu. March 1` - [[Linkage mapping and LOD scores]]
+* [X] `Thu. March 1` - [[Linkage mapping and LOD scores]]
     * [__Lecture 13__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/Lecture13_LinkageMapping%2CLODscores.pdf)
 * [ ] `Fri. March 2` - __PROBLEM SET #6 DUE__
 * [ ] `Tue. March 6` - [[Linkage disequilibrium and pop. structure]]
