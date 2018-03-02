@@ -79,6 +79,7 @@ Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
 * [X] `Tue. February 27` - [[Pedigrees and phase]]
     * [__Lecture 12__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/Lecture12_Pedigrees%2CInh%2CPhase%2CTwins%20post.pdf)
     * [__Problem Set #6__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/problem_sets/PS6.pdf)
+    * [__Extra Problems__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/problem_sets/ExtraQuestionsPS6.pdf)
     * _Reading:_
         * Ch. 2 (58-70) - Human Pedigree Analysis
 * [X] `Thu. March 1` - [[Linkage mapping and LOD scores]]
