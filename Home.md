@@ -79,15 +79,17 @@ Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
 * [X] `Tue. February 27` - [[Pedigrees and phase]]
     * [__Lecture 12__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/Lecture12_Pedigrees%2CInh%2CPhase%2CTwins%20post.pdf)
     * [__Problem Set #6__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/problem_sets/PS6.pdf)
+        * [__KEY__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/problem_sets/PS6_key.pdf)
     * [__Extra Problems__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/problem_sets/ExtraQuestionsPS6.pdf)
+        * [__KEY__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/problem_sets/ExtraQuestionsPS6_key.pdf)
     * _Reading:_
         * Ch. 2 (58-70) - Human Pedigree Analysis
 * [X] `Thu. March 1` - [[Linkage mapping and LOD scores]]
     * [__Lecture 13__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/Lecture13_LinkageMapping%2CLODscores.pdf)
-* [ ] `Fri. March 2` - __PROBLEM SET #6 DUE__
+* [X] `Fri. March 2` - __PROBLEM SET #6 DUE__
 * [ ] `Tue. March 6` - [[Linkage disequilibrium and pop. structure]]
     * __Lecture 14__
-    * __Problem Set #7__
+    * [__Problem Set #7__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/problem_sets/PS7.pdf)
     * _Reading:_
         * Ch. 18 (666-684) 
         * Ch. 18 (689-690) - Linkage Disequilibrium
