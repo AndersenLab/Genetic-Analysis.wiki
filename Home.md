@@ -87,7 +87,7 @@ Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
 * [X] `Thu. March 1` - [[Linkage mapping and LOD scores]]
     * [__Lecture 13__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/Lecture13_LinkageMapping%2CLODscores.pdf)
 * [X] `Fri. March 2` - __PROBLEM SET #6 DUE__
-* [ ] `Tue. March 6` - [[Linkage disequilibrium and pop. structure]]
+* [X] `Tue. March 6` - [[Linkage disequilibrium and pop. structure]]
     * [__Lecture 14__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/Lecture14_LD%2Chaplotypes%2Cstructure.pdf)
     * [__Problem Set #7__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/problem_sets/PS7.pdf)
     * _Reading:_
@@ -99,7 +99,7 @@ Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
         * Ch. 19 (715-755)
 * [ ] `Fri. March 9` - __PROBLEM SET #7 DUE__
 * [ ] `Tue. March 13` - __NO CLASS; READING WEEK; Genetics Escape Room (optional)__
-* [ ] `Thu. March 15` - __NO CLASS; READING WEEK__
+* [ ] `Thu. March 15` - __NO CLASS; READING WEEK; Office hours in M120 9:30-11 AM__
 * [ ] `Fri. March 16` - __FINAL EXAMINATION 1-3 PM in Cook 3118__
 
 #### Resources
