@@ -88,13 +88,13 @@ Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
     * [__Lecture 13__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/Lecture13_LinkageMapping%2CLODscores.pdf)
 * [X] `Fri. March 2` - __PROBLEM SET #6 DUE__
 * [ ] `Tue. March 6` - [[Linkage disequilibrium and pop. structure]]
-    * __Lecture 14__
+    * [__Lecture 14__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/Lecture14_LD%2Chaplotypes%2Cstructure.pdf)
     * [__Problem Set #7__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/problem_sets/PS7.pdf)
     * _Reading:_
         * Ch. 18 (666-684) 
         * Ch. 18 (689-690) - Linkage Disequilibrium
 * [ ] `Thu. March 8` - [[Complex traits, GWAS, Human genetics and the future]]
-    * __Lecture 15__
+    * [__Lecture 15__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/Lecture15_GWAS%2C%20GRR%2C%20future%20of%20genetic%20medicine.pdf)
     * _Reading:_
         * Ch. 19 (715-755)
 * [ ] `Fri. March 9` - __PROBLEM SET #7 DUE__
