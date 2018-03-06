@@ -100,7 +100,7 @@ Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
 * [ ] `Fri. March 9` - __PROBLEM SET #7 DUE__
 * [ ] `Tue. March 13` - __NO CLASS; READING WEEK; Genetics Escape Room (optional)__
 * [ ] `Thu. March 15` - __NO CLASS; READING WEEK; Office hours in M120 9:30-11 AM__
-* [ ] `Fri. March 16` - __FINAL EXAMINATION 1-3 PM in Cook 3118__
+* [ ] `Fri. March 16` - __FINAL EXAMINATION 12-3 PM in Cook 3118__
 
 #### Resources
 
