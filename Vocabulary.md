@@ -64,6 +64,7 @@ __Pro Tip:__ Use `Ctrl + F` (windows) or `Cmd + F` (mac) to quickly find a term.
 
 * __Haploid__ - An individual with one set of chromosomes.
 * __Haploinsufficient__ - Occurs in diploid organisms when a single functional copy of a gene does not produce enough of a gene product (typically a protein) to bring about a wild-type condition. 
+* __Haplotype__ - A grouping of tightly linked alleles that is often inherited through generations.
 * __Hemizygous gene__ -  Gene present in only one copy in diploid individual.
 * __Heterozygous__ - A diploid individual with two different alleles of a gene.
 * __Homozygous__ - A diploid individual with two of the same alleles of a gene.
