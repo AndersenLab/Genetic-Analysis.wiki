@@ -93,7 +93,7 @@ Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
     * _Reading:_
         * Ch. 18 (666-684) 
         * Ch. 18 (689-690) - Linkage Disequilibrium
-* [ ] `Thu. March 8` - [[Complex traits, GWAS, Human genetics and the future]]
+* [X] `Thu. March 8` - [[Complex traits, GWAS, Human genetics and the future]]
     * [__Lecture 15__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/Lecture15_GWAS%2C%20GRR%2C%20future%20of%20genetic%20medicine.pdf)
     * _Reading:_
         * Ch. 19 (715-755)
