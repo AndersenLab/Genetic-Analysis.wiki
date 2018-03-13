@@ -90,7 +90,7 @@ Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
 * [X] `Tue. March 6` - [[Linkage disequilibrium and pop. structure]]
     * [__Lecture 14__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/Lecture14_LD%2Chaplotypes%2Cstructure.pdf)
     * [__Problem Set #7__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/problem_sets/PS7.pdf)
-        * [___KEY__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/problem_sets/PS7%20key.pdf)
+        * [__KEY__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/problem_sets/PS7%20key.pdf)
     * _Reading:_
         * Ch. 18 (666-684) 
         * Ch. 18 (689-690) - Linkage Disequilibrium
