@@ -90,6 +90,7 @@ Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
 * [X] `Tue. March 6` - [[Linkage disequilibrium and pop. structure]]
     * [__Lecture 14__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/Lecture14_LD%2Chaplotypes%2Cstructure.pdf)
     * [__Problem Set #7__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/problem_sets/PS7.pdf)
+        * [___KEY__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/problem_sets/PS7%20key.pdf)
     * _Reading:_
         * Ch. 18 (666-684) 
         * Ch. 18 (689-690) - Linkage Disequilibrium
@@ -97,7 +98,7 @@ Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
     * [__Lecture 15__](https://github.com/AndersenLab/Genetic-Analysis/blob/master/lectures/Lecture15_GWAS%2C%20GRR%2C%20future%20of%20genetic%20medicine.pdf)
     * _Reading:_
         * Ch. 19 (715-755)
-* [ ] `Fri. March 9` - __PROBLEM SET #7 DUE__
+* [X] `Fri. March 9` - __PROBLEM SET #7 DUE__
 * [ ] `Tue. March 13` - __NO CLASS; READING WEEK; Genetics Escape Room (optional) in Tech M120, 9-11 AM__
 * [ ] `Thu. March 15` - __NO CLASS; READING WEEK; Office hours in Tech M120 9:30-11 AM__
 * [ ] `Fri. March 16` - __FINAL EXAMINATION 12-3 PM in Cook 3118__
