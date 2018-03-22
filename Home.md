@@ -12,6 +12,8 @@
 
 #### [Post-midterm Survey](https://goo.gl/forms/bPaF6yREuuCDOPsu2)
 
+#### [Final Key](https://github.com/AndersenLab/Genetic-Analysis/blob/master/midterms/Final_Key.pdf)
+
 Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
 
 * [X] `Tue. January 9`- [[Mendelian Inheritance, Basic probability]]
