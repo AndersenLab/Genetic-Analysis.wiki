@@ -101,9 +101,9 @@ Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
     * _Reading:_
         * Ch. 19 (715-755)
 * [X] `Fri. March 9` - __PROBLEM SET #7 DUE__
-* [ ] `Tue. March 13` - __NO CLASS; READING WEEK; Genetics Escape Room (optional) in Tech M120, 9-11 AM__
-* [ ] `Thu. March 15` - __NO CLASS; READING WEEK; Office hours in Tech M120 9:30-11 AM__
-* [ ] `Fri. March 16` - __FINAL EXAMINATION 12-3 PM in Cook 3118__
+* [X] `Tue. March 13` - __NO CLASS; READING WEEK; Genetics Escape Room (optional) in Tech M120, 9-11 AM__
+* [X] `Thu. March 15` - __NO CLASS; READING WEEK; Office hours in Tech M120 9:30-11 AM__
+* [X] `Fri. March 16` - __FINAL EXAMINATION 12-3 PM in Cook 3118__
 
 #### Resources
 
