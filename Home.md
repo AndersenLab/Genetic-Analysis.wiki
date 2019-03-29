@@ -12,61 +12,61 @@ Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
         * Ch. 1 (1-27) - Review
         * Ch. 2 (34-39) - Mendel's Experiments
         * Ch. 3 (87-108) - Independent Assortment
-* [X] `Wed. April 3` - [[Chromosome theory, recombination, and mapping I]]    
+* [X] `Wed. April 3` - __Chromosome theory, recombination, and mapping I__    
     * _Reading:_
         * Ch. 2 (39-70) - Chromosomal basis of inheritance; Mitosis; Meiosis
         * Ch. 3 (101-108) - Independent assortment; Recombination
         * Ch. 4 (135-143; 148-150) - Mapping by recombination
         * Ch. 17 (618-651) - Chromosome abnormalities
-* [X] `Fri. April 5` - [[Chromosome theory, recombination, and mapping II]] 
+* [X] `Fri. April 5` - __Chromosome theory, recombination, and mapping II__ 
     * _Reading:_
         * Ch. 2 (39-70) - Chromosomal basis of inheritance; Mitosis; Meiosis
         * Ch. 3 (101-108) - Independent assortment; Recombination
         * Ch. 4 (135-143; 148-150) - Mapping by recombination
         * Ch. 17 (618-651) - Chromosome abnormalities
-* [X] `Mon. April  8` - [[Screens, selections, and mutants]]
+* [X] `Mon. April  8` - __Screens, selections, and mutants__
     * _Reading:_
         * Ch. 16 (583-586; 586-595) - Mutation types, Causes
-* [X] `Wed. April 10` - [[Complementation and dosage]]
+* [X] `Wed. April 10` - __Complementation and dosage__
     * _Reading:_
         * Ch. 6 (227-238) - Complementation
-* [X] `Fri. April 12` - [[Enhancement and suppression I]]
+* [X] `Fri. April 12` - __Enhancement and suppression I__
         * Ch. 6 (231-238) - Suppressors
-* [X] `Mon. April 15` - [[Enhancement and suppression II]]
+* [X] `Mon. April 15` - __Enhancement and suppression II__
     * _Reading:_
         * Ch. 6 (231-238) - Suppressors
-* [X] `Wed. April 17` - [[Midterm #1 - 10 - 11 AM - covers the first third of the class]]
-* [X] `Fri. April 19` - [[Genetic interactions: epistasis I]]
+* [X] `Wed. April 17` - __Midterm #1 - 10 - 11 AM - covers the first third of the class__
+* [X] `Fri. April 19` - __Genetic interactions: epistasis I__
     * _Reading:_
       * Ch. 6 (231-238) - Genetic interactions
-* [X] `Mon. April 22` - [[Genetic interactions: epistasis II]]
+* [X] `Mon. April 22` - __Genetic interactions: epistasis II__
     * _Reading:_
       * Ch. 6 (231-238) - Genetic interactions
-* [X] `Wed. April 24` - [[Principles and methods of genetic analysis I]]
-* [X] `Fri. April 26` - [[Principles and methods of genetic analysis II]]
-* [X] `Mon. April 29` - [[Principles and methods of genetic analysis III]]
-* [X] `Wed. May 1` - [[Developmental genetics]]
+* [X] `Wed. April 24` - __Principles and methods of genetic analysis I__
+* [X] `Fri. April 26` - __Principles and methods of genetic analysis II__
+* [X] `Mon. April 29` - __Principles and methods of genetic analysis III__
+* [X] `Wed. May 1` - __Developmental genetics__
     * _Reading:_
         * Ch. 13 (471-502) Developmental genetics
-* [X] `Fri. May 3` - [[Behavioral genetics]]
-* [X] `Mon. May 6` - __MIDTERM #2__
-* [X] `Wed. May 8` - [[Variation and allele frequency spectrum I]]
-* [X] `Fri. May 10` - [[Variation and allele frequency spectrum II]]
-* [X] `Mon. May 13` - [[Pedigrees and phase I]]
+* [X] `Fri. May 3` - __Behavioral genetics__
+* [X] `Mon. May 6` - __MIDTERM #2 - 10 - 11 AM - covers the second third of the class__
+* [X] `Wed. May 8` - __Variation and allele frequency spectrum I__
+* [X] `Fri. May 10` - __Variation and allele frequency spectrum II__
+* [X] `Mon. May 13` - __Pedigrees and phase I__
     * _Reading:_
         * Ch. 2 (58-70) - Human Pedigree Analysis
-* [X] `Wed. May 15` - [[Pedigrees and phase II]]
+* [X] `Wed. May 15` - __Pedigrees and phase II__
     * _Reading:_
         * Ch. 2 (58-70) - Human Pedigree Analysis
-* [X] `Fri. May 17` - [[Linkage mapping and LOD scores]]
-* [X] `Mon. May 20` - [[Linkage disequilibrium and population structure]]
+* [X] `Fri. May 17` - __Linkage mapping and LOD scores__
+* [X] `Mon. May 20` - __Linkage disequilibrium and population structure__
     * _Reading:_
         * Ch. 18 (666-684) 
         * Ch. 18 (689-690) - Linkage Disequilibrium
-* [X] `Wed. May 22` - [[Complex traits, GWAS]]
-* [X] `Fri. May 24` - [[NO CLASS, Memorial Day break]]
-* [X] `Mon. May 27` - [[NO CLASS, Memorial Day]]
-* [X] `Wed. May 29` - [[Human genetics and the future]]
+* [X] `Wed. May 22` - __Complex traits, GWAS__
+* [X] `Fri. May 24` - __NO CLASS, Memorial Day break__
+* [X] `Mon. May 27` - __NO CLASS, Memorial Day__
+* [X] `Wed. May 29` - __Human genetics and the future__
     * _Reading:_
         * Ch. 19 (715-755)
 * [X] `Fri. May 31` - __Make-up, Genetics Escape Room Pre-test, Review__
