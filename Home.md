@@ -30,6 +30,7 @@ Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
     * _Reading:_
         * Ch. 6 (227-238) - Complementation
 * [X] `Fri. April 12` - __Enhancement and suppression I__
+    * _Reading:_
         * Ch. 6 (231-238) - Suppressors
 * [X] `Mon. April 15` - __Enhancement and suppression II__
     * _Reading:_
