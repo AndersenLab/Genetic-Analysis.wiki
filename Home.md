@@ -8,7 +8,7 @@
 
 Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
 
-* [X] `Mon. April 1`- [[Mendelian Inheritance, Basic probability]](https://github.com/AndersenLab/Genetic-Analysis/tree/master/lectures/Lecture1_MendelianInheritance.pdf)
+* [X] `Mon. April 1`- [__Mendelian Inheritance, Basic probability__](https://github.com/AndersenLab/Genetic-Analysis/tree/master/lectures/Lecture1_MendelianInheritance.pdf)
     * _Reading:_
         * Ch. 1 (1-27) - Review
         * Ch. 2 (34-39) - Mendel's Experiments
