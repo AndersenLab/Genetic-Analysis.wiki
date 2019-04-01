@@ -4,6 +4,8 @@
 
 #### [Problem Sets](https://github.com/AndersenLab/Genetic-Analysis/tree/master/problem_sets)
 
+#### [Pre-course survey](https://forms.gle/DTEtKJ7hCqt1AbrCA)
+
 Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
 
 * [X] `Mon. April 1`- [[Mendelian Inheritance, Basic probability]]
