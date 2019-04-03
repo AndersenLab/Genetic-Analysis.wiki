@@ -72,7 +72,7 @@ Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
     * _Reading:_
         * Ch. 19 (715-755)
 * [X] `Fri. May 31` - __Make-up, Genetics Escape Room Pre-test, Review__
-* [X] `Mon. June 3` - __NO CLASS; READING WEEK; Genetics Escape Room (optional) in Silverman 4510__
+* [X] `Mon. June 3` - __NO CLASS; READING WEEK; Genetics Escape Room (optional) in Silverman 2510 in two groups (10-11 AM and 11 AM - 12 PM__
 * [X] `Wed. June 5` - __NO CLASS; READING WEEK__
 * [X] `Fri. June 7` - __FINAL EXAMINATION 10 AM - 12 PM in Cook 3118__
 
