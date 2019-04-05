@@ -19,7 +19,7 @@ Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
         * Ch. 3 (101-108) - Independent assortment; Recombination
         * Ch. 4 (135-143; 148-150) - Mapping by recombination
         * Ch. 17 (618-651) - Chromosome abnormalities
-* [X] `Fri. April 5` - __Chromosome theory, recombination, and mapping II__ 
+* [X] `Fri. April 5` - [__Chromosome theory, recombination, and mapping II__](https://github.com/AndersenLab/Genetic-Analysis/tree/master/lectures/Lecture3_Recombination.pdf)  
     * _Reading:_
         * Ch. 2 (39-70) - Chromosomal basis of inheritance; Mitosis; Meiosis
         * Ch. 3 (101-108) - Independent assortment; Recombination
