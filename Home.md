@@ -28,7 +28,7 @@ Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
 * [X] `Mon. April  8` - [__Screens, selections, and mutants__](https://github.com/AndersenLab/Genetic-Analysis/tree/master/lectures/Lecture4_ScreensSelectionsMutantsDosage.pdf)  
     * _Reading:_
         * Ch. 16 (583-586; 586-595) - Mutation types, Causes
-* [X] `Wed. April 10` - __Complementation and dosage__
+* [X] `Wed. April 10` - [__Complementation and dosage__](https://github.com/AndersenLab/Genetic-Analysis/tree/master/lectures/Lecture5_Complementation.pdf)  
     * _Reading:_
         * Ch. 6 (227-238) - Complementation
 * [X] `Fri. April 12` - __Enhancement and suppression I__
