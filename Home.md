@@ -31,7 +31,7 @@ Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
 * [X] `Wed. April 10` - [__Complementation and dosage__](https://github.com/AndersenLab/Genetic-Analysis/tree/master/lectures/Lecture5_Complementation.pdf)  
     * _Reading:_
         * Ch. 6 (227-238) - Complementation
-* [X] `Fri. April 12` - __Enhancement and suppression I__
+* [X] `Fri. April 12` - [__Enhancement and suppression I__](https://github.com/AndersenLab/Genetic-Analysis/tree/master/lectures/Lecture6_EnhSup.pdf) 
     * _Reading:_
         * Ch. 6 (231-238) - Suppressors
 * [X] `Mon. April 15` - __Enhancement and suppression II__
