@@ -34,20 +34,18 @@ Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
 * [X] `Fri. April 12` - [__Enhancement and suppression I__](https://github.com/AndersenLab/Genetic-Analysis/tree/master/lectures/Lecture6_EnhSup.pdf) 
     * _Reading:_
         * Ch. 6 (231-238) - Suppressors
-* [X] `Mon. April 15` - __Enhancement and suppression II__
+* [X] `Mon. April 15` - [__Genetic interactions: epistasis I__](https://github.com/AndersenLab/Genetic-Analysis/tree/master/lectures/Lecture7_GeneticInteractions_Epistasis.pdf) 
     * _Reading:_
-        * Ch. 6 (231-238) - Suppressors
+      * Ch. 6 (231-238) - Genetic interactions
 * [X] `Wed. April 17` - __Midterm #1 - 10 - 11 AM - covers the first third of the class__
-* [X] `Fri. April 19` - __Genetic interactions: epistasis I__
+* [X] `Fri. April 19` - __Genetic interactions: epistasis II__
     * _Reading:_
       * Ch. 6 (231-238) - Genetic interactions
-* [X] `Mon. April 22` - __Genetic interactions: epistasis II__
-    * _Reading:_
-      * Ch. 6 (231-238) - Genetic interactions
-* [X] `Wed. April 24` - __Principles and methods of genetic analysis I__
-* [X] `Fri. April 26` - __Principles and methods of genetic analysis II__
-* [X] `Mon. April 29` - __Principles and methods of genetic analysis III__
-* [X] `Wed. May 1` - __Developmental genetics__
+* [X] `Mon. April 22` - __Principles and methods of genetic analysis I__
+* [X] `Wed. April 24` - __Principles and methods of genetic analysis II__
+* [X] `Fri. April 26` - __Principles and methods of genetic analysis III__
+* [X] `Mon. April 29` - __Developmental genetics I__
+* [X] `Wed. May 1` - __Developmental genetics II__
     * _Reading:_
         * Ch. 13 (471-502) Developmental genetics
 * [X] `Fri. May 3` - __Behavioral genetics__
