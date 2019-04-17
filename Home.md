@@ -4,6 +4,8 @@
 
 #### [Problem Sets](https://github.com/AndersenLab/Genetic-Analysis/tree/master/problem_sets)
 
+#### [Exams](https://github.com/AndersenLab/Genetic-Analysis/tree/master/exams)
+
 #### [Pre-course survey](https://forms.gle/DTEtKJ7hCqt1AbrCA)
 
 Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
