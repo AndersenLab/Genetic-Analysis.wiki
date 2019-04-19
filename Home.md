@@ -43,8 +43,6 @@ Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
       * Ch. 6 (231-238) - Genetic interactions
 * [X] `Wed. April 17` - __Midterm #1 - 10 - 11 AM - covers the first third of the class__
 * [X] `Fri. April 19` - [__Principles and methods of genetic analysis I__](https://github.com/AndersenLab/Genetic-Analysis/tree/master/lectures/Lecture8-10_GeneticAnalysis.pdf)
-    * _Reading:_
-      * Ch. 6 (231-238) - Genetic interactions
 * [X] `Mon. April 22` - [__Principles and methods of genetic analysis II__](https://github.com/AndersenLab/Genetic-Analysis/tree/master/lectures/Lecture8-10_GeneticAnalysis.pdf)
 * [X] `Wed. April 24` - [__Principles and methods of genetic analysis III__](https://github.com/AndersenLab/Genetic-Analysis/tree/master/lectures/Lecture8-10_GeneticAnalysis.pdf)
 * [X] `Fri. April 26` - __Developmental genetics I__
