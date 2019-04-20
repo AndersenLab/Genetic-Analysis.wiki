@@ -88,4 +88,6 @@ Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
 
 <img src="https://github.com/AndersenLab/Genetic-Analysis/tree/master/img/exam_results/Midterm1_ClassDist.png" style="width:500px; float:right; margin-right:50px"/>
 
+<img src="https://github.com/AndersenLab/Genetic-Analysis/tree/master/img/exam_results/Midterm1_perQuestion.png" style="width:500px; float:right; margin-right:50px"/>
+
 <img src="http://imgs.xkcd.com/comics/date.png" style="width:250px; float:right; margin-right:50px" />
