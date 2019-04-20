@@ -85,6 +85,7 @@ Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
 #### Exam results
 
 #### Midterm #1
+![Midterm #1 Class Distribution](/AndersenLab/Genetic-Analysis/blob/master/img/Midterm1_ClassDist.png)
 
 [[img src="https://github.com/AndersenLab/Genetic-Analysis/tree/master/img/exam_results/Midterm1_ClassDist.png" style="width:500px; float:right; margin-right:50px"/]]
 
