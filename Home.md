@@ -45,7 +45,7 @@ Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
 * [X] `Fri. April 19` - [__Principles and methods of genetic analysis I__](https://github.com/AndersenLab/Genetic-Analysis/tree/master/lectures/Lecture8-10_GeneticAnalysis.pdf)
 * [X] `Mon. April 22` - [__Principles and methods of genetic analysis II__](https://github.com/AndersenLab/Genetic-Analysis/tree/master/lectures/Lecture8-10_GeneticAnalysis.pdf)
 * [X] `Wed. April 24` - [__Principles and methods of genetic analysis III__](https://github.com/AndersenLab/Genetic-Analysis/tree/master/lectures/Lecture8-10_GeneticAnalysis.pdf)
-* [X] `Fri. April 26` - __Developmental genetics I__
+* [X] `Fri. April 26` - [__Developmental genetics I__](https://github.com/AndersenLab/Genetic-Analysis/tree/master/lectures/Lecture11_DevelopmentalGenetics.pdf)
     * _Reading:_
         * Ch. 13 (471-502) Developmental genetics
 * [X] `Mon. April 29` - __Developmental genetics II__
