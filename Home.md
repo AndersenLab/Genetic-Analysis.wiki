@@ -48,7 +48,7 @@ Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
 * [X] `Fri. April 26` - [__Developmental genetics I__](https://github.com/AndersenLab/Genetic-Analysis/tree/master/lectures/Lecture11_DevelopmentalGenetics.pdf)
     * _Reading:_
         * Ch. 13 (471-502) Developmental genetics
-* [X] `Mon. April 29` - __Developmental genetics II__
+* [X] `Mon. April 29` - [__Developmental genetics II__](https://github.com/AndersenLab/Genetic-Analysis/tree/master/lectures/Lecture12_DevelopmentalGenetics.pdf)
     * _Reading:_
         * Ch. 13 (471-502) Developmental genetics
 * [X] `Wed. May 1` - __Behavioral genetics__
