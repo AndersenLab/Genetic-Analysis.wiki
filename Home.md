@@ -52,9 +52,9 @@ Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
     * _Reading:_
         * Ch. 13 (471-502) Developmental genetics
 * [X] `Wed. May 1` - __Behavioral genetics__
-* [X] `Fri. May 3` - __Variation and allele frequency spectrum I__
+* [X] `Fri. May 3` - __Behavioral genetics or review/practice problem__
 * [X] `Mon. May 6` - __MIDTERM #2 - 10 - 11 AM - covers the second third of the class__
-* [X] `Wed. May 8` - 
+* [X] `Wed. May 8` - __Variation and allele frequency spectrum I__
 * [X] `Fri. May 10` - __Variation and allele frequency spectrum II__
 * [X] `Mon. May 13` - __Pedigrees and phase I__
     * _Reading:_
