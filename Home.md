@@ -51,7 +51,7 @@ Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
 * [X] `Mon. April 29` - [__Developmental genetics II__](https://github.com/AndersenLab/Genetic-Analysis/tree/master/lectures/Lecture12_DevelopmentalGenetics.pdf)
     * _Reading:_
         * Ch. 13 (471-502) Developmental genetics
-* [X] `Wed. May 1` - __Behavioral genetics__
+* [X] `Wed. May 1` - [__Behavioral genetics__](https://github.com/AndersenLab/Genetic-Analysis/tree/master/lectures/Lecture13_BehavioralGenetics.pdf)
 * [X] `Fri. May 3` - __Behavioral genetics or review/practice problem__
 * [X] `Mon. May 6` - __MIDTERM #2 - 10 - 11 AM - covers the second third of the class__
 * [X] `Wed. May 8` - __Variation and allele frequency spectrum I__
