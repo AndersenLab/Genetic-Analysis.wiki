@@ -10,6 +10,8 @@
 
 #### [Post-midterm #1 survey](https://forms.gle/ze1dHh2bahWinTHQ7)
 
+#### [Post-midterm #2 survey](https://docs.google.com/forms/d/e/1FAIpQLSeapSrLysrktVmqtp5ze92y_RBVgyMRKOQ7Peo_PBVUjmRWTQ/viewform?usp=sf_link)
+
 Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
 
 * [X] `Mon. April 1`- [__Mendelian Inheritance, Basic probability__](https://github.com/AndersenLab/Genetic-Analysis/tree/master/lectures/Lecture1_MendelianInheritance.pdf)
