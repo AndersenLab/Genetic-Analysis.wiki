@@ -86,11 +86,11 @@ Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
 
 #### Exam results
 
-#### Midterm #1
+#### Midterm #1 - Mean 75% (48/64) Std. dev. 18% (12/64)
 ![Midterm #1 Class Distribution](/AndersenLab/Genetic-Analysis/blob/master/img/exam_results/Midterm1_ClassDist.png)
 ![Midterm #1 Class Distribution](/AndersenLab/Genetic-Analysis/blob/master/img/exam_results/Midterm1_perQuestion.png)
 
-#### Midterm #2
+#### Midterm #2 - Mean 75% (48/64) Std. dev. 17% (11/64)
 ![Midterm #2 Class Distribution](/AndersenLab/Genetic-Analysis/blob/master/img/exam_results/Midterm2_ClassDist.png)
 ![Midterm #2 Class Distribution](/AndersenLab/Genetic-Analysis/blob/master/img/exam_results/Midterm2_perQuestion.png)
 
