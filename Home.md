@@ -90,4 +90,8 @@ Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
 ![Midterm #1 Class Distribution](/AndersenLab/Genetic-Analysis/blob/master/img/exam_results/Midterm1_ClassDist.png)
 ![Midterm #1 Class Distribution](/AndersenLab/Genetic-Analysis/blob/master/img/exam_results/Midterm1_perQuestion.png)
 
+#### Midterm #2
+![Midterm #2 Class Distribution](/AndersenLab/Genetic-Analysis/blob/master/img/exam_results/Midterm2_ClassDist.png)
+![Midterm #2 Class Distribution](/AndersenLab/Genetic-Analysis/blob/master/img/exam_results/Midterm2_perQuestion.png)
+
 <img src="http://imgs.xkcd.com/comics/date.png" style="width:250px; float:right; margin-right:50px" />
