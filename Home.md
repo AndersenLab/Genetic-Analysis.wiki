@@ -58,13 +58,11 @@ Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
 * [X] `Mon. May 6` - __MIDTERM #2 - 10 - 11 AM - covers the second third of the class__
 * [X] `Wed. May 8` - [__Variation and allele frequency spectrum I__](https://github.com/AndersenLab/Genetic-Analysis/tree/master/lectures/Lecture14_introhumangen_post.pdf)
 * [X] `Fri. May 10` - [__Variation and allele frequency spectrum II__](https://github.com/AndersenLab/Genetic-Analysis/tree/master/lectures/Lecture15_introhumangen_post.pdf)
-* [X] `Mon. May 13` - [__Pedigrees and phase I__](https://github.com/AndersenLab/Genetic-Analysis/tree/master/lectures/Lecture16_Pedigrees,Inh,Phase,Twins.pdf)
+* [X] `Mon. May 13` - [__Pedigrees and phase__](https://github.com/AndersenLab/Genetic-Analysis/tree/master/lectures/Lecture16_Pedigrees,Inh,Phase,Twins.pdf)
     * _Reading:_
         * Ch. 2 (58-70) - Human Pedigree Analysis
-* [X] `Wed. May 15` - __Pedigrees and phase II__
-    * _Reading:_
-        * Ch. 2 (58-70) - Human Pedigree Analysis
-* [X] `Fri. May 17` - __Linkage mapping and LOD scores__
+* [X] `Wed. May 15` - [__Linkage mapping and LOD scores I__](https://github.com/AndersenLab/Genetic-Analysis/tree/master/lectures/Lecture17_LinkageMapping,LODscores.pdf)
+* [X] `Fri. May 17` - __Linkage mapping and LOD scores II__
 * [X] `Mon. May 20` - __Linkage disequilibrium and population structure__
     * _Reading:_
         * Ch. 18 (666-684) 
