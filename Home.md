@@ -63,11 +63,11 @@ Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
         * Ch. 2 (58-70) - Human Pedigree Analysis
 * [X] `Wed. May 15` - [__Linkage mapping and LOD scores I__](https://github.com/AndersenLab/Genetic-Analysis/tree/master/lectures/Lecture17_LinkageMapping,LODscores.pdf)
 * [X] `Fri. May 17` - [__Linkage mapping and LOD scores II__](https://github.com/AndersenLab/Genetic-Analysis/tree/master/lectures/Lecture18_LinkageMapping,LODscoresII.pdf)
-* [X] `Mon. May 20` - __Linkage disequilibrium and population structure__
+* [X] `Mon. May 20` - [__Linkage disequilibrium and population structureI__](https://github.com/AndersenLab/Genetic-Analysis/tree/master/lectures/Lecture19_LD,haplotypes,structureI.pdf)
     * _Reading:_
         * Ch. 18 (666-684) 
         * Ch. 18 (689-690) - Linkage Disequilibrium
-* [X] `Wed. May 22` - __Complex traits, GWAS__
+* [X] `Wed. May 22` - [__Linkage disequilibrium and population structureII__](https://github.com/AndersenLab/Genetic-Analysis/tree/master/lectures/Lecture20_LD,haplotypes,structureII.pdf)
 * [X] `Fri. May 24` - __NO CLASS, Memorial Day break__
 * [X] `Mon. May 27` - __NO CLASS, Memorial Day__
 * [X] `Wed. May 29` - __Human genetics and the future__
