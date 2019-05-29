@@ -70,7 +70,7 @@ Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
 * [X] `Wed. May 22` - [__Linkage disequilibrium and population structureII__](https://github.com/AndersenLab/Genetic-Analysis/tree/master/lectures/Lecture20_LD,haplotypes,structureII.pdf)
 * [X] `Fri. May 24` - __NO CLASS, Memorial Day break__
 * [X] `Mon. May 27` - __NO CLASS, Memorial Day__
-* [X] `Wed. May 29` - [__Human genetics and the future__](https://github.com/AndersenLab/Genetic-Analysis/tree/master/lectures/Lecture21_GRR,Future.pdf)
+* [X] `Wed. May 29` - [__Human genetics and the future__](https://github.com/AndersenLab/Genetic-Analysis/tree/master/lectures/Lecture21_ GRR,Future.pdf)
     * _Reading:_
         * Ch. 19 (715-755)
 * [X] `Fri. May 31` - __Make-up, Genetics Escape Room Pre-test, Review__
