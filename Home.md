@@ -86,10 +86,14 @@ Click on a lecture to be taken to its [lecture guide](Lecture-Guides)
 
 #### Midterm #1 - Mean 75% (48/64) Std. dev. 18% (12/64)
 ![Midterm #1 Class Distribution](/AndersenLab/Genetic-Analysis/blob/master/img/exam_results/Midterm1_ClassDist.png)
-![Midterm #1 Class Distribution](/AndersenLab/Genetic-Analysis/blob/master/img/exam_results/Midterm1_perQuestion.png)
+![Midterm #1 Per Question Distribution](/AndersenLab/Genetic-Analysis/blob/master/img/exam_results/Midterm1_perQuestion.png)
 
 #### Midterm #2 - Mean 75% (48/64) Std. dev. 17% (11/64)
 ![Midterm #2 Class Distribution](/AndersenLab/Genetic-Analysis/blob/master/img/exam_results/Midterm2_ClassDist.png)
-![Midterm #2 Class Distribution](/AndersenLab/Genetic-Analysis/blob/master/img/exam_results/Midterm2_perQuestion.png)
+![Midterm #2 Per Question Distribution](/AndersenLab/Genetic-Analysis/blob/master/img/exam_results/Midterm2_perQuestion.png)
+
+#### Final - Mean 86% (55/64) Std. dev. 10% (6/64)
+![Final Class Distribution](/AndersenLab/Genetic-Analysis/blob/master/img/exam_results/Final_ClassDist.png)
+![Final Per Question Distribution](/AndersenLab/Genetic-Analysis/blob/master/img/exam_results/Final_perQuestion.png)
 
 <img src="http://imgs.xkcd.com/comics/date.png" style="width:250px; float:right; margin-right:50px" />
